@@ -26,7 +26,7 @@ TOPIC_PLACEHOLDERS = tuple({"label": f"Topic {n}", "icon": "◌", "why": "No top
 ASSET = re.compile(r"^[A-Za-z0-9_][A-Za-z0-9_./-]*$")                                            # a relative path under web/, no scheme, no ".."
 READING = {"contracts": {"collection": "listing-collection-v1", "record": "listing-record-v1", "claims": "listing-claims-v1"},
            "contracts_dir": "config/contracts", "maps_dir": "config/maps", "profile_overlay": None, "profile_labels": {},
-           "max_members": 5000, "map_notes": {}}
+           "max_members": 5000, "map_notes": {}, "type_from_class": {}}
 TEXT_MAX = 300                                                                                     # site.project, site.funding, a map note
 
 
@@ -92,6 +92,9 @@ def load(root: Path, path: str | None = None) -> dict:
                 raise ValueError(f"reading.map_notes names {map_id!r}, which is not a known map; known: {', '.join(sorted(known))}")
             if not isinstance(sentence, str) or not sentence.strip() or len(sentence) > TEXT_MAX:
                 raise ValueError(f"reading.map_notes.{map_id} must be a sentence of at most {TEXT_MAX} characters")
+    by_class = cfg["reading"]["type_from_class"]
+    if not isinstance(by_class, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip() for k, v in by_class.items()):
+        raise ValueError("reading.type_from_class is a map of class IRI -> resource type")
     cfg["api"] = {"allowed_origins": [], "rate_per_minute": 120, "behind_proxy": False, **(cfg.get("api") or {})}
     if not isinstance(cfg["api"]["behind_proxy"], bool):
         raise ValueError("api.behind_proxy must be true or false")

@@ -54,7 +54,11 @@ reading:
   fallback_map: rohub-bibliography-ro                     # map for objects that declare no profile (ROHub exports)
   max_members: 5000                                  # members read from one collection; the rest are counted, not shown
   map_notes:                                         # one sentence per map, shown under "Technical details" of each record read through it
-    rohub-bibliography-ro: "The root's datePublished and author are the ROHub registration time and the depositing account; this site does not read them."
+    rohub-bibliography-ro: "The root's datePublished and author are the ROHub registration time and the depositing account; this site does not read them. The resource type is inferred from the ROHub class when the record states none."
+  # Temporary consumer mapping: a resource type inferred from the root class when the record states no additionalType.
+  # TODO: remove once the CS4 records state additionalType on the root.
+  type_from_class:
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject": "scientific article"
   profile_labels:
     "https://w3id.org/cca-crate-profile/0.9": "CCA-Crate profile 0.9"
     "https://w3id.org/cc-crate-profile/0.9": "CCA-Crate profile 0.9"

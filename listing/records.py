@@ -45,10 +45,12 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     binding = result.binding
     obj, fields = binding["object"], binding["object"]["fields"]
     labels = cfg["reading"].get("profile_labels") or {}
+    by_class = cfg["reading"].get("type_from_class") or {}          # inferred resource type for a record that states none
     date = fields.get("date") or obj.get("date")
     names = _list(fields.get("author_name"))            # the Loom map delivers the Person's IRI as `author` and the name apart
     record.update({
-        "title": obj["name"], "description": obj.get("description"), "resource_type": _list(fields.get("type")),
+        "title": obj["name"], "description": obj.get("description"),
+        "resource_type": _list(fields.get("type")) or list(dict.fromkeys(by_class[c] for c in _list(fields.get("classes")) if c in by_class)),
         "keywords": keywords_of(fields.get("keywords")),
         "authors": names or _list(fields.get("author")),
         "author_ids": [a for a in _list(fields.get("author")) if HTTP.match(a)] if names else [],

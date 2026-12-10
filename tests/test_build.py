@@ -56,6 +56,7 @@ class BuildTest(unittest.TestCase):
         facet_values = {f["id"]: {v["value"]: v["count"] for v in f["values"]} for f in portugal["facets"]}   # enrichment subjects: a value only where the object states one
         self.assertEqual((facet_values["hazard"], facet_values["sector"], facet_values["scope"]), ({"Extreme heat": 2}, {}, {"Portugal": 2}))
         self.assertEqual(sum("Climate Hazard" in r["subjects"] for r in records), 39)
+        self.assertEqual(sum(r["type_inferred"] for r in records), 36)                 # every scientific article is inferred, none stated
 
     def test_every_member_has_a_record_file_and_every_snapshot_item_is_recorded(self):
         for name, (out, cat) in self.builds.items():

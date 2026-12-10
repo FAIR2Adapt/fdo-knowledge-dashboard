@@ -474,7 +474,7 @@ export function resourceHtml(cat, rec, backHash) {
   const unread = unreadText(rec.source.record);
   return `<section class="content-page resource-page">${back}
     <article class="box resource-head">
-      <div class="head-row"><span class="kind ${rec.resource_type.length ? "" : "unstated"}">${esc(rec.resource_type.join(", ") || (notRead(rec, "type") ? "type not read by this site" : "type not stated"))}</span>${rec.year ? `<span class="year">${esc(rec.year)}</span>` : ""}</div>
+      <div class="head-row"><span class="kind ${rec.resource_type.length ? "" : "unstated"}">${esc(rec.resource_type.join(", ") || (notRead(rec, "type") ? "type not read by this site" : "type not stated"))}</span>${rec.type_inferred ? `<span class="small dim">inferred from the source's class; the record states no type</span>` : ""}${rec.year ? `<span class="year">${esc(rec.year)}</span>` : ""}</div>
       <h1>${esc(rec.title)}</h1>
       ${rec.authors.length ? `<p class="authors">${esc(rec.authors.join("; "))}</p>` : ""}
       ${rec.description ? descriptionHtml(rec.description) : `<p class="lead dim">${notRead(rec, "description") ? "Description not read by this site." : "No description stated."}</p>`}

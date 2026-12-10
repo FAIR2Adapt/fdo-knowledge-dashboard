@@ -36,7 +36,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     """The record of one member; usable or not, the record says why through `source`. `map_fields` names the fields each
     profile map defines, so that a root attribute the map in use does not define counts as not read."""
     result, claims = read["record"], read["claims"]
-    record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [],
+    record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [], "type_inferred": False,
               "keywords": [], "authors": [], "author_ids": [], "identifier": None, "doi": None, "subjects": {}, "date": None, "year": None, "registered": None, "licence": None,
               "access": {"state": "unknown", "conditions": []}, "profiles": [], "status": None, "claims": [], "datasets": [],
               "related": [], "based_on": [], "files": [], "not_read": not_read(result, defined_fields(result, map_fields)),
@@ -60,6 +60,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     record.update({
         "title": obj["name"], "description": obj.get("description"),
         "resource_type": _list(fields.get("type")) or list(dict.fromkeys(by_class[c] for c in _list(fields.get("classes")) if c in by_class)),
+        "type_inferred": not _list(fields.get("type")) and any(c in by_class for c in _list(fields.get("classes"))),
         "keywords": list(dict.fromkeys(keywords_of(fields.get("keywords")) + [k for v in _list(fields.get("enrichment_keywords")) for k in keywords_of(v)])),
         "authors": names or _list(fields.get("author")),
         "author_ids": ids if names else [],

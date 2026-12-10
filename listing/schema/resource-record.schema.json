@@ -11,6 +11,7 @@
   "title",
   "description",
   "resource_type",
+  "type_inferred",
   "keywords",
   "authors",
   "date",
@@ -58,6 +59,10 @@
    "items": {
     "type": "string"
    }
+  },
+  "type_inferred": {
+   "type": "boolean",
+   "description": "True when resource_type comes from reading.type_from_class, not from a type the record states"
   },
   "keywords": {
    "type": "array",

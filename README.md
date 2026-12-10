@@ -73,7 +73,7 @@ CI=1 python -m unittest discover -s tests
 The dashboard supports static deployment, optional Python/Node HTTP servers, and embedding public views in external websites.
 
 `.github/workflows/pages.yml` builds the Portugal configuration from its recorded snapshot and deploys it to GitHub Pages on
-every push to `main`; `refresh.yml` records the members again from ROHub daily at 03:17 UTC and by hand. Container: `docker compose build dashboard`,
+every push to `main`; `refresh.yml` records the members again from ROHub daily at 22:00 UTC (23:00 CET) and by hand. Container: `docker compose build dashboard`,
 `docker compose --profile ops run --rm build`, then `docker compose up -d dashboard` (http://127.0.0.1:8020).
 
 QA and graph-discovery interfaces currently use provisional contracts and local mocks; partner services are not yet connected. Remote integrations may require a separate backend for authentication.

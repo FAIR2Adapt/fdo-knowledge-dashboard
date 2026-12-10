@@ -13,7 +13,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "17 3 * * *"        # daily 03:17 UTC; a scheduled run uses the repository variable LISTING_CONFIG and accept_partial false
+    - cron: "0 22 * * *"        # daily 22:00 UTC (23:00 CET); a scheduled run uses the repository variable LISTING_CONFIG and accept_partial false
 
 permissions:
   contents: read

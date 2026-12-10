@@ -131,10 +131,9 @@ export function homeHtml(cat) {
                      cat.counts.multi_typed > 0 ? "a resource with several types is counted in each group" : "",
                      cat.counts.not_usable ? `${plural(cat.counts.not_usable, "resource")} of the collection cannot be shown; the list says why` : ""].filter(Boolean);
   const declared = cat.counts.usable - notStated;
-  const filled = cards.filter((c) => c.n), empties = cards.filter((c) => !c.n);
-  const shown = declared > 0 ? filled : cat.counts.usable ? cards : [];
+  const shown = cat.counts.usable ? cards : [];                                  // every configured category, a zero card included
   const browse = declared > 0 || shown.length
-    ? `${shown.length ? `<div class="metric-grid">${shown.map(metricCard).join("")}</div>` : ""}<p class="count-line">${from}${countLine.join(" · ")}</p>${declared > 0 && empties.length ? `<p class="count-line">No resource states the type: ${empties.map((c) => esc(c.label)).join(", ")}.</p>` : ""}`
+    ? `${shown.length ? `<div class="metric-grid">${shown.map(metricCard).join("")}</div>` : ""}<p class="count-line">${from}${countLine.join(" · ")}</p>`
     : `<div class="summary-box"><p class="summary"><b>${plural(cat.counts.usable, "resource")}</b>${cat.counts.usable ? ` · <a href="${typesHref([cat.not_stated])}">${notStated} without a declared type</a>` : ""}${cat.counts.not_usable ? ` · ${plural(cat.counts.not_usable, "resource")} cannot be shown` : ""}</p>
         <p class="dim small">${cat.counts.usable ? `No resource declares a resource type, so there are no counts by type: ${cards.length ? `the categories (${cards.map((c) => esc(c.label.toLowerCase())).join(", ")})` : "the count cards"} stay empty until a resource states one.` : esc(coll.explanation || "No resource of this collection can be shown.")}</p>
         ${cat.counts.usable ? `<a class="pill-btn" href="#/resources">Browse the resources</a>` : ""}</div>`;

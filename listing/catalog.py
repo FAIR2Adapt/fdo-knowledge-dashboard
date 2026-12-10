@@ -142,7 +142,12 @@ def facet_values(record: dict, spec: dict) -> list:
     """The values of one facet for one record, read from the field the configuration names; a missing resource type
     is 'type not stated' so that it can be counted and filtered, never guessed."""
     concept = spec["concept"]
-    raw = [p["label"] or p["iri"] for p in record["profiles"]] if concept == "profile" else record.get(concept)
+    if concept == "profile":
+        raw = [p["label"] or p["iri"] for p in record["profiles"]]
+    elif concept == "subjects":
+        raw = record["subjects"].get(spec["key"], [])
+    else:
+        raw = record.get(concept)
     values = raw if isinstance(raw, list) else [raw] if raw else []
     if concept == "resource_type" and not values:
         return [TYPE_NOT_STATED]

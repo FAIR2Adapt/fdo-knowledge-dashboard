@@ -9,7 +9,7 @@ import yaml
 CONFIG = "config/portugal-dashboard.yaml"
 SOURCE_KINDS = ("collection", "pids", "community", "dashboard")   # community: public objects of a ROHub community (scripts/snapshot.py); dashboard: members named by a Dashboard FDO (composition.py)
 ORIGINS = ("real", "synthetic", "experimental")           # source.data_origin: what the members are; stated in every build output
-FACET_CONCEPTS = ("resource_type", "keywords", "year", "profile", "authors", "date", "status")   # record fields a facet may read
+FACET_CONCEPTS = ("resource_type", "keywords", "year", "profile", "authors", "date", "status", "subjects")   # record fields a facet may read; subjects needs key
 THEME_TOKENS = ("primary", "deep", "sage", "orange", "blue", "purple")                            # the colours a deployment may set
 TEXT_TOKENS = ("primary", "deep")                                                                 # used for text on white: 4.5:1 needed
 LAYOUTS = ("cards", "catalogue")                                                                  # site.resources_layout
@@ -110,6 +110,8 @@ def load(root: Path, path: str | None = None) -> dict:
             raise ValueError(f"facet {n} lacks {', '.join(missing)}")
         if facet["concept"] not in FACET_CONCEPTS:
             raise ValueError(f"facet {facet['id']!r} reads {facet['concept']!r}; a facet reads one of {FACET_CONCEPTS}")
+        if facet["concept"] == "subjects" and not facet.get("key"):
+            raise ValueError(f"facet {facet['id']!r} reads subjects and must name the subject in key")
         if facet["id"] in seen:
             raise ValueError(f"facet id {facet['id']!r} is used twice")
         seen.add(facet["id"])

@@ -8,6 +8,7 @@ export const fold = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, 
 const ACCESS = { open: "open", restricted: "restricted", unknown: "not stated" };
 const NOT_READ = `<span class="dim">not read by this site</span>`;             // the map defines no term for the field (record.not_read)
 const notRead = (rec, field) => Array.isArray(rec.not_read) && rec.not_read.includes(field);
+const etAl = (authors) => authors.length > 1 ? `${authors[0]} et al.` : authors[0] || "";   // lists name the first stated author; the record page names all
 const TONES = ["orange", "green", "blue", "purple"];
 const ICONS = { resource_type: "▤", keywords: "♧", year: "◷", authors: "☺", date: "◷", status: "◎", profile: "▣" };
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
@@ -337,7 +338,7 @@ function catalogueHtml(cat, st, shown, counts, openFacet, found, active, empty) 
   const summary = [`${shown.length} matching ${shown.length === 1 ? "resource" : "resources"} of ${cat.counts.usable} ${cat.counts.usable === 1 ? "member" : "members"}`,
                    ...[...byType.entries()].map(([t, n]) => `${n} ${esc(t)}`), cat.not_usable.length ? `${cat.not_usable.length} cannot be shown` : ""].filter(Boolean).join(" · ");
   const row = (r) => {
-    const meta = [r.date ? esc(r.date) : "", r.authors.length ? esc(r.authors.slice(0, 3).join("; ")) : "", plural(r.claims, "claim"),
+    const meta = [r.date ? esc(r.date) : "", r.authors.length ? esc(etAl(r.authors)) : "", plural(r.claims, "claim"),
                   r.duplicate_title ? `same title as another record; identifier ${esc(r.pid)}` : ""].filter(Boolean).join(" · ");
     return `<li class="result-row"><span class="kind${r.resource_type.length ? "" : " unstated"}">${esc(r.resource_type[0] || "type not stated")}</span>
       <h3><a href="#/resource/${encodeURIComponent(r.pid)}">${esc(r.title)}</a></h3>
@@ -442,7 +443,7 @@ function chipsHtml(cat, st) {
 
 function cardHtml(row) {
   const type = row.resource_type[0] || "type not stated";
-  const meta = [row.authors.length ? esc(row.authors.join("; ")) : "", row.year ? esc(row.year) : ""].filter(Boolean).join(" · ");
+  const meta = [row.authors.length ? esc(etAl(row.authors)) : "", row.year ? esc(row.year) : ""].filter(Boolean).join(" · ");
   return `<li><a class="resource-card" href="#/resource/${encodeURIComponent(row.pid)}" aria-labelledby="t-${esc(row.key)}">
     <span class="kind ${row.resource_type.length ? "" : "unstated"}">${esc(type)}</span>
     <h3 id="t-${esc(row.key)}">${esc(row.title)}</h3>
@@ -473,7 +474,7 @@ export function resourceHtml(cat, rec, backHash) {
   const unread = unreadText(rec.source.record);
   return `<section class="content-page resource-page">${back}
     <article class="box resource-head">
-      <div class="head-row"><span class="kind ${rec.resource_type.length ? "" : "unstated"}">${esc(rec.resource_type.join(", ") || (notRead(rec, "type") ? "type not read by this site" : "type not stated"))}</span>${rec.year ? `<span class="year">${esc(rec.year)}</span>` : ""}</div>
+      <div class="head-row"><span class="kind ${rec.resource_type.length ? "" : "unstated"}">${esc(rec.resource_type.join(", ") || (notRead(rec, "type") ? "type not read by this site" : "type not stated"))}</span>${rec.type_inferred ? `<span class="small dim">inferred from the source's class; the record states no type</span>` : ""}${rec.year ? `<span class="year">${esc(rec.year)}</span>` : ""}</div>
       <h1>${esc(rec.title)}</h1>
       ${rec.authors.length ? `<p class="authors">${esc(rec.authors.join("; "))}</p>` : ""}
       ${rec.description ? descriptionHtml(rec.description) : `<p class="lead dim">${notRead(rec, "description") ? "Description not read by this site." : "No description stated."}</p>`}
@@ -569,7 +570,7 @@ function productHtml(d) {
 // A DOI or a nanopublication identifier is a reference to another record, not a file of this one.
 const isReference = (f) => isDoi(f.url) || /^https:\/\/w3id\.org\/sciencelive\/np\//i.test(String(f.url || ""));
 const sameIri = (a, b) => String(a || "").replace(/\/+$/, "") === String(b || "").replace(/\/+$/, "");
-const referenceLi = (f, claimed) => `<li>${link(f.url)}${isDoi(f.url) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`;
+const referenceLi = (f, claimed) => `<li>${f.name ? `${esc(f.name)}<br>` : ""}${link(f.url)}${isDoi(f.url) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`;
 
 function productsHtml(rec) {
   const inProducts = new Set(rec.datasets.flatMap((d) => d.files.map((f) => f.path)));
@@ -628,7 +629,7 @@ function factsHtml(rec) {
   const licence = rec.licence ? `${link(rec.licence.iri)}${rec.licence.label ? ` <span class="dim small">(${esc(rec.licence.label)}; label by this site)</span>` : ""}` : none;
   const identifier = rec.identifier && rec.identifier !== rec.pid ? row("Identifier stated", link(rec.identifier)) : (!rec.identifier ? row("Identifier stated", `<span class="dim">not stated by the record</span>`) : "");
   const extent = rec.datasets.some((d) => d.extent?.box);
-  return `<table class="facts">${row("Source identifier", link(rec.pid))}${identifier}
+  return `<table class="facts">${row("Source identifier", link(rec.pid))}${identifier}${rec.doi ? row("Publication (DOI)", link(rec.doi)) : ""}
     ${row("Authors", stated("authors", authors))}
     ${row("Date (as stated)", stated("date", rec.date ? esc(rec.date) : none))}
     ${rec.status ? row("Status (as stated)", esc(rec.status)) : ""}

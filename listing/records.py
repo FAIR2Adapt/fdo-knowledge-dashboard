@@ -18,6 +18,8 @@ ROOT_TERMS = ("title", "description", "licence", "date")                        
 NAME_KINDS = ("nanopublication", "linked_nanopublication")                               # the text is the part's registered name
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 HTTP = re.compile(r"^https?://", re.I)
+DOI = re.compile(r"^https?://(dx\.)?doi\.org/", re.I)
+SUBJECT_UNSET = "none"                                                                   # ROHub stores an unset enrichment subject as this value
 
 
 def key_of(pid: str) -> str:
@@ -34,8 +36,8 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     """The record of one member; usable or not, the record says why through `source`. `map_fields` names the fields each
     profile map defines, so that a root attribute the map in use does not define counts as not read."""
     result, claims = read["record"], read["claims"]
-    record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [],
-              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "registered": None, "licence": None,
+    record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [], "type_inferred": False,
+              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "doi": None, "subjects": {}, "date": None, "year": None, "registered": None, "licence": None,
               "access": {"state": "unknown", "conditions": []}, "profiles": [], "status": None, "claims": [], "datasets": [],
               "related": [], "based_on": [], "files": [], "not_read": not_read(result, defined_fields(result, map_fields)),
               "source": {"reader": f"fdo-consume {reader_version}", "read_at": read_at, "kind": source_kind, "usable": result.is_usable,
@@ -51,14 +53,21 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     ids = [a for a in _list(fields.get("author")) if HTTP.match(a)]
     if not names:                                        # the ROHub map delivers the publication's creators typed Person as Author entities
         authors = [e for e in binding["entities"] if e["type"] == "Author" and e["fields"].get("name")]
-        names, ids = [e["fields"]["name"] for e in authors], [e["id"] for e in authors if HTTP.match(e["id"])]
+        names = [e["fields"]["name"] for e in authors]
+        ids = [i for i in (e["fields"].get("orcid") or e["id"] for e in authors) if isinstance(i, str) and HTTP.match(i)]   # ORCID when stated, else the contributor IRI
+    if names:                                            # read through an entity, so the root term being undefined no longer means "not read"
+        record["not_read"] = [f for f in record["not_read"] if f != "authors"]
     record.update({
         "title": obj["name"], "description": obj.get("description"),
         "resource_type": _list(fields.get("type")) or list(dict.fromkeys(by_class[c] for c in _list(fields.get("classes")) if c in by_class)),
+        "type_inferred": not _list(fields.get("type")) and any(c in by_class for c in _list(fields.get("classes"))),
         "keywords": list(dict.fromkeys(keywords_of(fields.get("keywords")) + [k for v in _list(fields.get("enrichment_keywords")) for k in keywords_of(v)])),
         "authors": names or _list(fields.get("author")),
         "author_ids": ids if names else [],
         "identifier": obj.get("identifier") or fields.get("identifier"),
+        "doi": next((e["id"] for e in binding["entities"] if e["type"] == "Publication" and DOI.match(e["id"])), None),
+        "subjects": {e["fields"]["name"]: [v for v in _list(e["fields"].get("value")) if v != SUBJECT_UNSET]
+                     for e in binding["entities"] if e["type"] == "Subject" and e["fields"].get("name")},
         "date": str(date)[:10] if date else None, "year": str(date)[:4] if date and str(date)[:4].isdigit() else None,
         "registered": str(fields["registered"])[:10] if fields.get("registered") else None,    # when the source registered the object; recency, not the publication date
         "licence": _licence(obj.get("licence")),
@@ -118,7 +127,7 @@ def _licence(iri) -> dict | None:
 
 def _file(resource: dict) -> dict:
     url = resource.get("url")
-    return {"path": resource["id"], "media_type": resource.get("media_type"), "access": resource["access"]["state"],
+    return {"path": resource["id"], "name": resource.get("name"), "media_type": resource.get("media_type"), "access": resource["access"]["state"],
             "url": url if isinstance(url, str) and HTTP.match(url) else None}
 
 

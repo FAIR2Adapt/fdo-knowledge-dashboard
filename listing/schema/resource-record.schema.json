@@ -11,11 +11,14 @@
   "title",
   "description",
   "resource_type",
+  "type_inferred",
   "keywords",
   "authors",
   "date",
   "year",
   "registered",
+  "doi",
+  "subjects",
   "licence",
   "access",
   "profiles",
@@ -56,6 +59,10 @@
    "items": {
     "type": "string"
    }
+  },
+  "type_inferred": {
+   "type": "boolean",
+   "description": "True when resource_type comes from reading.type_from_class, not from a type the record states"
   },
   "keywords": {
    "type": "array",
@@ -417,6 +424,23 @@
     "null"
    ]
   },
+  "doi": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "The DOI the publication entity is identified by, when stated"
+  },
+  "subjects": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "description": "Enrichment subjects as the source states them, subject name to values; an empty list is a subject the source sets to none"
+  },
   "based_on": {
    "type": "array",
    "items": {
@@ -492,6 +516,7 @@
    "type": "object",
    "required": [
     "path",
+    "name",
     "media_type",
     "access",
     "url"
@@ -499,6 +524,12 @@
    "properties": {
     "path": {
      "type": "string"
+    },
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
     },
     "media_type": {
      "type": [

@@ -570,7 +570,7 @@ function productHtml(d) {
 // A DOI or a nanopublication identifier is a reference to another record, not a file of this one.
 const isReference = (f) => isDoi(f.url) || /^https:\/\/w3id\.org\/sciencelive\/np\//i.test(String(f.url || ""));
 const sameIri = (a, b) => String(a || "").replace(/\/+$/, "") === String(b || "").replace(/\/+$/, "");
-const referenceLi = (f, claimed) => `<li>${link(f.url)}${isDoi(f.url) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`;
+const referenceLi = (f, claimed) => `<li>${f.name ? `${esc(f.name)}<br>` : ""}${link(f.url)}${isDoi(f.url) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`;
 
 function productsHtml(rec) {
   const inProducts = new Set(rec.datasets.flatMap((d) => d.files.map((f) => f.path)));
@@ -629,7 +629,7 @@ function factsHtml(rec) {
   const licence = rec.licence ? `${link(rec.licence.iri)}${rec.licence.label ? ` <span class="dim small">(${esc(rec.licence.label)}; label by this site)</span>` : ""}` : none;
   const identifier = rec.identifier && rec.identifier !== rec.pid ? row("Identifier stated", link(rec.identifier)) : (!rec.identifier ? row("Identifier stated", `<span class="dim">not stated by the record</span>`) : "");
   const extent = rec.datasets.some((d) => d.extent?.box);
-  return `<table class="facts">${row("Source identifier", link(rec.pid))}${identifier}
+  return `<table class="facts">${row("Source identifier", link(rec.pid))}${identifier}${rec.doi ? row("Publication (DOI)", link(rec.doi)) : ""}
     ${row("Authors", stated("authors", authors))}
     ${row("Date (as stated)", stated("date", rec.date ? esc(rec.date) : none))}
     ${rec.status ? row("Status (as stated)", esc(rec.status)) : ""}

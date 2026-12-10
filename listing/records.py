@@ -18,6 +18,7 @@ ROOT_TERMS = ("title", "description", "licence", "date")                        
 NAME_KINDS = ("nanopublication", "linked_nanopublication")                               # the text is the part's registered name
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:", re.I)
 HTTP = re.compile(r"^https?://", re.I)
+DOI = re.compile(r"^https?://(dx\.)?doi\.org/", re.I)
 
 
 def key_of(pid: str) -> str:
@@ -35,7 +36,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     profile map defines, so that a root attribute the map in use does not define counts as not read."""
     result, claims = read["record"], read["claims"]
     record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [],
-              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "registered": None, "licence": None,
+              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "doi": None, "date": None, "year": None, "registered": None, "licence": None,
               "access": {"state": "unknown", "conditions": []}, "profiles": [], "status": None, "claims": [], "datasets": [],
               "related": [], "based_on": [], "files": [], "not_read": not_read(result, defined_fields(result, map_fields)),
               "source": {"reader": f"fdo-consume {reader_version}", "read_at": read_at, "kind": source_kind, "usable": result.is_usable,
@@ -61,6 +62,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
         "authors": names or _list(fields.get("author")),
         "author_ids": ids if names else [],
         "identifier": obj.get("identifier") or fields.get("identifier"),
+        "doi": next((e["id"] for e in binding["entities"] if e["type"] == "Publication" and DOI.match(e["id"])), None),
         "date": str(date)[:10] if date else None, "year": str(date)[:4] if date and str(date)[:4].isdigit() else None,
         "registered": str(fields["registered"])[:10] if fields.get("registered") else None,    # when the source registered the object; recency, not the publication date
         "licence": _licence(obj.get("licence")),
@@ -120,7 +122,7 @@ def _licence(iri) -> dict | None:
 
 def _file(resource: dict) -> dict:
     url = resource.get("url")
-    return {"path": resource["id"], "media_type": resource.get("media_type"), "access": resource["access"]["state"],
+    return {"path": resource["id"], "name": resource.get("name"), "media_type": resource.get("media_type"), "access": resource["access"]["state"],
             "url": url if isinstance(url, str) and HTTP.match(url) else None}
 
 

@@ -51,6 +51,7 @@ class BuildTest(unittest.TestCase):
         records = [json.loads(f.read_text(encoding="utf-8")) for f in (out / "data" / "records").glob("*.json")]
         self.assertFalse([r["pid"] for r in records if r["authors"] and "authors" in r["not_read"]])   # an author read through an entity is read
         self.assertEqual(sum(bool(r["registered"]) for r in rows), 40)                 # ROHub registration date, read for the recency order
+        self.assertEqual((sum(bool(r["doi"]) for r in records), sum(1 for r in records for f in r["files"] if f["name"])), (33, 107))   # publication entity identified by a DOI; file names
 
     def test_every_member_has_a_record_file_and_every_snapshot_item_is_recorded(self):
         for name, (out, cat) in self.builds.items():

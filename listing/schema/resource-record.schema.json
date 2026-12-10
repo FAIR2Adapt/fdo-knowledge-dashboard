@@ -16,6 +16,7 @@
   "date",
   "year",
   "registered",
+  "doi",
   "licence",
   "access",
   "profiles",
@@ -417,6 +418,13 @@
     "null"
    ]
   },
+  "doi": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "The DOI the publication entity is identified by, when stated"
+  },
   "based_on": {
    "type": "array",
    "items": {
@@ -492,6 +500,7 @@
    "type": "object",
    "required": [
     "path",
+    "name",
     "media_type",
     "access",
     "url"
@@ -499,6 +508,12 @@
    "properties": {
     "path": {
      "type": "string"
+    },
+    "name": {
+     "type": [
+      "string",
+      "null"
+     ]
     },
     "media_type": {
      "type": [

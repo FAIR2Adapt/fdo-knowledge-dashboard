@@ -52,7 +52,8 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     ids = [a for a in _list(fields.get("author")) if HTTP.match(a)]
     if not names:                                        # the ROHub map delivers the publication's creators typed Person as Author entities
         authors = [e for e in binding["entities"] if e["type"] == "Author" and e["fields"].get("name")]
-        names, ids = [e["fields"]["name"] for e in authors], [e["id"] for e in authors if HTTP.match(e["id"])]
+        names = [e["fields"]["name"] for e in authors]
+        ids = [i for i in (e["fields"].get("orcid") or e["id"] for e in authors) if isinstance(i, str) and HTTP.match(i)]   # ORCID when stated, else the contributor IRI
     if names:                                            # read through an entity, so the root term being undefined no longer means "not read"
         record["not_read"] = [f for f in record["not_read"] if f != "authors"]
     record.update({

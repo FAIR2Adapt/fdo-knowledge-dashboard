@@ -131,6 +131,7 @@ export function homeHtml(cat) {
                      cat.counts.multi_typed > 0 ? "a resource with several types is counted in each group" : "",
                      cat.counts.not_usable ? `${plural(cat.counts.not_usable, "resource")} of the collection cannot be shown; the list says why` : ""].filter(Boolean);
   const declared = cat.counts.usable - notStated;
+  const recent = [...cat.rows].sort((a, b) => (b.registered || "").localeCompare(a.registered || "")).slice(0, CAROUSEL);
   const shown = cat.counts.usable ? cards : [];                                  // every configured category, a zero card included
   const browse = declared > 0 || shown.length
     ? `${shown.length ? `<div class="metric-grid">${shown.map(metricCard).join("")}</div>` : ""}<p class="count-line">${from}${countLine.join(" · ")}</p>`
@@ -154,7 +155,11 @@ export function homeHtml(cat) {
     <section class="home-section"><h2><span class="section-symbol" aria-hidden="true"><img class="icon-img" src="assets/icons/browse.png" alt=""></span>Browse our resources</h2>
       ${browse}
       ${coll.explanation && declared > 0 ? `<p class="state">${esc(coll.explanation)}</p>` : ""}
-    </section>`;
+    </section>
+    ${recent.length ? `<section class="home-section"><h2><span class="section-symbol" aria-hidden="true"><img class="icon-img" src="assets/icons/browse.png" alt=""></span>Recently added</h2>
+      <ol class="list-grid result-cards">${recent.map(cardHtml).join("")}</ol>
+      <p class="count-line"><a class="pill-btn" href="#/resources">All ${plural(cat.counts.usable, "resource")}</a> · newest registrations at the source first</p>
+    </section>` : ""}`;
 }
 
 // ---- ask: a conversation; each assistant turn shows the service's status and the resources it rests on ----

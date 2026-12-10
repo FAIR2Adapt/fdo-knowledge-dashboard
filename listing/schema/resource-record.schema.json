@@ -15,6 +15,7 @@
   "authors",
   "date",
   "year",
+  "registered",
   "licence",
   "access",
   "profiles",
@@ -74,6 +75,7 @@
     "null"
    ]
   },
+  "registered": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "When the source registered the object (ROHub); recency, not the publication date"},
   "year": {
    "type": [
     "string",

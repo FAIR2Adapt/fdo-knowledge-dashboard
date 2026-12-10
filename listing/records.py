@@ -35,7 +35,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     profile map defines, so that a root attribute the map in use does not define counts as not read."""
     result, claims = read["record"], read["claims"]
     record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [],
-              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "licence": None,
+              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "registered": None, "licence": None,
               "access": {"state": "unknown", "conditions": []}, "profiles": [], "status": None, "claims": [], "datasets": [],
               "related": [], "based_on": [], "files": [], "not_read": not_read(result, defined_fields(result, map_fields)),
               "source": {"reader": f"fdo-consume {reader_version}", "read_at": read_at, "kind": source_kind, "usable": result.is_usable,
@@ -60,6 +60,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
         "author_ids": ids if names else [],
         "identifier": obj.get("identifier") or fields.get("identifier"),
         "date": str(date)[:10] if date else None, "year": str(date)[:4] if date and str(date)[:4].isdigit() else None,
+        "registered": str(fields["registered"])[:10] if fields.get("registered") else None,    # when the source registered the object; recency, not the publication date
         "licence": _licence(obj.get("licence")),
         "access": {"state": obj["access"]["state"], "conditions": list(obj["access"].get("conditions") or [])},
         "profiles": [{"iri": p, "label": labels.get(p.rstrip("/"))} for p in (obj.get("profiles") or [])],

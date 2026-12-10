@@ -14,6 +14,7 @@ fields:
   profile: {iri: "http://purl.org/dc/terms/conformsTo", level: should}
   keywords: {iri: "https://schema.org/keywords", level: may, many: true}
   type: {iri: "https://schema.org/additionalType", level: may, many: true}
+  registered: {iri: "https://schema.org/dateCreated", level: may}   # the ROHub registration time of the research object; read for recency only, not as the publication date
   classes: {iri: "@type", level: may, many: true}   # the root's RDF classes (ROHub research object kinds); reading.type_from_class may infer a resource type from them
   # Consumer mapping: keywords of the ROHub enrichment entity the root links to by isRelatedTo (one comma-separated string).
   enrichment_keywords: {iri: ["https://schema.org/isRelatedTo", "https://schema.org/keywords"], level: may, many: true}

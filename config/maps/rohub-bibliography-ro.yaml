@@ -32,6 +32,14 @@ entities:
     fields:
       name: {iri: "https://schema.org/name", level: should}
       orcid: {iri: "http://www.w3.org/2002/07/owl#sameAs", level: may}   # the Crossref import states the ORCID as owl:sameAs
+  # Consumer mapping: ROHub enrichment subjects, the community vocabularies set per research object; name and the value entity's name.
+  Subject:
+    via: "http://w3id.org/ro-id/rohub/model#enrichmentSubject"
+    type: "https://w3id.org/ro/terms/earth-science#FCID"
+    level: may
+    fields:
+      name: {iri: "https://schema.org/name", level: should}
+      value: {iri: ["https://w3id.org/ro/terms/earth-science#value", "https://schema.org/name"], level: may, many: true}
   File:
     via: "https://schema.org/hasPart"
     type: "https://schema.org/MediaObject"

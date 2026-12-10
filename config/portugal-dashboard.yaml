@@ -64,12 +64,12 @@ reading:
     "https://w3id.org/cc-crate-profile/0.9": "CCA-Crate profile 0.9"
 facets:                                              # presentation: which record field a facet reads, in which order, under which label
   - {id: type, label: "Resource type", concept: resource_type, icon: "▤", panel: main, description: "As the records state it (additionalType); a record that states none is listed as 'type not stated'"}
+  # ROHub enrichment subjects of the community (map entity Subject); a subject set to none counts as not stated
+  - {id: hazard, label: "Climate hazards", concept: subjects, key: "Climate Hazard", icon: assets/icons/topic-hazards.png, home: true, panel: main, description: "The enrichment subject Climate Hazard as the research objects state it"}
+  - {id: sector, label: "Adaptation sector", concept: subjects, key: "Climate-ADAPT Adaptation Sectors", icon: assets/icons/topic-sector.png, home: true, panel: main, description: "The enrichment subject Climate-ADAPT Adaptation Sectors as the research objects state it"}
+  - {id: scope, label: "Geographical scope", concept: subjects, key: "Geographical Scope", icon: assets/icons/topic-scope.png, home: true, panel: main, description: "The enrichment subject Geographical Scope as the research objects state it"}
   - {id: topic, label: "Topics", concept: keywords, icon: assets/icons/topic-globe.png, home: true, description: "Keywords as the records state them"}   # home: a topic card on the home page
   - {id: year, label: "Year", concept: year, icon: "◷", description: "Year of the date the record states, where this site reads one"}
   - {id: profile, label: "Profile", concept: profile, group: technical, description: "The metadata profile each record declares"}
-# Profile attribute TBD: hazard, sector and place facets; no profile term gives them, keywords are free text
-facets_without_source:
-  - {label: "Climate hazards", icon: assets/icons/topic-hazards.png, why: "Hazard vocabulary not available yet"}
-  - {label: "Adaptation sector", icon: assets/icons/topic-sector.png, why: "Sector vocabulary not available yet"}
-  - {label: "Geographical scope", icon: assets/icons/topic-scope.png, why: "Geographical scope not available yet"}
+facets_without_source: []
 diagnostics_open: false                              # technical details collapsed by default

@@ -53,6 +53,9 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(sum(bool(r["registered"]) for r in rows), 40)                 # ROHub registration date, read for the recency order
         self.assertEqual((sum(bool(r["doi"]) for r in records), sum(1 for r in records for f in r["files"] if f["name"])), (33, 107))   # publication entity identified by a DOI; file names
         self.assertEqual(sum("orcid.org" in i for r in records for i in r["author_ids"]), 13)   # ORCID preferred over the Crossref contributor IRI
+        facet_values = {f["id"]: {v["value"]: v["count"] for v in f["values"]} for f in portugal["facets"]}   # enrichment subjects: a value only where the object states one
+        self.assertEqual((facet_values["hazard"], facet_values["sector"], facet_values["scope"]), ({"Extreme heat": 2}, {}, {"Portugal": 2}))
+        self.assertEqual(sum("Climate Hazard" in r["subjects"] for r in records), 39)
 
     def test_every_member_has_a_record_file_and_every_snapshot_item_is_recorded(self):
         for name, (out, cat) in self.builds.items():
@@ -118,6 +121,13 @@ class BuildTest(unittest.TestCase):
         with self.assertRaises(ValueError) as ctx:
             catalog.snapshot_index(ROOT, cfg)
         self.assertIn("pids.json", str(ctx.exception))
+
+    def test_a_subject_facet_without_a_key_is_refused(self):
+        bad = Path(self.tmp.name) / "bad-facet.yaml"
+        bad.write_text((ROOT / "config" / "portugal-dashboard.yaml").read_text(encoding="utf-8").replace('key: "Climate Hazard", ', ""), encoding="utf-8")
+        with self.assertRaises(ValueError) as ctx:
+            config.load(ROOT, str(bad))
+        self.assertIn("key", str(ctx.exception))
 
     def test_the_catalog_and_the_records_validate_against_their_schemas(self):
         try:

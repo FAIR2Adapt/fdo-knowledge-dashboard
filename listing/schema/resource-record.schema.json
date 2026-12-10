@@ -17,6 +17,7 @@
   "year",
   "registered",
   "doi",
+  "subjects",
   "licence",
   "access",
   "profiles",
@@ -424,6 +425,16 @@
     "null"
    ],
    "description": "The DOI the publication entity is identified by, when stated"
+  },
+  "subjects": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "array",
+    "items": {
+     "type": "string"
+    }
+   },
+   "description": "Enrichment subjects as the source states them, subject name to values; an empty list is a subject the source sets to none"
   },
   "based_on": {
    "type": "array",

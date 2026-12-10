@@ -34,28 +34,31 @@ site:
       - {name: "FAIR2Adapt", logo: assets/icons/partner-fair2adapt.png}
       - {name: "Adaptation Hubs", logo: assets/icons/partner-adaptation-hubs.png}
     partners_confirmed: true
-  source_notice: "Prototype under development based on CS4 designed pages: metadata of selected research objects from ROHub."
+  source_notice: "Prototype under development based on CS4 designed pages: metadata of the public research objects of the ROHub community Climate Adaptation Hub Portugal."
   pages:
     how: {enabled: false}
   about: |
-    This site lists the FAIR Digital Objects of one collection and shows a page for each: what it is, who made it,
+    This site lists the FAIR Digital Objects of one ROHub community and shows a page for each: what it is, who made it,
     the claims and statements it carries, its data products and files, and under which conditions it may be used.
 source:
-  kind: pids                                         # the publication FDOs provided by the case study (CS4)
+  kind: community                                    # the public objects of the case study's ROHub community, found by its search API at snapshot time and recorded
   data_origin: real                                # real | synthetic | experimental; stated in every build output
-  pids:
-    - https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e
-    - https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5
-    - https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db
+  community: "Climate Adaptation Hub Portugal"       # the name exactly as ROHub states it (community 795981ff-f375-4711-99fa-9024e1d441ec)
+  search: ["Climate Adaptation Hub Portugal"]        # the search terms; a hit is kept when it is public and belongs to the community
+  max_members: 200
   crate_url: "https://api.rohub.org/api/ros/{uuid}/crate/download/"   # ROHub's RO-Crate export; used by scripts/snapshot.py and build_site.py --refresh
-  recorded: "snapshots/cs4-papers"                   # the snapshot read at build time; --refresh records it again from crate_url
+  recorded: "snapshots/cs4-community"                # the snapshot read at build time; --refresh records it again from crate_url
 reading:
   contracts: {collection: listing-collection-v1, record: listing-record-v1, claims: listing-claims-v1}   # config/contracts/
   profile_overlay: cca-dashboard-additions           # Dashboard profile v1.0.0 additions read on top of the CCA map, config/maps/
   fallback_map: rohub-bibliography-ro                     # map for objects that declare no profile (ROHub exports)
   max_members: 5000                                  # members read from one collection; the rest are counted, not shown
   map_notes:                                         # one sentence per map, shown under "Technical details" of each record read through it
-    rohub-bibliography-ro: "The root's datePublished and author are the ROHub registration time and the depositing account; this site does not read them."
+    rohub-bibliography-ro: "The root's datePublished and author are the ROHub registration time and the depositing account, not read. The resource type is inferred from the ROHub class when none is stated; keywords are also read from the ROHub enrichment entity, authors from the publication's creators."
+  # Temporary consumer mapping: a resource type inferred from the root class when the record states no additionalType.
+  # TODO: remove once the CS4 records state additionalType on the root.
+  type_from_class:
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject": "scientific article"
   profile_labels:
     "https://w3id.org/cca-crate-profile/0.9": "CCA-Crate profile 0.9"
     "https://w3id.org/cc-crate-profile/0.9": "CCA-Crate profile 0.9"

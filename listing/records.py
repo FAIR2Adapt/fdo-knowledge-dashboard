@@ -35,7 +35,7 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     profile map defines, so that a root attribute the map in use does not define counts as not read."""
     result, claims = read["record"], read["claims"]
     record = {"schema": RECORD_SCHEMA, "pid": pid, "key": key_of(pid), "title": None, "description": None, "resource_type": [],
-              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "licence": None,
+              "keywords": [], "authors": [], "author_ids": [], "identifier": None, "date": None, "year": None, "registered": None, "licence": None,
               "access": {"state": "unknown", "conditions": []}, "profiles": [], "status": None, "claims": [], "datasets": [],
               "related": [], "based_on": [], "files": [], "not_read": not_read(result, defined_fields(result, map_fields)),
               "source": {"reader": f"fdo-consume {reader_version}", "read_at": read_at, "kind": source_kind, "usable": result.is_usable,
@@ -45,15 +45,22 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     binding = result.binding
     obj, fields = binding["object"], binding["object"]["fields"]
     labels = cfg["reading"].get("profile_labels") or {}
+    by_class = cfg["reading"].get("type_from_class") or {}          # inferred resource type for a record that states none
     date = fields.get("date") or obj.get("date")
     names = _list(fields.get("author_name"))            # the Loom map delivers the Person's IRI as `author` and the name apart
+    ids = [a for a in _list(fields.get("author")) if HTTP.match(a)]
+    if not names:                                        # the ROHub map delivers the publication's creators typed Person as Author entities
+        authors = [e for e in binding["entities"] if e["type"] == "Author" and e["fields"].get("name")]
+        names, ids = [e["fields"]["name"] for e in authors], [e["id"] for e in authors if HTTP.match(e["id"])]
     record.update({
-        "title": obj["name"], "description": obj.get("description"), "resource_type": _list(fields.get("type")),
-        "keywords": keywords_of(fields.get("keywords")),
+        "title": obj["name"], "description": obj.get("description"),
+        "resource_type": _list(fields.get("type")) or list(dict.fromkeys(by_class[c] for c in _list(fields.get("classes")) if c in by_class)),
+        "keywords": list(dict.fromkeys(keywords_of(fields.get("keywords")) + [k for v in _list(fields.get("enrichment_keywords")) for k in keywords_of(v)])),
         "authors": names or _list(fields.get("author")),
-        "author_ids": [a for a in _list(fields.get("author")) if HTTP.match(a)] if names else [],
+        "author_ids": ids if names else [],
         "identifier": obj.get("identifier") or fields.get("identifier"),
         "date": str(date)[:10] if date else None, "year": str(date)[:4] if date and str(date)[:4].isdigit() else None,
+        "registered": str(fields["registered"])[:10] if fields.get("registered") else None,    # when the source registered the object; recency, not the publication date
         "licence": _licence(obj.get("licence")),
         "access": {"state": obj["access"]["state"], "conditions": list(obj["access"].get("conditions") or [])},
         "profiles": [{"iri": p, "label": labels.get(p.rstrip("/"))} for p in (obj.get("profiles") or [])],

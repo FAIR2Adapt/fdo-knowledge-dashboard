@@ -1,0 +1,582 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.3390/su15021064",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-02T16:18:46.028977+00:00",
+   "dateCreated": "2026-11-02T16:18:46.028977+00:00",
+   "dateModified": "2026-12-10 16:01:24.848596+00:00",
+   "contributor": [],
+   "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal",
+   "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance.",
+   "contentSize": 14048,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/06620755-d304-4dc4-9889-c82d676c720a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2e57e240-d95e-49b8-a49b-89dae2d2f017"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/697ba91e-8c53-4eb9-b648-8e3c728a73ba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7f7b41e9-45d8-4892-83da-7333018eace5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/83a4a391-ed77-4f65-849c-fef4a9d35c70"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a2a4628b-9da3-4582-8222-5e7c8cb89f0a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d192ae69-f97a-49c8-b9d4-3cb2aa18989e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d4595c7f-58a4-4538-a9ef-c5b9fb3f8242"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e0d27f50-f5ee-4ed3-878b-1ab2e2426eb2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e61da49c-a9ee-474e-82a5-4afdf529ae0b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fb08f671-2817-448a-91ca-743ac49e40ea"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.3390/su15021064",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T16:18:50.524828+00:00",
+   "dateCreated": "2026-11-02T16:18:50.524828+00:00",
+   "dateModified": "2026-11-02T16:18:50.524828+00:00",
+   "contentUrl": "https://doi.org/10.3390/su15021064",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/filipa-ferreira-1ggaqo109i3q2",
+   "foaf:givenName": "Filipa",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0001-9616-295X"
+   },
+   "name": "Filipa Ferreira",
+   "foaf:familyName": "Ferreira"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2",
+   "name": "Cristina Matos Silva",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Silva",
+   "foaf:givenName": "Cristina Matos",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0002-5690-0433"
+   }
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/jose-saldanha-matos-1ggaqo109i3q2",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0003-1335-0635"
+   },
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "JosÃ© Saldanha Matos",
+   "foaf:givenName": "JosÃ© Saldanha",
+   "foaf:familyName": "Matos"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2071-1050",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "2071-1050",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "name": "Sustainability",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2071-1050",
+   "bibo:issn": "2071-1050"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/maria-luiza-santos-1ggaqo109i3q2",
+   "foaf:givenName": "Maria LuÃ­za",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Maria LuÃ­za Santos",
+   "foaf:familyName": "Santos"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Green roofs in Mediterranean climates retain between 37% and 100% of rainfall per event, with an ave...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T16:18:52.883009+00:00",
+   "dateCreated": "2026-11-02T16:18:52.883009+00:00",
+   "dateModified": "2026-11-02T16:18:52.883009+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Green roofs installed in Mediterranean climates delay stormwater runoff by 2 to 18 minutes and atten...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T16:18:53.549732+00:00",
+   "dateCreated": "2026-11-02T16:18:53.549732+00:00",
+   "dateModified": "2026-11-02T16:18:53.549732+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Higher initial substrate moisture levels in green roofs significantly reduce rainfall retention capa...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T16:18:54.345368+00:00",
+   "dateCreated": "2026-11-02T16:18:54.345368+00:00",
+   "dateModified": "2026-11-02T16:18:54.345368+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Incorporating recycled construction and demolition waste into green roof substrates maintains vegeta...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T16:18:55.137833+00:00",
+   "dateCreated": "2026-11-02T16:18:55.137833+00:00",
+   "dateModified": "2026-11-02T16:18:55.137833+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/4"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "rainfall water retention, winter temperature, Gr slope, intensives Gr, green roof, peak runoff flow, runoff delay, rainfall retention value, test beds characteristic, pilot unit, GR test beds, rainfall type, rainfall measurement, GR configuration, climate type, roof feature, Mediterranean climate, runoff coefficient, rainfall retention, retention value, reported value"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/1",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6542127"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Palermo"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Basel",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/7285161"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/5",
+   "https://schema.org/name": "Mediterranean Sea",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a2a4628b-9da3-4582-8222-5e7c8cb89f0a",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d64d01c8-330f-4daa-9b9c-900cf2408615"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a6464fbc-4b43-4ee8-87e1-5f082341efd4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/405ff9fa-d02d-45f7-a454-9e2280c4c3ed",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/83a4a391-ed77-4f65-849c-fef4a9d35c70",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2d16b7c7-ecd4-4dff-8e6a-8362e0765ed3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d64d01c8-330f-4daa-9b9c-900cf2408615",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/697ba91e-8c53-4eb9-b648-8e3c728a73ba",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d14d2166-aa07-43aa-a546-3ab3a54d6a3d"
+   },
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4436383-80f3-4844-9a57-2fe4bb441fe5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/01f4d90e-7f32-45e9-826f-3a36821f1bb5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/06620755-d304-4dc4-9889-c82d676c720a",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/1c2ffc61-5495-4c65-b84a-366f4f4fd3b3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1c2ffc61-5495-4c65-b84a-366f4f4fd3b3",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e0d27f50-f5ee-4ed3-878b-1ab2e2426eb2",
+   "name": "Knowledge Sector (EEA)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/01f4d90e-7f32-45e9-826f-3a36821f1bb5"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/321b9e0f-8b78-49f8-9d82-1a648c7fbbf8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d4595c7f-58a4-4538-a9ef-c5b9fb3f8242",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a6464fbc-4b43-4ee8-87e1-5f082341efd4"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d16b7c7-ecd4-4dff-8e6a-8362e0765ed3",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7f7b41e9-45d8-4892-83da-7333018eace5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/321b9e0f-8b78-49f8-9d82-1a648c7fbbf8"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e57e240-d95e-49b8-a49b-89dae2d2f017",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c4436383-80f3-4844-9a57-2fe4bb441fe5"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fb08f671-2817-448a-91ca-743ac49e40ea",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/de1af88a-4b9c-44d7-b148-9f9a6540ca73"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d192ae69-f97a-49c8-b9d4-3cb2aa18989e",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/405ff9fa-d02d-45f7-a454-9e2280c4c3ed"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d14d2166-aa07-43aa-a546-3ab3a54d6a3d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bc87b1a2-1714-48a3-8c14-75d5b4ce5998",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e61da49c-a9ee-474e-82a5-4afdf529ae0b",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bc87b1a2-1714-48a3-8c14-75d5b4ce5998"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/de1af88a-4b9c-44d7-b148-9f9a6540ca73",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

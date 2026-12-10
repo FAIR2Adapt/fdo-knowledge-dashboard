@@ -1,0 +1,462 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.1016/j.cities.2023.104295",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-10-21T13:56:20.882246+00:00",
+   "dateCreated": "2026-10-21T13:56:20.882246+00:00",
+   "dateModified": "2026-12-10 16:00:32.021270+00:00",
+   "contributor": [],
+   "name": "Assessing financial subsidies for green roofs: A micro-scale analysis of Lisbon (Portugal)",
+   "description": "Green roofs (GR) provide ecological, economic, and socio-environmental benefits reducing the negative effects of urbanization and improving cities' resilience to tackle climate change. However, from the private investors' perspective, GR are economic unfeasible making necessary the development of public incentive policies. The study aims to assess adequate methodologies to design GR financial subsidies at the city scale, considering the influence of green roofs' ecosystem services (ES). The initial hypothesis is that constant financial subsidies are suboptimal, and it is necessary to develop more granular approaches. A cumulative and incremental 3-level cost-benefit analysis (CBA) was performed at an urban micro-scale to allow the incorporation of environmental features in the monetary conversion of ES. Results confirm that positive ES provided by green roofs vary across the city. Consequently, constant values of financial subsidies at the city scale do not optimize public financial resources management, confirming the initial hypothesis. Moreover, findings reinforce the need to review the procedures for developing and granting public incentives at the municipal and/or macro-scale level for GR, especially as these solutions provide ES that are strongly influenced by environmental surrounding characteristics.",
+   "contentSize": 12570,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/10f2756e-a221-4754-8b90-d088ab4409e5/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Assessing financial subsidies for green roofs: A micro-scale analysis of Lisbon (Portugal).\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/07fed27a-1789-450e-bea7-b7d67b374dee"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3bc5af59-208c-4e78-8e4f-941034dd2717"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c3b8013-53d7-4eda-a63e-cc7ebdceffac"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6dab3b13-d1e3-4cbc-9f18-464f5fe0cbab"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8764361d-b889-4b20-b801-367ef7bae319"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8d4b0eef-073a-489b-919e-eefbdfb69256"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9a6b003f-2803-42b4-b986-ae783887eec1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b702bd5c-c4a3-4a68-9db0-7d77882a2fca"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b8c2566d-cacd-430a-ae7f-167cc6f90abd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cfab0e97-7985-40f7-b7d8-44528a09d038"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f4ffce8a-1f2b-49f6-9ec5-5e60629a6da5"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL"
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.cities.2023.104295",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Assessing financial subsidies for green roofs: A micro-scale analysis of Lisbon (Portugal)",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-1jvhgbb50hqhd"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T13:56:25.405051+00:00",
+   "dateCreated": "2026-10-21T13:56:25.405051+00:00",
+   "dateModified": "2026-10-21T13:56:25.405051+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.cities.2023.104295",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Green roofs (GR) provide ecological, economic, and socio-environmental benefits reducing the negative effects of urbanization and improving cities' resilience to tackle climate change. However, from the private investors' perspective, GR are economic unfeasible making necessary the development of public incentive policies. The study aims to assess adequate methodologies to design GR financial subsidies at the city scale, considering the influence of green roofs' ecosystem services (ES). The initial hypothesis is that constant financial subsidies are suboptimal, and it is necessary to develop more granular approaches. A cumulative and incremental 3-level cost-benefit analysis (CBA) was performed at an urban micro-scale to allow the incorporation of environmental features in the monetary conversion of ES. Results confirm that positive ES provided by green roofs vary across the city. Consequently, constant values of financial subsidies at the city scale do not optimize public financial resources management, confirming the initial hypothesis. Moreover, findings reinforce the need to review the procedures for developing and granting public incentives at the municipal and/or macro-scale level for GR, especially as these solutions provide ES that are strongly influenced by environmental surrounding characteristics."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/tiago-liberalesso-1jvhgbb50hqhd",
+   "foaf:familyName": "Liberalesso",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Tiago Liberalesso",
+   "foaf:givenName": "Tiago"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-1jvhgbb50hqhd",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Carlos Oliveira",
+   "name": "Carlos Oliveira Cruz",
+   "foaf:familyName": "Cruz"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0264-2751",
+   "bibo:issn": "0264-2751",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "name": "Cities",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0264-2751",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0264-2751"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1jvhgbb50hqhd",
+   "foaf:givenName": "Cristina Matos",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Silva",
+   "name": "Cristina Matos Silva"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Constant financial subsidies for green roofs at the city scale fail to optimize public resource mana...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T13:56:33.810581+00:00",
+   "dateCreated": "2026-10-21T13:56:33.810581+00:00",
+   "dateModified": "2026-10-21T13:56:33.810581+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/2",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/4"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "Gr thermal insulation capacity, money perspective, Gr adoption rate, Gr project, Gi solution, Gr benefit, incentive policy, cost- benefit analysis, green roof, design alternative, biodiversity value, water runoff management, avoided cost, costs and benefits, roof contribution, contribution to enhancing biodiversity, NPV outcome, NPV value, disposal cost, CBA outcome, GR project outflow, CBA model, installation cost"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "https://schema.org/name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/3",
+   "https://schema.org/name": "Tagus River",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2262787"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/4",
+   "https://schema.org/name": "Italy",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3175395"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d981063b-2d8e-4603-84bd-1f8c26998497",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cfab0e97-7985-40f7-b7d8-44528a09d038",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3949d808-9ba8-4582-9d64-4db1f0107d4d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3bc5af59-208c-4e78-8e4f-941034dd2717",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/be160713-2297-4ab1-aa84-fc4e4832451d"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8d4b0eef-073a-489b-919e-eefbdfb69256",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d981063b-2d8e-4603-84bd-1f8c26998497"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a6b003f-2803-42b4-b986-ae783887eec1",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9180504f-3088-41f5-8d62-ef49906ec126"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/07fed27a-1789-450e-bea7-b7d67b374dee",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8bebfdbd-c3c5-44ad-99a7-8ace65f0b724"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3f9428ae-79c7-49a8-b465-0cd0e9d66547",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9180504f-3088-41f5-8d62-ef49906ec126",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61d071d6-612d-424e-9aa3-0fbb5bb775e0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f4ffce8a-1f2b-49f6-9ec5-5e60629a6da5",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/61d071d6-612d-424e-9aa3-0fbb5bb775e0"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/be160713-2297-4ab1-aa84-fc4e4832451d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8764361d-b889-4b20-b801-367ef7bae319",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/66ece6f0-791c-40a4-83bb-b578047d0ac8"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66ece6f0-791c-40a4-83bb-b578047d0ac8",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a18196cc-eae5-4477-b9a0-b4e48fbe88fe",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/58e24c61-8793-48d8-a3cc-2b31ba90ceaa",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c3b8013-53d7-4eda-a63e-cc7ebdceffac",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/58e24c61-8793-48d8-a3cc-2b31ba90ceaa"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b702bd5c-c4a3-4a68-9db0-7d77882a2fca",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3f9428ae-79c7-49a8-b465-0cd0e9d66547"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b8c2566d-cacd-430a-ae7f-167cc6f90abd",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b2a9a029-9535-495b-8ba6-a57a9c311967"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b2a9a029-9535-495b-8ba6-a57a9c311967",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3949d808-9ba8-4582-9d64-4db1f0107d4d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6dab3b13-d1e3-4cbc-9f18-464f5fe0cbab",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a18196cc-eae5-4477-b9a0-b4e48fbe88fe"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8bebfdbd-c3c5-44ad-99a7-8ace65f0b724",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.1016/j.enbuild.2016.01.012",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA4cnNANhvbKGDix9A1qRbXwrlCQWoaPc-qXWDct5NUFo",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA6Ji5Y5X6_RLTDNNrHxj6H88WDHionYsxu29ZJ9OqrpU",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-02T15:06:22.841879+00:00",
+   "dateCreated": "2026-11-02T15:06:22.841879+00:00",
+   "dateModified": "2026-12-10 16:01:12.089974+00:00",
+   "contributor": [],
+   "name": "Green roofs energy performance in Mediterranean climate",
+   "description": "This paper quantifies green roofs energy savings which is a challenging topic, namely in Mediterranean climate with distinct heating and cooling seasons. The thermal behavior of a green roof case study in Lisbon, Portugal, was assessed through an experimental campaign during heating and cooling periods of the year of 2013. These experimental results were then used to calibrate a building energy simulation in EnergyPlus. After validation, the numerical model was used to compare the energy performance of intensive, semi-intensive and extensive green roofs. The three green roof types lead to similar heating energy needs but extensive green roof solution shows higher cooling energy needs than semi-intensive and intensive ones, of 2.8 and 5.9 times more, respectively. Furthermore, the performance of each type of green roof and different insulation properties was compared to traditional roof solutions. With no thermal insulation, extensive green roofs require 20% less energy use than black roofs and show a similar annual behavior than white roofs. Semi-intensive and intensive green roofs energy use is 60–70% and 45–60% lower than black and white roofs, respectively. Well insulated roofs do not take full advantage of evapotranspiration cooling effects, which is particularly noticeable when comparing with high reflective white roofs.",
+   "contentSize": 12426,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Green roofs energy performance in Mediterranean climate.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2df4a7bd-0dbf-4640-97c8-86f7a9652a42"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3274cc15-8d5e-4be5-813f-76073178ddb5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/64f6f85c-6088-442b-9e17-9eef3373dae8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/895aaab7-491f-464c-81db-846502c6b40a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8f560773-a2a3-458f-9fff-57273cc72942"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9a033609-87a0-44c2-aedf-826ea70acf2f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9ec989d3-9884-4808-b516-cc27773c8b39"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c1366dd9-6e06-420a-a900-8d26312f6d2f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d965873a-75e3-4eff-aa74-f43eb0c305e9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/da10280a-002a-4ae4-9069-3e26e715117d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e7f902bc-5698-4578-97fb-b19b14c215f5"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.enbuild.2016.01.012",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Green roofs energy performance in Mediterranean climate",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/cristina-m-silva-3atarmed2thay"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T15:06:27.308263+00:00",
+   "dateCreated": "2026-11-02T15:06:27.308263+00:00",
+   "dateModified": "2026-11-02T15:06:27.308263+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.enbuild.2016.01.012",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "This paper quantifies green roofs energy savings which is a challenging topic, namely in Mediterranean climate with distinct heating and cooling seasons. The thermal behavior of a green roof case study in Lisbon, Portugal, was assessed through an experimental campaign during heating and cooling periods of the year of 2013. These experimental results were then used to calibrate a building energy simulation in EnergyPlus. After validation, the numerical model was used to compare the energy performance of intensive, semi-intensive and extensive green roofs. The three green roof types lead to similar heating energy needs but extensive green roof solution shows higher cooling energy needs than semi-intensive and intensive ones, of 2.8 and 5.9 times more, respectively. Furthermore, the performance of each type of green roof and different insulation properties was compared to traditional roof solutions. With no thermal insulation, extensive green roofs require 20% less energy use than black roofs and show a similar annual behavior than white roofs. Semi-intensive and intensive green roofs energy use is 60–70% and 45–60% lower than black and white roofs, respectively. Well insulated roofs do not take full advantage of evapotranspiration cooling effects, which is particularly noticeable when comparing with high reflective white roofs."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/cristina-m-silva-3atarmed2thay",
+   "foaf:familyName": "Silva",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Cristina M. Silva",
+   "foaf:givenName": "Cristina M."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/marcelo-silva-3atarmed2thay",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Marcelo Silva",
+   "foaf:familyName": "Silva",
+   "foaf:givenName": "Marcelo"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/m-gloria-gomes-3atarmed2thay",
+   "foaf:familyName": "Gomes",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "M. GlÃ³ria",
+   "name": "M. GlÃ³ria Gomes"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0378-7788",
+   "name": "Energy and Buildings",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0378-7788",
+   "bibo:issn": "0378-7788",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0378-7788"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA4cnNANhvbKGDix9A1qRbXwrlCQWoaPc-qXWDct5NUFo",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: In the absence of thermal insulation, extensive green roofs reduce total annual energy consumption b...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T15:06:29.580835+00:00",
+   "dateCreated": "2026-11-02T15:06:29.580835+00:00",
+   "dateModified": "2026-11-02T15:06:29.580835+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA4cnNANhvbKGDix9A1qRbXwrlCQWoaPc-qXWDct5NUFo",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA6Ji5Y5X6_RLTDNNrHxj6H88WDHionYsxu29ZJ9OqrpU",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: In Mediterranean climates, extensive green roofs require 2.8 to 5.9 times more cooling energy than s...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T15:06:30.355309+00:00",
+   "dateCreated": "2026-11-02T15:06:30.355309+00:00",
+   "dateModified": "2026-11-02T15:06:30.355309+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA6Ji5Y5X6_RLTDNNrHxj6H88WDHionYsxu29ZJ9OqrpU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/product/1",
+   "https://schema.org/keywords": "green roof, roof solution, roof study, building energy simulation, black and white roof, roof case study, roof types lead, energy performance, roofs energy savings",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/2"
+    }
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/2",
+   "https://schema.org/name": "Lisbon",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/895aaab7-491f-464c-81db-846502c6b40a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e04f9bf9-81ff-47d5-84bb-9c40ee98339f"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c1366dd9-6e06-420a-a900-8d26312f6d2f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e35b0378-95ea-4219-b645-e29c0bd0bec7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/818a9fe9-c669-4407-ad86-88c809fc4ffd",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f2051575-d8f1-43e4-96ed-3af37fb31494",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/94e5e846-772a-4303-bdb6-95ec990f917c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8051568-8f7f-4b76-b779-26a753d42646",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f560773-a2a3-458f-9fff-57273cc72942",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f2051575-d8f1-43e4-96ed-3af37fb31494"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a033609-87a0-44c2-aedf-826ea70acf2f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0c1e900c-c658-45e3-875b-5139919479c0"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/da10280a-002a-4ae4-9069-3e26e715117d",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e8051568-8f7f-4b76-b779-26a753d42646"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3274cc15-8d5e-4be5-813f-76073178ddb5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/94e5e846-772a-4303-bdb6-95ec990f917c"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0c1e900c-c658-45e3-875b-5139919479c0",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e35b0378-95ea-4219-b645-e29c0bd0bec7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1d762cdc-1204-4b27-82ad-db6f85c686ef",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/11d6f412-0f21-4dd1-85e2-080f48f1f4e0",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/64f6f85c-6088-442b-9e17-9eef3373dae8",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/029f2128-9091-4d8d-aabe-c198847c5c66"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d965873a-75e3-4eff-aa74-f43eb0c305e9",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4dfca02a-1925-45eb-a04b-c77efdddf97a"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2df4a7bd-0dbf-4640-97c8-86f7a9652a42",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/11d6f412-0f21-4dd1-85e2-080f48f1f4e0"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/029f2128-9091-4d8d-aabe-c198847c5c66",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4dfca02a-1925-45eb-a04b-c77efdddf97a",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9ec989d3-9884-4808-b516-cc27773c8b39",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/1d762cdc-1204-4b27-82ad-db6f85c686ef"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7f902bc-5698-4578-97fb-b19b14c215f5",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/818a9fe9-c669-4407-ad86-88c809fc4ffd"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e04f9bf9-81ff-47d5-84bb-9c40ee98339f",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

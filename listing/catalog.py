@@ -132,7 +132,7 @@ def row_of(record: dict, specs: list, duplicate_title: bool) -> dict:
     return {"key": record["key"], "pid": record["pid"], "title": record["title"], "duplicate_title": duplicate_title,
             "description": description[:SHORT] + ("…" if len(description) > SHORT else ""),
             "resource_type": record["resource_type"], "keywords": record["keywords"], "authors": record["authors"],
-            "date": record["date"], "year": record["year"], "status": record["status"], "claims": len(record["claims"]),
+            "date": record["date"], "year": record["year"], "registered": record["registered"], "status": record["status"], "claims": len(record["claims"]),
             "claim_texts": [c["text"] for c in record["claims"] if c["text"]], "claim_kinds": [c["kind"] for c in record["claims"] if c["text"]],
             "incomplete": bool(record["source"]["record"]["unknown_terms"]),
             "facet_values": {spec["id"]: facet_values(record, spec) for spec in specs}}

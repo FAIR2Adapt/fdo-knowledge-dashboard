@@ -1,0 +1,528 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/folders/74fb5366-7b43-4eee-bcb8-b0c0dfcfd1ef",
+     "@type": "Dataset"
+    },
+    {
+     "@id": "https://doi.org/10.1016/j.buildenv.2015.05.019",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-10-21T14:15:42.060497+00:00",
+   "dateCreated": "2026-10-21T14:15:42.060497+00:00",
+   "dateModified": "2026-12-10 16:00:43.712360+00:00",
+   "contributor": [],
+   "name": "Climate change and thermal comfort in Southern Europe housing: A case study from Lisbon",
+   "description": "The world has been experiencing a significant increase in daily average temperatures per decade and climate change scenarios are projecting high probability of more frequent heat waves. In vulnerable regions, like Southern Europe, where most of the residential buildings still rely on natural ventilation for cooling, impact on thermal comfort can be significant in terms of health, well-being and also energy consumption. The question is particularly important for the existing building stock, which was not designed considering the projected future climate conditions and is prone to be subjected to interventions with the purpose of improving thermal performance. The study presents a vulnerability framework and methodology for the assessment of thermal comfort in existing dwellings in the context of climate change. Results relating to a 1960s typical building case study in Lisbon, Portugal, suggest that specific dwelling characteristics, such as orientation, and occupancy profiles are relevant when assessing vulnerability, suggesting significant differences, of up to 91% in discomfort hours on an annual basis. Furthermore, increased insulation seems to be effective in decreasing discomfort, as the best results (48% in discomfort hours decrease) stem from a context of external insulation for a heatwave situation. The methodology can be useful for assessing vulnerability in existing dwellings and its specific conditions. It can also contribute to understanding the effect of energy retrofitting measures in future climate conditions, assisting energy efficiency policies and decision-making regarding retrofit interventions.",
+   "contentSize": 13666,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/1bffc87b-d080-41ec-96b5-5f46ecbd76db/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Climate change and thermal comfort in Southern Europe housing: A case study from Lisbon.\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/product/1"
+   },
+   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0ebb8cb8-8d7b-4bb5-a530-58a9803828c5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/179dfd0b-9434-4d40-8f29-bf687a21664b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3e6b80cc-2821-49b5-b35e-d6d803ec3eca"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4278139f-e05a-479c-a761-f3aff0cab245"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/517cf2ef-d98c-4872-9e7a-15066978dafc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6f39745a-4720-436f-869d-c1a39f3f2b3a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6fa59a3e-4fe2-402c-804e-947e3923a9f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/827e00d8-5102-4dde-acc2-0603eaf36fa1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97ebe636-82da-4a94-a6e2-44be006076d0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d9320468-d3b0-4b31-9316-dc3260655a9b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e530b3bf-cbe3-4887-88a6-10f610215995"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/folders/74fb5366-7b43-4eee-bcb8-b0c0dfcfd1ef",
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/wf4ever#Folder"
+   ],
+   "name": "biblio"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.buildenv.2015.05.019",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Climate change and thermal comfort in Southern Europe housing: A case study from Lisbon",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/ricardo-barbosa-1zx9nbq6f0qkq"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:15:46.961204+00:00",
+   "dateCreated": "2026-10-21T14:15:46.961204+00:00",
+   "dateModified": "2026-10-21T14:15:46.961204+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.buildenv.2015.05.019",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "The world has been experiencing a significant increase in daily average temperatures per decade and climate change scenarios are projecting high probability of more frequent heat waves. In vulnerable regions, like Southern Europe, where most of the residential buildings still rely on natural ventilation for cooling, impact on thermal comfort can be significant in terms of health, well-being and also energy consumption. The question is particularly important for the existing building stock, which was not designed considering the projected future climate conditions and is prone to be subjected to interventions with the purpose of improving thermal performance. The study presents a vulnerability framework and methodology for the assessment of thermal comfort in existing dwellings in the context of climate change. Results relating to a 1960s typical building case study in Lisbon, Portugal, suggest that specific dwelling characteristics, such as orientation, and occupancy profiles are relevant when assessing vulnerability, suggesting significant differences, of up to 91% in discomfort hours on an annual basis. Furthermore, increased insulation seems to be effective in decreasing discomfort, as the best results (48% in discomfort hours decrease) stem from a context of external insulation for a heatwave situation. The methodology can be useful for assessing vulnerability in existing dwellings and its specific conditions. It can also contribute to understanding the effect of energy retrofitting measures in future climate conditions, assisting energy efficiency policies and decision-making regarding retrofit interventions."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/ricardo-barbosa-1zx9nbq6f0qkq",
+   "name": "Ricardo Barbosa",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Barbosa",
+   "foaf:givenName": "Ricardo"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/rui-santos-1zx9nbq6f0qkq",
+   "foaf:givenName": "Rui",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Rui Santos",
+   "foaf:familyName": "Santos"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0360-1323",
+   "bibo:issn": "0360-1323",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "name": "Building and Environment",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0360-1323",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0360-1323"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/romeu-vicente-1zx9nbq6f0qkq",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Vicente",
+   "name": "Romeu Vicente",
+   "foaf:givenName": "Romeu"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Climate change is projected to significantly increase the frequency of heat waves, leading to up to ...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:15:49.357239+00:00",
+   "dateCreated": "2026-10-21T14:15:49.357239+00:00",
+   "dateModified": "2026-10-21T14:15:49.357239+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Global daily average temperatures are rising at a statistically significant rate per decade, leading...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:15:50.170800+00:00",
+   "dateCreated": "2026-10-21T14:15:50.170800+00:00",
+   "dateModified": "2026-10-21T14:15:50.170800+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   },
+   "https://schema.org/name": "Europe"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "England",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6269131"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/3"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "IPCC definition, climate change context, building type, heatwave situation, ventilated building control, building envelope, building stock, building design, occupancy data, case-study building, weather data, Model construction, construction technique, PVC window, building control, building simulation, ventilation profile, simulation variant, ventilation strategy, window opening schedule, climate change simulation, weather file, dwelling characteristic, windows opening"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/2",
+   "https://schema.org/name": "France",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3017382"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/6",
+   "https://schema.org/name": "Mediterranean Sea",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/21e56a14-8303-47f1-8b42-b8ee19e4bb28",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6df5af96-5da8-4bc4-8511-14d3ac1181ee",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97ebe636-82da-4a94-a6e2-44be006076d0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a2c75c8f-325f-4eea-baf1-faa06f2c834b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6fa59a3e-4fe2-402c-804e-947e3923a9f4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/47a98b90-9905-4f1b-af50-8424fe453283"
+   },
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a2c75c8f-325f-4eea-baf1-faa06f2c834b",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e530b3bf-cbe3-4887-88a6-10f610215995",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2dbf7087-b028-4f6f-b911-dc2f64313bd7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4278139f-e05a-479c-a761-f3aff0cab245",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/89ca5189-2dff-4fd8-8648-4702b98b7350"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6f39745a-4720-436f-869d-c1a39f3f2b3a",
+   "name": "Knowledge Sector (EEA)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6df5af96-5da8-4bc4-8511-14d3ac1181ee"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/878af071-2b48-46c9-a306-031afbbaf0ec",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/827e00d8-5102-4dde-acc2-0603eaf36fa1",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/21e56a14-8303-47f1-8b42-b8ee19e4bb28"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/89ca5189-2dff-4fd8-8648-4702b98b7350",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/793a9990-6526-427d-a9ac-d62929ef4bf1",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/517cf2ef-d98c-4872-9e7a-15066978dafc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/793a9990-6526-427d-a9ac-d62929ef4bf1"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0ebb8cb8-8d7b-4bb5-a530-58a9803828c5",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/878af071-2b48-46c9-a306-031afbbaf0ec"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d9320468-d3b0-4b31-9316-dc3260655a9b",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e925d7c1-346a-4a9c-84c7-7cb43baba511"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47a98b90-9905-4f1b-af50-8424fe453283",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a06ec376-b986-48ac-a2ce-675bb663c239",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3e6b80cc-2821-49b5-b35e-d6d803ec3eca",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6a0142c7-ab6d-44af-b880-14920653d384"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/179dfd0b-9434-4d40-8f29-bf687a21664b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a06ec376-b986-48ac-a2ce-675bb663c239"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2dbf7087-b028-4f6f-b911-dc2f64313bd7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e925d7c1-346a-4a9c-84c7-7cb43baba511",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6a0142c7-ab6d-44af-b880-14920653d384",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

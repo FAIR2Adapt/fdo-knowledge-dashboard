@@ -1,0 +1,484 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.1016/j.ufug.2020.126650",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RARyRm0PWIBScDfMF9oVG4qxWliRvZ9IzP0m4OcIJngMI",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-03T12:10:04.602991+00:00",
+   "dateCreated": "2026-11-03T12:10:04.602991+00:00",
+   "dateModified": "2026-12-10 16:02:15.166670+00:00",
+   "contributor": [],
+   "name": "Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect",
+   "description": "Urban land covers affect the thermal characteristics of the city, such as the urban heat island (UHI) effect, potentially increasing energy demand to maintain comfortable indoor and outdoor temperatures. As the land patterns change, the capacity of the landscape to regulate the UHI can change. The aim of this paper is to explore how simulating land cover changes (LCC) may affect UHI using an ecosystem service matrix approach. A LCC model, illustrated in the case study of Lisbon, Portugal, was implemented to estimate the UHI effects over time starting from the modelling of land cover changes associated with the supply of local climate regulation service. Our results show that the capacity of urban landscape to mitigate the UHI effect has decreased since 1990, and will continue to decrease slightly until 2022 although more smoothly than between 1990 and 2000. This is because no substantial land cover changes have occurred after 2000 that required the transition between highest to lowest ecosystem service supplier landscapes. The proposed modelling approach may be refined and used to aiding the decision making process for urban planners in the placement of built structures and green spaces that have the capacity to regulate local climate.",
+   "contentSize": 12803,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/03a3b4ab-812c-471f-8fe9-5692939a9e8e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6899b53a-3242-4bbc-b8f3-29f2c44a34c4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6eca01b5-232d-4f6a-a790-338b1b792008"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/88839dd1-0c76-42c2-b0d2-2d9b8915e4fa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97e1a8a9-1871-443e-9fee-3cca285c00e0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cc91205a-af31-4886-853d-49e1667642fa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ccda2ee1-27b3-4a93-99fb-c87950d35f11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d405babe-a6be-4aac-84f3-4771d7491a8e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d622826c-d6f8-4acf-a2bd-b7ee49cab1af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dd9cc25f-c940-4687-b445-0d7d9396b627"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e2c02d26-cd61-4698-a0c8-2265fde3ff50"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.ufug.2020.126650",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/benedetto-rugani-2xxvqc98m4ec5"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:10:09.104674+00:00",
+   "dateCreated": "2026-11-03T12:10:09.104674+00:00",
+   "dateModified": "2026-11-03T12:10:09.104674+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.ufug.2020.126650",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Urban land covers affect the thermal characteristics of the city, such as the urban heat island (UHI) effect, potentially increasing energy demand to maintain comfortable indoor and outdoor temperatures. As the land patterns change, the capacity of the landscape to regulate the UHI can change. The aim of this paper is to explore how simulating land cover changes (LCC) may affect UHI using an ecosystem service matrix approach. A LCC model, illustrated in the case study of Lisbon, Portugal, was implemented to estimate the UHI effects over time starting from the modelling of land cover changes associated with the supply of local climate regulation service. Our results show that the capacity of urban landscape to mitigate the UHI effect has decreased since 1990, and will continue to decrease slightly until 2022 although more smoothly than between 1990 and 2000. This is because no substantial land cover changes have occurred after 2000 that required the transition between highest to lowest ecosystem service supplier landscapes. The proposed modelling approach may be refined and used to aiding the decision making process for urban planners in the placement of built structures and green spaces that have the capacity to regulate local climate."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/javier-babi-almenar-2xxvqc98m4ec5",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "BabÃ­ Almenar",
+   "foaf:givenName": "Javier",
+   "name": "Javier BabÃ­ Almenar"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/benedetto-rugani-2xxvqc98m4ec5",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Rugani",
+   "name": "Benedetto Rugani",
+   "foaf:givenName": "Benedetto"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/thomas-elliot-2xxvqc98m4ec5",
+   "foaf:familyName": "Elliot",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Thomas Elliot",
+   "foaf:givenName": "Thomas"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/1618-8667",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "1618-8667",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1618-8667",
+   "name": "Urban Forestry &amp; Urban Greening",
+   "bibo:issn": "1618-8667"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RARyRm0PWIBScDfMF9oVG4qxWliRvZ9IzP0m4OcIJngMI",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Transitions from high-capacity to low-capacity ecosystem service landscapes in urban areas significa...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:10:11.167321+00:00",
+   "dateCreated": "2026-11-03T12:10:11.167321+00:00",
+   "dateModified": "2026-11-03T12:10:11.167321+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RARyRm0PWIBScDfMF9oVG4qxWliRvZ9IzP0m4OcIJngMI",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/5",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2973495"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Talence"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   },
+   "https://schema.org/name": "Europe"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/1"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "lookup table, land cover-ecosystem service, buffering UHI effect, lcc model, UHI potential, Lisbon municipality study area, land cover class, ecosystem service matrix approach, climate regulation service, Lcr supply, LCC model to Lisbon's LCR, LCR result, Lcr demand, land cover map, LCR potential, buffering capacity, Lcr score, LCC in Lisbon, land cover mosaic, distance to Local Climate Regulation, impact table, UHI intensity, UHI result, UHI hot spot detection, UHI temperature, LCR supply"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6541469"
+   },
+   "https://schema.org/name": "Trento"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2960313"
+   },
+   "https://schema.org/name": "Luxemburg"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/spatial/2",
+   "https://schema.org/name": "Portugal",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dd9cc25f-c940-4687-b445-0d7d9396b627",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fcab954f-c61b-41b2-a2be-6141d7e7fd5e"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6899b53a-3242-4bbc-b8f3-29f2c44a34c4",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/68c451a9-8290-4964-bad8-87840f1d3296"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e2c02d26-cd61-4698-a0c8-2265fde3ff50",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f155a688-9b8f-4845-9ef5-2abb647709b9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d622826c-d6f8-4acf-a2bd-b7ee49cab1af",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8847345f-8df0-4118-b4c7-2bd915e4bac3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6eca01b5-232d-4f6a-a790-338b1b792008",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5a375237-5fd2-4419-a35d-6d23edf4eec7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fcab954f-c61b-41b2-a2be-6141d7e7fd5e",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f155a688-9b8f-4845-9ef5-2abb647709b9",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/88839dd1-0c76-42c2-b0d2-2d9b8915e4fa",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5b9ea384-b7de-48fe-9305-805bc9a36f32"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5a375237-5fd2-4419-a35d-6d23edf4eec7",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/03a3b4ab-812c-471f-8fe9-5692939a9e8e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c287695b-2700-4be4-b202-d255102ac695"
+   },
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e22abf22-015f-43c7-b0dc-676b217d15a5",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b9ea384-b7de-48fe-9305-805bc9a36f32",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccda2ee1-27b3-4a93-99fb-c87950d35f11",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4e3195ba-6f77-480a-8f0b-9d84b1a57887"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/889f6fa9-fe85-45c1-8b2a-e09d8f5f6ce7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/68c451a9-8290-4964-bad8-87840f1d3296",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8847345f-8df0-4118-b4c7-2bd915e4bac3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e3195ba-6f77-480a-8f0b-9d84b1a57887",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d405babe-a6be-4aac-84f3-4771d7491a8e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/889f6fa9-fe85-45c1-8b2a-e09d8f5f6ce7"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97e1a8a9-1871-443e-9fee-3cca285c00e0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e22abf22-015f-43c7-b0dc-676b217d15a5"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/86f0b7b9-4f13-4ecb-bfbb-cc90069f7a52",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cc91205a-af31-4886-853d-49e1667642fa",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/86f0b7b9-4f13-4ecb-bfbb-cc90069f7a52"
+   },
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c287695b-2700-4be4-b202-d255102ac695",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

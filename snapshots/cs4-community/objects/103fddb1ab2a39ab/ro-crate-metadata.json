@@ -1,0 +1,614 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/folders/05d915ab-e0c9-447f-81a4-6fc09bfcda9d",
+     "@type": "Dataset"
+    },
+    {
+     "@id": "https://doi.org/10.1016/j.uclim.2022.101333",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-06-17T19:28:22.754641+00:00",
+   "dateCreated": "2026-06-17T19:28:22.754641+00:00",
+   "dateModified": "2026-12-10 16:02:27.414180+00:00",
+   "contributor": [],
+   "name": "Navigating urban heat – Assessing the potential of a pedestrian routing tool",
+   "description": "Cities are experiencing unprecedented climate impacts related to increasing temperatures, which vary within a city due to the heterogenous nature of urban environments. Adapting urban areas to heat requires efforts on multiple levels from urban governance, spatial planning and design to adapting everyday activities. This paper presents the prototype of a pedestrian routing tool to support citizens in navigating urban heat, and the results of tests and interviews with 24 practitioners and experts in Portugal and Sweden. The study aims to assess how and to what extent a navigation tool on urban heat could support urban climate risk management, and to evaluate the potential of the tool to support everyday adaptation and increase citizen engagement. We explore what functionality and additional information would be required to make the tool useful and relevant for different user groups. Results indicate that (i) climate services that fit in your pocket increase access to climate information and have potential to guide everyday adaptation practices; and (ii) applications need to be contextualized and tailored to match the needs and decision contexts of the user through integration of relevant information or tools.",
+   "contentSize": 13212,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Navigating urban heat – Assessing the potential of a pedestrian routing tool.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/27f30a19-8b5d-493b-ae8a-9598147048e3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2c8e873b-675d-48a5-8f6a-b6924c258e5c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/48e9d193-fe83-448a-a1e0-af5f15e10e5d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/523485cd-9551-4cc1-9abe-9bd775bb0c48"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c3462d5-745f-48d5-9d9c-b1a39325a170"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/72794195-ce55-49d2-89bf-c277127bfc70"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/87e3ad4d-3534-45c2-a61d-38d9e0ac83c3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a6c7e33c-8069-4c33-b59e-d287ef081db0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b2b05217-3c3d-45a8-a021-af532d53a023"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c3d09495-64a3-4816-9ff4-8c31b4baba23"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d54c0c93-46d0-4326-a57a-128262b75687"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/folders/05d915ab-e0c9-447f-81a4-6fc09bfcda9d",
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/wf4ever#Folder"
+   ],
+   "name": "biblio"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.uclim.2022.101333",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Navigating urban heat – Assessing the potential of a pedestrian routing tool",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/a-monteiro-3qevppdpc1qx2"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-06-17T19:28:25.797557+00:00",
+   "dateCreated": "2026-06-17T19:28:25.797557+00:00",
+   "dateModified": "2026-06-17T19:28:25.797557+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.uclim.2022.101333",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Cities are experiencing unprecedented climate impacts related to increasing temperatures, which vary within a city due to the heterogenous nature of urban environments. Adapting urban areas to heat requires efforts on multiple levels from urban governance, spatial planning and design to adapting everyday activities. This paper presents the prototype of a pedestrian routing tool to support citizens in navigating urban heat, and the results of tests and interviews with 24 practitioners and experts in Portugal and Sweden. The study aims to assess how and to what extent a navigation tool on urban heat could support urban climate risk management, and to evaluate the potential of the tool to support everyday adaptation and increase citizen engagement. We explore what functionality and additional information would be required to make the tool useful and relevant for different user groups. Results indicate that (i) climate services that fit in your pocket increase access to climate information and have potential to guide everyday adaptation practices; and (ii) applications need to be contextualized and tailored to match the needs and decision contexts of the user through integration of relevant information or tools."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/a-monteiro-3qevppdpc1qx2",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "A. Monteiro",
+   "foaf:familyName": "Monteiro",
+   "foaf:givenName": "A."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/s-santos-cruz-3qevppdpc1qx2",
+   "name": "S. Santos Cruz",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "S.",
+   "foaf:familyName": "Santos Cruz"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/m-graca-3qevppdpc1qx2",
+   "foaf:givenName": "M.",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "M. GraÃ§a",
+   "foaf:familyName": "GraÃ§a"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/p-wallin-3qevppdpc1qx2",
+   "foaf:familyName": "Wallin",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "P.",
+   "name": "P. Wallin"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/t-opach-3qevppdpc1qx2",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "T.",
+   "foaf:familyName": "Opach",
+   "name": "T. Opach"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/t-s-neset-3qevppdpc1qx2",
+   "name": "T.-S. Neset",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Neset",
+   "foaf:givenName": "T.-S."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/j-k-rd-3qevppdpc1qx2",
+   "name": "J.K. RÃ¸d",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "RÃ¸d",
+   "foaf:givenName": "J.K."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/c-navarra-3qevppdpc1qx2",
+   "name": "C. Navarra",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Navarra",
+   "foaf:givenName": "C."
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2212-0955",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "name": "Urban Climate",
+   "bibo:issn": "2212-0955",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "2212-0955",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2212-0955"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/l-andersson-3qevppdpc1qx2",
+   "foaf:givenName": "L.",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Andersson",
+   "name": "L. Andersson"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/j-wilk-3qevppdpc1qx2",
+   "foaf:familyName": "Wilk",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "J.",
+   "name": "J. Wilk"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/9",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5333689"
+   },
+   "https://schema.org/name": "Campbell"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/6",
+   "https://schema.org/name": "Portugal",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/12"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/13"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/10"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/14"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/8"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "climate service, climate adaptation literature, background heat map overlay, climate risk management, journal homepage, climate resilience, climate impact, climate scenario, Linkoping Linkoping University, University of Porto, climate adaptation, user group, route suggestion, high temperature, heat zone, weather information, map overlay, route selection, weather warning, Porto participant"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/13",
+   "https://schema.org/name": "Norrköping",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2688368"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/15",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2633321"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Baltic Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Barcelona",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3128760"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2968815"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Paris"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/11",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2694762"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Linköping"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/10",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6173577"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vaughan"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2921044"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Germany"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Trondheim",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3133880"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/12",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6458924"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Porto"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/14",
+   "https://schema.org/name": "Atlantic Ocean",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/2",
+   "https://schema.org/name": "Sweden",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2661886"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/5",
+   "https://schema.org/name": "Amsterdam",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2759794"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/spatial/8",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c3462d5-745f-48d5-9d9c-b1a39325a170",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bbd591e1-fb22-4512-a3d2-3b39c13edc29"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/523485cd-9551-4cc1-9abe-9bd775bb0c48",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3faa234b-7712-449c-9d6f-3beccd3cf810"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a6c7e33c-8069-4c33-b59e-d287ef081db0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4e2cdf34-e510-43d4-91f1-b9f9ae5002a9"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/38ef624e-148d-461c-8710-4ac0775fd403",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/48e9d193-fe83-448a-a1e0-af5f15e10e5d",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9588bd2c-5031-4a6b-92cb-bb54c1f35122"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e2cdf34-e510-43d4-91f1-b9f9ae5002a9",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5e6ada2d-f5ea-425c-885c-259abf1db495",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6fec53f4-e462-46d0-b2a5-9f10e4ad5002",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ab707627-e4df-4bd5-b4fc-b23fdb18a3bb",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2c8e873b-675d-48a5-8f6a-b6924c258e5c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5e6ada2d-f5ea-425c-885c-259abf1db495"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ef37eb22-bb06-4f6c-92d1-f3c43c9aace4",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b2b05217-3c3d-45a8-a021-af532d53a023",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/38ef624e-148d-461c-8710-4ac0775fd403"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9588bd2c-5031-4a6b-92cb-bb54c1f35122",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/72794195-ce55-49d2-89bf-c277127bfc70",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6fec53f4-e462-46d0-b2a5-9f10e4ad5002"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d54c0c93-46d0-4326-a57a-128262b75687",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ef37eb22-bb06-4f6c-92d1-f3c43c9aace4"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87e3ad4d-3534-45c2-a61d-38d9e0ac83c3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7b1eeb4b-aa46-4a1a-82fd-1e8a37483e16"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e93a7e40-197c-4a28-a2e1-500dee385d2a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b1eeb4b-aa46-4a1a-82fd-1e8a37483e16",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/27f30a19-8b5d-493b-ae8a-9598147048e3",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e93a7e40-197c-4a28-a2e1-500dee385d2a"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c3d09495-64a3-4816-9ff4-8c31b4baba23",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ab707627-e4df-4bd5-b4fc-b23fdb18a3bb"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bbd591e1-fb22-4512-a3d2-3b39c13edc29",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3faa234b-7712-449c-9d6f-3beccd3cf810",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

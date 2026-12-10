@@ -131,10 +131,10 @@ export function homeHtml(cat) {
                      cat.counts.multi_typed > 0 ? "a resource with several types is counted in each group" : "",
                      cat.counts.not_usable ? `${plural(cat.counts.not_usable, "resource")} of the collection cannot be shown; the list says why` : ""].filter(Boolean);
   const declared = cat.counts.usable - notStated;
-  const filled = cards.filter((c) => c.n), empties = cards.filter((c) => !c.n);
-  const shown = declared > 0 ? filled : cat.counts.usable ? cards : [];
+  const recent = [...cat.rows].sort((a, b) => (b.registered || "").localeCompare(a.registered || "")).slice(0, CAROUSEL);
+  const shown = cat.counts.usable ? cards : [];                                  // every configured category, a zero card included
   const browse = declared > 0 || shown.length
-    ? `${shown.length ? `<div class="metric-grid">${shown.map(metricCard).join("")}</div>` : ""}<p class="count-line">${from}${countLine.join(" · ")}</p>${declared > 0 && empties.length ? `<p class="count-line">No resource states the type: ${empties.map((c) => esc(c.label)).join(", ")}.</p>` : ""}`
+    ? `${shown.length ? `<div class="metric-grid">${shown.map(metricCard).join("")}</div>` : ""}<p class="count-line">${from}${countLine.join(" · ")}</p>`
     : `<div class="summary-box"><p class="summary"><b>${plural(cat.counts.usable, "resource")}</b>${cat.counts.usable ? ` · <a href="${typesHref([cat.not_stated])}">${notStated} without a declared type</a>` : ""}${cat.counts.not_usable ? ` · ${plural(cat.counts.not_usable, "resource")} cannot be shown` : ""}</p>
         <p class="dim small">${cat.counts.usable ? `No resource declares a resource type, so there are no counts by type: ${cards.length ? `the categories (${cards.map((c) => esc(c.label.toLowerCase())).join(", ")})` : "the count cards"} stay empty until a resource states one.` : esc(coll.explanation || "No resource of this collection can be shown.")}</p>
         ${cat.counts.usable ? `<a class="pill-btn" href="#/resources">Browse the resources</a>` : ""}</div>`;
@@ -155,7 +155,11 @@ export function homeHtml(cat) {
     <section class="home-section"><h2><span class="section-symbol" aria-hidden="true"><img class="icon-img" src="assets/icons/browse.png" alt=""></span>Browse our resources</h2>
       ${browse}
       ${coll.explanation && declared > 0 ? `<p class="state">${esc(coll.explanation)}</p>` : ""}
-    </section>`;
+    </section>
+    ${recent.length ? `<section class="home-section"><h2><span class="section-symbol" aria-hidden="true"><img class="icon-img" src="assets/icons/browse.png" alt=""></span>Recently added</h2>
+      <ol class="list-grid result-cards">${recent.map(cardHtml).join("")}</ol>
+      <p class="count-line"><a class="pill-btn" href="#/resources">All ${plural(cat.counts.usable, "resource")}</a> · newest registrations at the source first</p>
+    </section>` : ""}`;
 }
 
 // ---- ask: a conversation; each assistant turn shows the service's status and the resources it rests on ----
@@ -265,7 +269,7 @@ export function discoveryHtml(d) {
 }
 
 // ---- list ---------------------------------------------------------------------------------
-export const CAROUSEL = 3;                                     // cards per carousel page
+export const CAROUSEL = 9;                                     // cards per carousel page, three rows of the three-column grid
 export const LIST_PAGE = 10;                                   // rows per page of the catalogue layout
 export const listLayout = (cat) => ((cat?.site || {}).resources_layout === "catalogue" ? "catalogue" : "cards");
 export const pageStep = (cat) => (listLayout(cat) === "catalogue" ? LIST_PAGE : CAROUSEL);
@@ -444,7 +448,7 @@ function cardHtml(row) {
     <h3 id="t-${esc(row.key)}">${esc(row.title)}</h3>
     ${meta ? `<span class="meta">${meta}</span>` : ""}
     ${row.duplicate_title ? `<span class="meta dim">identifier …/${esc(tail(row.pid))}</span>` : ""}
-    ${row.keywords.length ? `<span class="tags">${row.keywords.slice(0, 3).map((k, i) => `<span class="tag ${TONES[i % TONES.length]}">${esc(k)}</span>`).join("")}</span>` : ""}</a></li>`;
+    ${row.keywords.length ? `<span class="tags">${row.keywords.slice(0, 3).map((k) => `<span class="tag">${esc(k)}</span>`).join("")}</span>` : ""}</a></li>`;
 }
 
 function notShownHtml(cat) {
@@ -473,7 +477,7 @@ export function resourceHtml(cat, rec, backHash) {
       <h1>${esc(rec.title)}</h1>
       ${rec.authors.length ? `<p class="authors">${esc(rec.authors.join("; "))}</p>` : ""}
       ${rec.description ? descriptionHtml(rec.description) : `<p class="lead dim">${notRead(rec, "description") ? "Description not read by this site." : "No description stated."}</p>`}
-      ${rec.keywords.length ? `<p class="tags">${rec.keywords.map((k, i) => `<a class="tag ${TONES[i % TONES.length]}" href="${keywordFacet ? facetHash(keywordFacet.id, k) : "#/resources"}">${esc(k)}</a>`).join("")}</p>` : ""}
+      ${rec.keywords.length ? `<p class="tags">${rec.keywords.map((k) => `<a class="tag" href="${keywordFacet ? facetHash(keywordFacet.id, k) : "#/resources"}">${esc(k)}</a>`).join("")}</p>` : ""}
       ${unread ? `<p class="warn-line">Parts of this record could not be read (${unread}), so some of its information may be missing below.</p>` : ""}
       ${isHttp(rec.pid) ? `<a class="pill-btn solid" href="${esc(rec.pid)}" rel="noopener noreferrer" target="_blank">View original source</a>` : ""}
     </article>

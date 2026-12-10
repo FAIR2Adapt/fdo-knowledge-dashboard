@@ -1,0 +1,625 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/folders/f4b310f4-0a10-4184-9ab7-9b9379415039",
+     "@type": "Dataset"
+    },
+    {
+     "@id": "https://doi.org/10.1371/journal.pone.0203666",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-06-17T19:47:54.625764+00:00",
+   "dateCreated": "2026-06-17T19:47:54.625764+00:00",
+   "dateModified": "2026-12-10 14:36:22.153230+00:00",
+   "contributor": [],
+   "name": "Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes",
+   "description": "The nature of species distribution boundaries is a key subject in ecology and evolution. Edge populations are potentially more exposed to climate-related environmental pressures. Despite research efforts, little is known about variability in fitness-related traits in leading (i.e., colder, high latitude) versus trailing (i.e., warmer, low latitude) edge populations. We tested whether the resilience, i.e. the resistance and recovery, of key traits differs between a distributional cold (Greenland) and warm (Portugal) range edge population of two foundation marine macrophytes, the intertidal macroalga Fucus vesiculosus and the subtidal seagrass Zostera marina. The resistance and recovery of edge populations to elevated seawater temperatures was compared under common experimental conditions using photosynthetic efficiency and expression of heat shock proteins (HSP). Cold and warm edge populations differed in their response, but this was species specific. The warm edge population of F. vesiculosus showed higher thermal resistance and recovery whereas the cold leading edge was less tolerant. The opposite was observed in Z. marina, with reduced recovery at the warm edge, while the cold edge was not markedly affected by warming. Our results confirm that differentiation of thermal stress responses can occur between leading and trailing edges, but such responses depend on local population traits and are thus not predictable just based on thermal pressures.",
+   "contentSize": 26935,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/18333528-51b0-4d3f-9219-9b0ad67ceb26"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4b0da7ea-ab07-4bb6-8a1e-5f81be39ee4e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4df619e0-233c-4a6f-9e11-7ea5495d9ae7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5ff74f97-f19b-4a86-833e-45a0dc3894d2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8a63cc5f-3bef-483b-9663-4033b04590b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a63fe74c-3971-4b05-893e-6a49945f16ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a9ff17a5-ce44-43aa-8c68-10e8913cf1da"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/aa17951e-33bf-4249-bfa2-617b56b89d5f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c0e28ac5-ec36-4dd1-a355-a33fa12dfee6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dcf6d3ff-54ea-43e2-af44-f06c359d7464"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ddbbb7df-02e6-4cd1-b9a1-4a56a7af0176"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/folders/f4b310f4-0a10-4184-9ab7-9b9379415039",
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/wf4ever#Folder"
+   ],
+   "name": "biblio"
+  },
+  {
+   "@id": "https://doi.org/10.1371/journal.pone.0203666",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/aschwin-h-engelen-2zdn7w1pxa40f"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-06-17T19:47:57.304601+00:00",
+   "dateCreated": "2026-06-17T19:47:57.304601+00:00",
+   "dateModified": "2026-06-17T19:47:57.304601+00:00",
+   "contentUrl": "https://doi.org/10.1371/journal.pone.0203666",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "The nature of species distribution boundaries is a key subject in ecology and evolution. Edge populations are potentially more exposed to climate-related environmental pressures. Despite research efforts, little is known about variability in fitness-related traits in leading (i.e., colder, high latitude) versus trailing (i.e., warmer, low latitude) edge populations. We tested whether the resilience, i.e. the resistance and recovery, of key traits differs between a distributional cold (Greenland) and warm (Portugal) range edge population of two foundation marine macrophytes, the intertidal macroalga Fucus vesiculosus and the subtidal seagrass Zostera marina. The resistance and recovery of edge populations to elevated seawater temperatures was compared under common experimental conditions using photosynthetic efficiency and expression of heat shock proteins (HSP). Cold and warm edge populations differed in their response, but this was species specific. The warm edge population of F. vesiculosus showed higher thermal resistance and recovery whereas the cold leading edge was less tolerant. The opposite was observed in Z. marina, with reduced recovery at the warm edge, while the cold edge was not markedly affected by warming. Our results confirm that differentiation of thermal stress responses can occur between leading and trailing edges, but such responses depend on local population traits and are thus not predictable just based on thermal pressures."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/dorte-krause-jensen-2zdn7w1pxa40f",
+   "foaf:givenName": "Dorte",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Krause-Jensen",
+   "name": "Dorte Krause-Jensen"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/marcio-a-g-coelho-2zdn7w1pxa40f",
+   "foaf:familyName": "Coelho",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "MÃ¡rcio A. G. Coelho",
+   "foaf:givenName": "MÃ¡rcio A. G."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/aschwin-h-engelen-2zdn7w1pxa40f",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Aschwin H.",
+   "name": "Aschwin H. Engelen",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0002-9579-9606"
+   },
+   "foaf:familyName": "Engelen"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/catarina-f-mota-2zdn7w1pxa40f",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Mota",
+   "foaf:givenName": "Catarina F.",
+   "name": "Catarina F. Mota"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/1932-6203",
+   "name": "PLOS ONE",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "1932-6203",
+   "bibo:issn": "1932-6203",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1932-6203"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/guillermo-diaz-pulido-2zdn7w1pxa40f",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Guillermo",
+   "name": "Guillermo Diaz-Pulido",
+   "foaf:familyName": "Diaz-Pulido"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/ester-a-serrao-2zdn7w1pxa40f",
+   "foaf:familyName": "Serrao",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Ester A.",
+   "name": "Ester A. Serrao"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/nuria-marba-2zdn7w1pxa40f",
+   "foaf:familyName": "MarbÃ ",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "NÃºria",
+   "name": "NÃºria MarbÃ "
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/gareth-a-pearson-2zdn7w1pxa40f",
+   "foaf:givenName": "Gareth A.",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Pearson",
+   "name": "Gareth A. Pearson"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/13"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/16"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/14"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/17"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/12"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/10"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/2"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "heat-shock response, seagrasses of the genus Zostera, macrophyte canopy, heat shock, edge population, population persistence, seagrass root, Z. marina, leaf clip holder, seawater surface temperatures, mean seawater surface temperature, macrophyte response, temperature treatment, Fucus vesiculosus, ClpB chaperone, quantum yield, data matrix, folded protein, effects of edge"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/17",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Nuuk",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3421319"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/5",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2268339"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Faro"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/11",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/4482348"
+   },
+   "https://schema.org/name": "North Carolina"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/3",
+   "https://schema.org/name": "Portugal",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/9",
+   "https://schema.org/name": "Morocco",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2542007"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/13",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2633321"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Baltic Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/15",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/10",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6252001"
+   },
+   "https://schema.org/name": "United States of America"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Greenland",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3425505"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/6",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2614030"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Silkeborg"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/4",
+   "https://schema.org/name": "Spain",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2510769"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/12",
+   "https://schema.org/name": "Atlantic Ocean",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/2",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2077456"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Australia"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/16",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/577742"
+   },
+   "https://schema.org/name": "White Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/7",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2624652;6475098"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Århus"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/8",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2921044"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Germany"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/14",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/96542e5d-7ffc-4c9e-89c6-9855dd7487f3",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a63fe74c-3971-4b05-893e-6a49945f16ae",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/47c7c050-e13e-488d-afb4-f8a80fb94be5"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/11e6be76-02b5-4eb1-9589-f5d373a11fcb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4df619e0-233c-4a6f-9e11-7ea5495d9ae7",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6b9558f8-7543-4262-8ced-12fc43b26255"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aa17951e-33bf-4249-bfa2-617b56b89d5f",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7331560a-d02d-4134-b77b-2f55e4caf239"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/abee166b-bb0e-4fb6-9c31-5060cfa4bce8",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47c7c050-e13e-488d-afb4-f8a80fb94be5",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6b9558f8-7543-4262-8ced-12fc43b26255",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5ff74f97-f19b-4a86-833e-45a0dc3894d2",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/288dd93c-72dd-41a2-9316-be1a1e0915c6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/288dd93c-72dd-41a2-9316-be1a1e0915c6",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/18333528-51b0-4d3f-9219-9b0ad67ceb26",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/abee166b-bb0e-4fb6-9c31-5060cfa4bce8"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ddbbb7df-02e6-4cd1-b9a1-4a56a7af0176",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3d7b5fcc-c123-4ca7-932b-cb5995932318"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7331560a-d02d-4134-b77b-2f55e4caf239",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c0e28ac5-ec36-4dd1-a355-a33fa12dfee6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9aad49a0-7f05-4386-b468-8d157f0f2d97"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8a63cc5f-3bef-483b-9663-4033b04590b9",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/96542e5d-7ffc-4c9e-89c6-9855dd7487f3"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dcf6d3ff-54ea-43e2-af44-f06c359d7464",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/11e6be76-02b5-4eb1-9589-f5d373a11fcb"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3d7b5fcc-c123-4ca7-932b-cb5995932318",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e47becfe-5457-435e-b515-f66d9f0fe8d3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4b0da7ea-ab07-4bb6-8a1e-5f81be39ee4e",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e47becfe-5457-435e-b515-f66d9f0fe8d3"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9aad49a0-7f05-4386-b468-8d157f0f2d97",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/06a0898e-2e7f-47f9-a69d-9ec423a1d77f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a9ff17a5-ce44-43aa-8c68-10e8913cf1da",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/06a0898e-2e7f-47f9-a69d-9ec423a1d77f"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

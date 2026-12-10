@@ -1,0 +1,558 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.3390/atmos9010012",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAW0hoWi5NAVud0JVWBGn-VOgL9nuwr4SNWO8Rl-NqVD4",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-03T13:45:56.629581+00:00",
+   "dateCreated": "2026-11-03T13:45:56.629581+00:00",
+   "dateModified": "2026-12-10 16:04:07.924280+00:00",
+   "contributor": [],
+   "name": "The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal",
+   "description": "Based upon the case of Lisbon, this article examined the in-situ effects of vegetation upon pedestrian thermal comfort levels. Focussing specifically upon the historic quarter that often witnesses the highest Tamb values and Urban Heat Island (UHI) intensities during the summer, the most common urban canyon cases (UCCs) were modelled, along with one of the most commonly used vegetative semi-deciduous species found in the city, Tipuana tipu. Based upon a reference point (RP) system, the assessments were undertaken through the use of a new version of the SkyHelios model, local obtained Grad values, and the modified physiologically equivalent temperature (mPET) index calculated through the human-biometeorological model RayMan. The study identified the in-situ thermo-physiological influences of Tipuana tipu during different periods of the year: (1) during the summer, which revealed considerable reductions of PET/mPET of up to 15.6 °C/11.6 °C during a very hot day (where daily maximum Tamb surpassed 35 °C); and (2) during the winter, which revealed the risks of oversharing as a result of the species keeping its foliage during the winter with reductions of PET/mPET of up to 2.7 °C/2.6 °C. Furthermore, the study utilised the climate tourism/transfer information scheme (CTIS) to categorise and facilitate the interpretation of the results.",
+   "contentSize": 13567,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/10f8f5e5-ec93-4d86-bd11-125cdaa89135"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/571894fb-3413-4e6b-a9e5-9eca431b168a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8747068b-b7d5-4886-9d11-223fb66e4558"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9b998a0c-a4dd-4efb-9520-7f1c964250af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9dc42026-f7d9-4cfc-ad7c-636ea102c020"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bfc2ce63-149c-466f-8cf5-24871aa9a925"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c049428e-7445-4add-9645-4f6fe5c85dd7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c37c8201-7f6b-4b6f-89e9-24b854070bcf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c82bacb7-a030-4fd3-817b-294ffa724849"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d742b6ca-8584-44dc-8479-0a6da652f09d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fa3b0b87-e47b-471a-810b-5de15ab02a11"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/product/1"
+   }
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.3390/atmos9010012",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/andreas-matzarakis-256eatx9tud41"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T13:46:01.296866+00:00",
+   "dateCreated": "2026-11-03T13:46:01.296866+00:00",
+   "dateModified": "2026-11-03T13:46:01.296866+00:00",
+   "contentUrl": "https://doi.org/10.3390/atmos9010012",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Based upon the case of Lisbon, this article examined the in-situ effects of vegetation upon pedestrian thermal comfort levels. Focussing specifically upon the historic quarter that often witnesses the highest Tamb values and Urban Heat Island (UHI) intensities during the summer, the most common urban canyon cases (UCCs) were modelled, along with one of the most commonly used vegetative semi-deciduous species found in the city, Tipuana tipu. Based upon a reference point (RP) system, the assessments were undertaken through the use of a new version of the SkyHelios model, local obtained Grad values, and the modified physiologically equivalent temperature (mPET) index calculated through the human-biometeorological model RayMan. The study identified the in-situ thermo-physiological influences of Tipuana tipu during different periods of the year: (1) during the summer, which revealed considerable reductions of PET/mPET of up to 15.6 °C/11.6 °C during a very hot day (where daily maximum Tamb surpassed 35 °C); and (2) during the winter, which revealed the risks of oversharing as a result of the species keeping its foliage during the winter with reductions of PET/mPET of up to 2.7 °C/2.6 °C. Furthermore, the study utilised the climate tourism/transfer information scheme (CTIS) to categorise and facilitate the interpretation of the results."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/andreas-matzarakis-256eatx9tud41",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0003-3076-555X"
+   },
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Andreas",
+   "name": "Andreas Matzarakis",
+   "foaf:familyName": "Matzarakis"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/maria-matos-silva-256eatx9tud41",
+   "name": "Maria Matos Silva",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Maria",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0003-4608-3975"
+   },
+   "foaf:familyName": "Matos Silva"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2073-4433",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2073-4433",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "bibo:issn": "2073-4433",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "2073-4433",
+   "name": "Atmosphere"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/dominik-frohlich-256eatx9tud41",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0002-5360-5930"
+   },
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "FrÃ¶hlich",
+   "foaf:givenName": "Dominik",
+   "name": "Dominik FrÃ¶hlich"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/andre-santos-nouri-256eatx9tud41",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0001-8084-3339"
+   },
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Andre Santos Nouri",
+   "foaf:familyName": "Santos Nouri",
+   "foaf:givenName": "Andre"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAW0hoWi5NAVud0JVWBGn-VOgL9nuwr4SNWO8Rl-NqVD4",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: The semi-deciduous tree species Tipuana tipu reduces pedestrian thermal stress in urban canyons on d...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T13:46:03.599141+00:00",
+   "dateCreated": "2026-11-03T13:46:03.599141+00:00",
+   "dateModified": "2026-11-03T13:46:03.599141+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAW0hoWi5NAVud0JVWBGn-VOgL9nuwr4SNWO8Rl-NqVD4",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c37c8201-7f6b-4b6f-89e9-24b854070bcf",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/514f4c32-e43d-43d2-9ea6-332e1c916427"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/49bbdc65-9b77-43cd-9916-a9d8c46b6d03",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9dc42026-f7d9-4cfc-ad7c-636ea102c020",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/66eb98c5-7198-4b68-9e69-6dacf0d4e9a3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/af4d935d-9d2e-40b5-b6fd-2f8c97810af2",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/10f8f5e5-ec93-4d86-bd11-125cdaa89135",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/289b60c7-fe39-4f6c-a144-a28791d1a747"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/289b60c7-fe39-4f6c-a144-a28791d1a747",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a931c83-8810-427c-9ed5-7c99cd17a049",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8747068b-b7d5-4886-9d11-223fb66e4558",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/49bbdc65-9b77-43cd-9916-a9d8c46b6d03"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/571894fb-3413-4e6b-a9e5-9eca431b168a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/39a77812-a289-4d7c-96d4-0e6e64d70b63"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c049428e-7445-4add-9645-4f6fe5c85dd7",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9572a6e8-7289-42b9-a204-bcbee533311d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66eb98c5-7198-4b68-9e69-6dacf0d4e9a3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9b998a0c-a4dd-4efb-9520-7f1c964250af",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/25d3bc2f-9f55-4305-86a8-c09906e950c9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d742b6ca-8584-44dc-8479-0a6da652f09d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4423f6b1-ee30-4d47-8435-94e3a04b702f"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bfc2ce63-149c-466f-8cf5-24871aa9a925",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9a931c83-8810-427c-9ed5-7c99cd17a049"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/39a77812-a289-4d7c-96d4-0e6e64d70b63",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c82bacb7-a030-4fd3-817b-294ffa724849",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/af4d935d-9d2e-40b5-b6fd-2f8c97810af2"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4423f6b1-ee30-4d47-8435-94e3a04b702f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/514f4c32-e43d-43d2-9ea6-332e1c916427",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e74c465e-9eda-4895-9e99-cd508a7ccecf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9572a6e8-7289-42b9-a204-bcbee533311d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa3b0b87-e47b-471a-810b-5de15ab02a11",
+   "name": "Knowledge Sector (EEA)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e74c465e-9eda-4895-9e99-cd508a7ccecf"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25d3bc2f-9f55-4305-86a8-c09906e950c9",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/2",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Algeciras",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2522013"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/3",
+   "https://schema.org/name": "Lisbon",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2262787"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Tagus River"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/10"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "Tipuana tipu, transfer information scheme, modified physiologically equivalent temperature, Tamb value, Tamb Rh V1.1 Okt, extracted data, northwest wind, University of Lisbon, flux assessment, field recording, evapotranspiration effect, amount radiation, tree composition, attenuation radiation level, shading tree, wind field, cosine of the azimuth angle, planner SVF, proj × cos, impact of a pixel"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/9",
+   "https://schema.org/name": "Wilaya de Ghardaia",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2496045"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/5",
+   "https://schema.org/name": "Freiburg",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2925177"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/1",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2825297"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Stuttgart"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/7",
+   "https://schema.org/name": "Camaguey",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3566067"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/10",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3128760"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Barcelona"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/8",
+   "https://schema.org/name": "Putrajaya",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/1996552"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/11",
+   "https://schema.org/name": "Obcina Grad",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3199766"
+   }
+  }
+ ]
+}

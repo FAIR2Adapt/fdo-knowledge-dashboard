@@ -1,0 +1,658 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/folders/208f338e-389c-4e70-8ecf-991389d596c5",
+     "@type": "Dataset"
+    },
+    {
+     "@id": "https://doi.org/10.1016/j.scitotenv.2020.142332",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA6F6QwhjI31fiL4lMvao8BSQZfFgAMaOne1DS0r-oVGw",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA4bFOsUwOcyqcH28-DbSm0WOefMno3cnylHyuJyDseEg",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAcgMXqoDKVKhNTIM6YDK_e4RHpgb-0Gs92r_CKujQklA",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA7SgTV6fmJ5ZHYslQyIq0l6Hw7_9Ni2Xp3rw9h3lqhXg",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-10-21T14:39:19.656473+00:00",
+   "dateCreated": "2026-10-21T14:39:19.656473+00:00",
+   "dateModified": "2026-12-10 15:31:19.027031+00:00",
+   "contributor": [],
+   "name": "Drought effects on specific-cause mortality in Lisbon from 1983 to 2016: Risks assessment by gender and age groups",
+   "description": "Portugal (Southwestern Europe) experiences a high incidence of dry hazards such as drought, a phenomenon  that entails a notable burden of morbidity and mortality worldwide. For the first time in the Lisbon district, a  time-series study was conducted to evaluate the impact of drought measured by the Standardised  Precipitation Index (SPI) and Standardised Precipitation-Evapotranspiration Index (SPEI) on the daily  natural, circulatory, and respiratory mortality from 1983 to 2016. An assessment by gender and adult age  population groups (45–64, 65–74, ≥75 years old) was included. To estimate the relative risks and attributable  risks, generalised linear models with a Poisson link were used. Additionally, the influence of heatwaves and  atmospheric pollution for the period from 2007 to 2016 (available period for pollution data) was considered.  The main findings indicate statistically significant associations between drought conditions and all analysed  causes of mortality. Moreover, SPEI shows an improved capability to reflect the different risks. People in the  45–64 year- old group did not indicate any significant influence in any of the cases, whereas the oldest  groups had the highest risk. The drought effects on mortality among the population varied across the  different study periods, and in general, the men population was affected more than the women population  (except for the SPEI and circulatory mortality during the long study period). The short-term influence of  droughts on mortality could be explained primarily by the effect of heatwaves and pollution; however, when  both gender and age were considered in the Poisson models, the effect of drought also remained statistically  significant when all climatic phenomena were included for specific groups of the total population and men. This type of study facilitates a better understanding of the population at risk and allows the development of  more effective measures to mitigate the drought effects on the population.",
+   "contentSize": 15476,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/85397f60-b9d0-4b4c-9392-f762c3fe21ef/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Drought effects on specific-cause mortality in Lisbon from 1983 to 2016: Risks assessment by gender and age groups.\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/product/1"
+   },
+   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0622f0cc-925d-487e-bedb-507d7c65d884"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/09428970-ce0f-4063-b417-a4302f221e53"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/41a7e1ae-39ac-4dcc-a565-4c8336ba1e95"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7001bf41-7d8d-4c53-bf2d-fce63f56af34"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/939718f4-f3a5-4696-8c60-d49f7e00b4b6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/95cc48dd-f638-48ac-b5fb-a2f726d0df67"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9e39637c-538f-4220-915d-a2030e96ba19"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a7402a1d-565f-4520-a243-ab728a0ee87f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b42f2d0a-e713-4aeb-8053-d2c40c068ee8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e3a490ff-6fbb-43a3-a2e7-14cdeff88cea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fa056486-ed13-4f40-ac8a-68397d41a77d"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/folders/208f338e-389c-4e70-8ecf-991389d596c5",
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/wf4ever#Folder"
+   ],
+   "name": "biblio"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.scitotenv.2020.142332",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Drought effects on specific-cause mortality in Lisbon from 1983 to 2016: Risks assessment by gender and age groups",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/c-a-alves-9ecn0q7lrbm8"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:39:24.118383+00:00",
+   "dateCreated": "2026-10-21T14:39:24.118383+00:00",
+   "dateModified": "2026-10-21T14:39:24.118383+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.scitotenv.2020.142332",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Portugal (Southwestern Europe) experiences a high incidence of dry hazards such as drought, a phenomenon  that entails a notable burden of morbidity and mortality worldwide. For the first time in the Lisbon district, a  time-series study was conducted to evaluate the impact of drought measured by the Standardised  Precipitation Index (SPI) and Standardised Precipitation-Evapotranspiration Index (SPEI) on the daily  natural, circulatory, and respiratory mortality from 1983 to 2016. An assessment by gender and adult age  population groups (45–64, 65–74, ≥75 years old) was included. To estimate the relative risks and attributable  risks, generalised linear models with a Poisson link were used. Additionally, the influence of heatwaves and  atmospheric pollution for the period from 2007 to 2016 (available period for pollution data) was considered.  The main findings indicate statistically significant associations between drought conditions and all analysed  causes of mortality. Moreover, SPEI shows an improved capability to reflect the different risks. People in the  45–64 year- old group did not indicate any significant influence in any of the cases, whereas the oldest  groups had the highest risk. The drought effects on mortality among the population varied across the  different study periods, and in general, the men population was affected more than the women population  (except for the SPEI and circulatory mortality during the long study period). The short-term influence of  droughts on mortality could be explained primarily by the effect of heatwaves and pollution; however, when  both gender and age were considered in the Poisson models, the effect of drought also remained statistically  significant when all climatic phenomena were included for specific groups of the total population and men. This type of study facilitates a better understanding of the population at risk and allows the development of  more effective measures to mitigate the drought effects on the population."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/l-gimeno-9ecn0q7lrbm8",
+   "foaf:givenName": "L.",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Gimeno",
+   "name": "L. Gimeno"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/r-nieto-9ecn0q7lrbm8",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "R.",
+   "foaf:familyName": "Nieto",
+   "name": "R. Nieto"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/c-a-alves-9ecn0q7lrbm8",
+   "name": "C.A. Alves",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "C.A.",
+   "foaf:familyName": "Alves"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/c-linares-9ecn0q7lrbm8",
+   "name": "C. Linares",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Linares",
+   "foaf:givenName": "C."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/j-diaz-9ecn0q7lrbm8",
+   "name": "J. DÃ­az",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "DÃ­az",
+   "foaf:givenName": "J."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/c-salvador-9ecn0q7lrbm8",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0003-3036-0894"
+   },
+   "foaf:givenName": "C.",
+   "foaf:familyName": "Salvador",
+   "name": "C. Salvador"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0048-9697",
+   "bibo:issn": "0048-9697",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0048-9697",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0048-9697",
+   "name": "Science of The Total Environment"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA6F6QwhjI31fiL4lMvao8BSQZfFgAMaOne1DS0r-oVGw",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Men exhibit significantly higher drought-related mortality risks than women across most causes and t...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:39:26.348526+00:00",
+   "dateCreated": "2026-10-21T14:39:26.348526+00:00",
+   "dateModified": "2026-10-21T14:39:26.348526+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA6F6QwhjI31fiL4lMvao8BSQZfFgAMaOne1DS0r-oVGw",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA4bFOsUwOcyqcH28-DbSm0WOefMno3cnylHyuJyDseEg",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Individuals aged 65 and older exhibit significantly higher drought-associated mortality risks compar...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:39:27.231399+00:00",
+   "dateCreated": "2026-10-21T14:39:27.231399+00:00",
+   "dateModified": "2026-10-21T14:39:27.231399+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA4bFOsUwOcyqcH28-DbSm0WOefMno3cnylHyuJyDseEg",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAcgMXqoDKVKhNTIM6YDK_e4RHpgb-0Gs92r_CKujQklA",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Drought conditions do not cause a statistically significant increase in mortality risk for individua...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:39:28.048187+00:00",
+   "dateCreated": "2026-10-21T14:39:28.048187+00:00",
+   "dateModified": "2026-10-21T14:39:28.048187+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAcgMXqoDKVKhNTIM6YDK_e4RHpgb-0Gs92r_CKujQklA",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA7SgTV6fmJ5ZHYslQyIq0l6Hw7_9Ni2Xp3rw9h3lqhXg",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Heatwaves and atmospheric pollution are the primary drivers of the short-term increase in mortality ...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-21T14:39:28.938330+00:00",
+   "dateCreated": "2026-10-21T14:39:28.938330+00:00",
+   "dateModified": "2026-10-21T14:39:28.938330+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA7SgTV6fmJ5ZHYslQyIq0l6Hw7_9Ni2Xp3rw9h3lqhXg",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3117735"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Madrid"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/5",
+   "https://schema.org/name": "Finlay",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5952853"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/10"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/4"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "drought period, temperature inversion layer, gender assessment 1, impact of drought, Lisbon district, drought effect, development of the drought, presence of a drought, caused mortality, Standardised Precipitation Evapotranspiration Index, mortality risk, drought condition, respiratory diseases"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/8",
+   "https://schema.org/name": "Aveiro",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010417"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/1",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/9",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3672487"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Pereira"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/4",
+   "https://schema.org/name": "Salvador",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3450554"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/2",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/7",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3114965"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Orense"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/10",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2510769"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Spain"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef/spatial/6",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6360254"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vigo"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/939718f4-f3a5-4696-8c60-d49f7e00b4b6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5b5a4b56-b2fa-4f19-8813-dee6d4d2a4e6"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/09428970-ce0f-4063-b417-a4302f221e53",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/54ad5a75-ad55-4142-88eb-6bd7178c0fe0"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6b9c7cfa-bdac-4160-aeef-afd353f237bf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9e39637c-538f-4220-915d-a2030e96ba19",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/752b4bb8-f646-4b66-b242-f738eb7ee8be"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/41a7e1ae-39ac-4dcc-a565-4c8336ba1e95",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cb657296-457a-48ef-86d4-a1397d935590"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cc49ac63-5c1b-417e-bbdd-37c8f1f207e0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b42f2d0a-e713-4aeb-8053-d2c40c068ee8",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ad86071b-a05f-482b-95cf-0d654700abe0"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/95cc48dd-f638-48ac-b5fb-a2f726d0df67",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a54fcdc1-1462-4309-ad83-510bcbd32da4"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e3a490ff-6fbb-43a3-a2e7-14cdeff88cea",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cc49ac63-5c1b-417e-bbdd-37c8f1f207e0"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/54ad5a75-ad55-4142-88eb-6bd7178c0fe0",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ad86071b-a05f-482b-95cf-0d654700abe0",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa056486-ed13-4f40-ac8a-68397d41a77d",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/af3e60e5-ac01-4605-88e1-cccca0265649"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b5a4b56-b2fa-4f19-8813-dee6d4d2a4e6",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/af3e60e5-ac01-4605-88e1-cccca0265649",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cb657296-457a-48ef-86d4-a1397d935590",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7001bf41-7d8d-4c53-bf2d-fce63f56af34",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/92e2e1e0-a17e-4d26-98da-bbd8734ee99e"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/92e2e1e0-a17e-4d26-98da-bbd8734ee99e",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a7545823-f51b-4b3a-9e29-f362ba1cd21c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/752b4bb8-f646-4b66-b242-f738eb7ee8be",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0622f0cc-925d-487e-bedb-507d7c65d884",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a7545823-f51b-4b3a-9e29-f362ba1cd21c"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a7402a1d-565f-4520-a243-ab728a0ee87f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6b9c7cfa-bdac-4160-aeef-afd353f237bf"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a54fcdc1-1462-4309-ad83-510bcbd32da4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

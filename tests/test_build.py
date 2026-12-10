@@ -42,7 +42,7 @@ class BuildTest(unittest.TestCase):
                 self.assertTrue((out / file).is_file(), f"{name}: {file}")
             self.assertEqual(json.loads((out / "data" / "catalog.json").read_text(encoding="utf-8"))["counts"], cat["counts"], name)
         portugal, nordic = self.builds["portugal"][1], self.builds["nordic"][1]
-        self.assertEqual((portugal["source_kind"], portugal["generation"]["data_origin"], portugal["counts"]["usable"], portugal["counts"]["not_usable"]), ("pids", "real", 3, 0))
+        self.assertEqual((portugal["source_kind"], portugal["generation"]["data_origin"], portugal["counts"]["usable"], portugal["counts"]["not_usable"]), ("community", "real", 40, 0))
         self.assertEqual((nordic["source_kind"], nordic["generation"]["data_origin"], nordic["counts"]["usable"], nordic["counts"]["not_usable"]), ("community", "real", 9, 0))
 
     def test_every_member_has_a_record_file_and_every_snapshot_item_is_recorded(self):
@@ -85,7 +85,10 @@ class BuildTest(unittest.TestCase):
         empty = Path(self.tmp.name) / "empty"
         (empty / "objects").mkdir(parents=True)
         (empty / "pids.json").write_text("{}", encoding="utf-8")
-        cfg["source"]["recorded"] = str(empty)
+        cfg["source"] = {"kind": "pids", "data_origin": "real", "recorded": str(empty), "crate_url": "{pid}",
+                         "pids": ["https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e",
+                                  "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5",
+                                  "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db"]}
         out = Path(self.tmp.name) / "dist-refused"
         with self.assertRaises(SourceUnavailable) as ctx:                     # listed by PID but nothing recorded: no member can be shown
             build(out, cfg)

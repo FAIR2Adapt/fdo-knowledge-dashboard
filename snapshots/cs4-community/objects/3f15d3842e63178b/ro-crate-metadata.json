@@ -1,0 +1,544 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.1016/j.jclepro.2018.07.084",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-10-28T14:52:39.573084+00:00",
+   "dateCreated": "2026-10-28T14:52:39.573084+00:00",
+   "dateModified": "2026-12-10 16:00:53.299925+00:00",
+   "contributor": [],
+   "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs",
+   "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value.",
+   "contentSize": 14099,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Eco-solutions for urban environments regeneration: The economic value of green roofs.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/04e8ad5a-014b-401e-a6f3-dfa41e55a7d2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0ad6dbb8-3330-4208-b649-f9ef2db710dc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0e75c595-fad3-466a-926d-c40e83118c39"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/285d5f31-6155-490e-baf3-5cc1b3c7a5b3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/36f823e1-0543-4f65-a630-23eaceffd955"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5808244a-7f10-4c15-b1cb-8286b0056262"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5b2eadb2-8370-4f3d-b8a7-778c5bebd264"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9488e77a-0c0f-4012-b2ab-84891eab65ef"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/aafb0c5a-9b5d-421c-a04d-debcd75e4c71"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ae3b7e63-debe-4d0d-adf1-4c3ad90ab0d5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ed8c3bf0-245c-499e-bb05-950ae6673a06"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.jclepro.2018.07.084",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-28T14:52:54.634364+00:00",
+   "dateCreated": "2026-10-28T14:52:54.634364+00:00",
+   "dateModified": "2026-10-28T14:52:54.634364+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.jclepro.2018.07.084",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s",
+   "name": "Carlos Oliveira Cruz",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "Carlos Oliveira",
+   "foaf:familyName": "Cruz"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/ines-teotonio-je2jnmpide1s",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "InÃªs TeotÃ³nio",
+   "foaf:givenName": "InÃªs",
+   "foaf:familyName": "TeotÃ³nio"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0959-6526",
+   "name": "Journal of Cleaner Production",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "bibo:issn": "0959-6526",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0959-6526",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0959-6526"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/cristina-matos-silva-je2jnmpide1s",
+   "foaf:givenName": "Cristina Matos",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "Cristina Matos Silva",
+   "foaf:familyName": "Silva"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Green roofs generate private financial returns through fire insurance discounts, reduced energy cons...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-28T14:53:02.160940+00:00",
+   "dateCreated": "2026-10-28T14:53:02.160940+00:00",
+   "dateModified": "2026-10-28T14:53:02.160940+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Green roof systems generate measurable socio-environmental economic value by delivering storm water ...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-28T14:53:04.288087+00:00",
+   "dateCreated": "2026-10-28T14:53:04.288087+00:00",
+   "dateModified": "2026-10-28T14:53:04.288087+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Aesthetics, recreational value, and sound insulation exert a greater influence on the net economic v...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-28T14:53:06.451994+00:00",
+   "dateCreated": "2026-10-28T14:53:06.451994+00:00",
+   "dateModified": "2026-10-28T14:53:06.451994+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Conflicting findings in existing literature prevent the establishment of a definitive consensus on t...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-10-28T14:53:08.623546+00:00",
+   "dateCreated": "2026-10-28T14:53:08.623546+00:00",
+   "dateModified": "2026-10-28T14:53:08.623546+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/2"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "benefit variation, cost-benefit analysis, green roofs cost, internal rate of return, maintenance cost, roofs benefit, roof system, service life, roof characteristic, roof slope, roofs cost, retard fire, conditions of installation, light green roof, roof type"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/3",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/1",
+   "https://schema.org/name": "Portugal",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/2",
+   "https://schema.org/name": "Lisbon",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f5a16ca5-fa1c-4a3b-ad4d-91fa0fde810f",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7326b6df-ea0c-47d9-94b2-5d17f3535225",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ae3b7e63-debe-4d0d-adf1-4c3ad90ab0d5",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/06a5c616-819b-44e9-a477-acd27c84036e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe763302-91b6-4e01-aa9e-04de7352d2ed",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9488e77a-0c0f-4012-b2ab-84891eab65ef",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/28ed6a62-314a-4d77-9cb8-38c45d6368b8"
+   },
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed8c3bf0-245c-499e-bb05-950ae6673a06",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/1e866168-3696-48e5-aa84-4136a0951fde"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aafb0c5a-9b5d-421c-a04d-debcd75e4c71",
+   "name": "User Needs (RAST)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f5fa7f9b-bd48-4ddd-8688-f43714391aa7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0fd9addc-31e4-49b7-8a98-71e6aa6b2f2d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/04e8ad5a-014b-401e-a6f3-dfa41e55a7d2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fe763302-91b6-4e01-aa9e-04de7352d2ed"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0e75c595-fad3-466a-926d-c40e83118c39",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f5a16ca5-fa1c-4a3b-ad4d-91fa0fde810f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8a13f68-8038-48e1-bb3c-3b86db84d200",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/285d5f31-6155-490e-baf3-5cc1b3c7a5b3",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7326b6df-ea0c-47d9-94b2-5d17f3535225"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/36f823e1-0543-4f65-a630-23eaceffd955",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/54587e30-b8ca-449a-8983-d10b5859d6ae"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/06a5c616-819b-44e9-a477-acd27c84036e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/54587e30-b8ca-449a-8983-d10b5859d6ae",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b5484172-9c88-4a96-9f15-675fb073dc4c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5808244a-7f10-4c15-b1cb-8286b0056262",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b5484172-9c88-4a96-9f15-675fb073dc4c"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/28ed6a62-314a-4d77-9cb8-38c45d6368b8",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0ad6dbb8-3330-4208-b649-f9ef2db710dc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0fd9addc-31e4-49b7-8a98-71e6aa6b2f2d"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b2eadb2-8370-4f3d-b8a7-778c5bebd264",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e8a13f68-8038-48e1-bb3c-3b86db84d200"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f5fa7f9b-bd48-4ddd-8688-f43714391aa7",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e866168-3696-48e5-aa84-4136a0951fde",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

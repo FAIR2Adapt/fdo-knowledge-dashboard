@@ -1,0 +1,449 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/folders/b636cd4e-f014-4e5f-9402-357136108136",
+     "@type": "Dataset"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-06-17T19:53:17.883016+00:00",
+   "dateCreated": "2026-06-17T19:53:17.883016+00:00",
+   "dateModified": "2026-12-10 16:00:26.849338+00:00",
+   "contributor": [],
+   "name": "Are Land Use Options in Viticulture and Oliviculture in Agreement with Bioclimatic Shifts in Portugal?",
+   "description": "Land and climate are strongly connected through multiple interface processes and climate change may lead to significant changes in land use. In this study, high-resolution observational gridded datasets are used to assess modifications in the Köppen–Geiger and Worldwide Bioclimatic (WBCS) Classification Systems, from 1950–1979 to 1990–2019 in Portugal. A compound bioclimatic-shift exposure index (BSEI) is also defined to identify the most exposed regions to recent climatic changes. The temporal evolution of land cover with vineyards and olive groves between 1990 and 2018, as well as correlations with areas with bioclimatic shifts, are analyzed. Results show an increase of CSa Warm Mediterranean climate with hot summer of 18.1%, followed by a decrease in CSb (warm summer) climate of −17.8%. The WBCS Temperate areas also reveal a decrease of −5.11%. Arid and semi-arid ombrotypes areas increased, conversely humid to sub-humid ombrotypes decreased. Thermotypic horizons depict a shift towards warmer classes. BSEI highlights the most significant shifts in northwestern Portugal. Vineyards have been displaced towards regions that are either the coolest/humid, in the northwest, or the warmest/driest, in the south. For oliviculture, the general trend for a relative shift towards cool/humid areas suggests an attempt of the sector to adapt, despite the cover area growth in the south. As vineyards and olive groves in southern Portugal are commonly irrigated, options for the intensification of these crops in this region may threaten the already scarce water resources and challenge the future sustainability of these sectors.",
+   "contentSize": 12017,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/90a6f702-d94d-433a-90ce-337bfed66cb8/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Are Land Use Options in Viticulture and Oliviculture in Agreement with Bioclimatic Shifts in Portugal?.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2194310b-9b4b-4e41-8ccb-ac0ce0c3a65f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/24439d6d-71c5-4634-8a48-775581e9f70a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2bfd5f8d-4ce2-47fd-b2c1-25bcdf973830"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/35cef088-2e4b-4f1b-b984-fed3ee8ca67a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3b6da7bb-9b64-4df5-8461-5237c67e5dd4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/44c73698-a1af-4786-adc9-1c9410ea37a1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8ae6a192-1b5c-435e-91e1-ff792010395e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9545b8fb-0cc4-4b5d-a9c9-9d3a3fe513a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ca0dc810-a7cf-4dca-baab-94fee580831c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e9f47e7e-473a-4b19-9630-809c9da4d106"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eed9756d-a183-42ea-a216-065edca0c2ab"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/folders/b636cd4e-f014-4e5f-9402-357136108136",
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/wf4ever#Folder"
+   ],
+   "name": "biblio"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/298795"
+   },
+   "https://schema.org/name": "Turkey"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/10"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/7"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "Köppen-Geiger climate classification, land use option, land-use intensification, wine regions, fostering biodiversity, wine production, classifications system, compound bioclimatic-shift exposure index, occupation map, precipitation type, H climate, Bioclimatic-Shift Exposure Index, baseline normal, methods 2.1, Köppen's climate classification, baseline pattern, climate type, observational dataset, mainland Portugal, Worldwide Bioclimatic Classification System, annual ombrothermic index, oi 1 0.0-0.1 0.1, continentality index, thermicity index, positive temperature, monthly temperature, compensated thermicity index"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/1",
+   "https://schema.org/name": "Morocco",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2542007"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/7285161"
+   },
+   "https://schema.org/name": "Basel"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/8",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010650"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vila Real"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2740095"
+   },
+   "https://schema.org/name": "Douro"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/9",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Texas",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/4736286"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/6",
+   "https://schema.org/name": "Mediterranean Sea",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/10",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Atlantic Ocean"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/spatial/4",
+   "https://schema.org/name": "Tunisia",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2464461"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dd472381-d239-493e-bd45-ea8ca870e57a",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c2d0e246-3909-4a38-b7ed-d6e0558c968d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ca0dc810-a7cf-4dca-baab-94fee580831c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c2452901-9c8b-4b9f-8afc-c55752ba4ba6"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b7a684d1-e350-44eb-bac6-e4801b87d823",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2bfd5f8d-4ce2-47fd-b2c1-25bcdf973830",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3dd3a7b4-d93e-435b-9b1f-b10082ee63dc"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/340322d7-4c36-42eb-9683-1edabf8e3eda",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/24439d6d-71c5-4634-8a48-775581e9f70a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0be7f6ee-ff55-45fc-83c5-e599d9696f3f"
+   },
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3dd3a7b4-d93e-435b-9b1f-b10082ee63dc",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9545b8fb-0cc4-4b5d-a9c9-9d3a3fe513a7",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4d41bb66-31b7-4074-adf0-31634ba173de"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/44c73698-a1af-4786-adc9-1c9410ea37a1",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b7a684d1-e350-44eb-bac6-e4801b87d823"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eed9756d-a183-42ea-a216-065edca0c2ab",
+   "name": "User Needs (RAST)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/784422f9-5f44-41d0-8a3c-0271854b351b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2194310b-9b4b-4e41-8ccb-ac0ce0c3a65f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c1f313bb-9e05-4ca6-a7c6-6f47bda2e2ca"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/35cef088-2e4b-4f1b-b984-fed3ee8ca67a",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c2d0e246-3909-4a38-b7ed-d6e0558c968d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c1f313bb-9e05-4ca6-a7c6-6f47bda2e2ca",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e9f47e7e-473a-4b19-9630-809c9da4d106",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/dd472381-d239-493e-bd45-ea8ca870e57a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4d41bb66-31b7-4074-adf0-31634ba173de",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8ae6a192-1b5c-435e-91e1-ff792010395e",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/340322d7-4c36-42eb-9683-1edabf8e3eda"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c386a9f4-88c4-43b0-8612-8bf90621ad21",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b6da7bb-9b64-4df5-8461-5237c67e5dd4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c386a9f4-88c4-43b0-8612-8bf90621ad21"
+   },
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/784422f9-5f44-41d0-8a3c-0271854b351b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c2452901-9c8b-4b9f-8afc-c55752ba4ba6",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0be7f6ee-ff55-45fc-83c5-e599d9696f3f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

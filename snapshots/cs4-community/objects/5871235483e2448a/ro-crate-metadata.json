@@ -1,0 +1,684 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a",
+   "hasPart": [
+    {
+     "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/9f3afc74-5d13-4b39-826b-719982a3ec01",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/0a063ed5-08ef-4c88-b2d7-838001adae71",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/447465f2-4083-4d02-a034-ef45bc9455cd",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/bbd1e98c-8c54-4988-8f76-ade0cbbcc4f2",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/nanopublications/effective-fair-tooling-for-climate-change-adaptation-requires-alignment-with-the-specific-knowledge-domains-and-data-production-methods-utilized-by-stakeholders",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "datePublished": "2025-06-26T14:52:46.125018+00:00",
+   "dateCreated": "2025-06-26T14:52:46.125018+00:00",
+   "dateModified": "2026-11-14 13:42:51.711020+00:00",
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "name": "FAIR data and Open Science in support of climate change adaptation",
+   "description": "**Session at the European Climate Change Adaptation Conference, Rimini - Italy**\n\n*16-18 July 2025*\n\nThis session was part of the HEurope FAIR2Adapt and CLIMATE-ADAPT4EOSC projects that intend to improve the efficiency of the data-to-knowledge supply chain in the field of climate change adaptation (CCA). In line with ECCA’s theme ‘Managing cities to be fit for the future’, the main goal of this session is to demonstrate how an ecosystem of FAIR (Findable, Accessible, Interoperable, and Reusable) technologies and services can support CCA stakeholders (e.g., researchers and practitioners) in their decision-making processes. The panel presentations will feature concrete examples of how FAIR tools and approaches can help CCA researchers and practitioners overcome barriers to accessing, using, and reproducing data and generating interoperable services. In addition, this session aims to gather information on the breadth of knowledge CCA stakeholders work with and how this knowledge is produced, providing key insights for FAIR experts who need a clear understanding of user requirements to design effective FAIR tooling.",
+   "contentSize": 6889463,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/2f432569-3648-4885-bb84-bc9507c5187a/crate/download/",
+   "citeAs": "Gomes Marques, Ines, Tiago Capela Lourenço, Francisca Simões, and Bishwajit Roy. \"FAIR data and Open Science in support of climate change adaptation.\" ROHub. Jun 26 ,2025. https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a.",
+   "license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
+   "publisher": {
+    "@id": "mailto:ce3c@ciencias.ulisboa.pt"
+   },
+   "contentLocation": [
+    {
+     "@id": "#1ec03aab-aabe-4618-86d3-c42849a81263",
+     "identifier": "1ec03aab-aabe-4618-86d3-c42849a81263",
+     "@type": "http://schema.org/Place",
+     "geo": {
+      "@id": "#8fca39ec-9105-4f69-a823-065d1a36c3c1"
+     },
+     "name": "POINT (12.57989480160177 44.068643068110674)"
+    }
+   ],
+   "about": [
+    {
+     "@id": "http://eurovoc.europa.eu/3949"
+    },
+    {
+     "@id": "http://eurovoc.europa.eu/2919"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "http://www.opengis.net/ont/geosparql#hasGeometry": {
+    "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/cbf30c87-2001-467b-9439-58cc4b3d717c"
+   },
+   "mainEntity": "Presentation",
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0b3238c6-390f-410c-b45f-8a349d7c15a8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1762bc60-d099-435c-a2fd-a7033cb95f0a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/55aa1c60-ac87-497c-8a58-3b95bbdba890"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/61474076-acc5-4518-8433-3d3ab61d0616"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/64420afc-0fad-45d3-8a5f-4a24bf2f00aa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/86f26d8d-b301-4d13-878e-a68d319d6636"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5c47ec0-0aa3-476b-b22a-43a69fe8f806"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a82205e4-d2e4-4454-aff5-b45ac7e3bdbe"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c53559a3-0d6d-4fe4-8c89-661f8933cf8e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f96decd3-7665-4a28-9661-b33fb1659092"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fa3026d5-000d-4e5d-9713-818b1b1da5fc"
+    }
+   ]
+  },
+  {
+   "@id": "#8fca39ec-9105-4f69-a823-065d1a36c3c1",
+   "@type": "http://schema.org/GeoCoordinates",
+   "latitude": "12.57989480160177",
+   "longitude": "44.068643068110674",
+   "name": "POINT (12.57989480160177 44.068643068110674)"
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/3949",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Applied sciences",
+   "description": ""
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "FAIR2Adapt",
+   "description": "The FAIR2Adapt community is dedicated to advancing climate change adaptation in Europe by promoting FAIR and open data sharing to enhance the accessibility, interoperability, and usability of environmental and socio-economic data in support of climate change adaptation efforts.",
+   "email": "annef@simula.no",
+   "url": "http://fair2adapt-eosc.eu"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/9f3afc74-5d13-4b39-826b-719982a3ec01",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "http://purl.org/wf4ever/roterms#Sketch"
+   ],
+   "name": "Captura de ecrã 2025-06-27 081651.png",
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2025-06-27T07:17:05.338354+00:00",
+   "dateCreated": "2025-06-27T07:17:05.338354+00:00",
+   "dateModified": "2025-06-27T07:17:05.338354+00:00",
+   "contentUrl": "https://api.rohub.org/api/resources/9f3afc74-5d13-4b39-826b-719982a3ec01/download/",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "contentSize": 404565,
+   "encodingFormat": "image/png"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/0a063ed5-08ef-4c88-b2d7-838001adae71",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "http://purl.org/wf4ever/roterms#Sketch"
+   ],
+   "name": "Captura de ecrã 2025-06-26 155444.png",
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2025-06-27T10:52:58.253656+00:00",
+   "dateCreated": "2025-06-27T10:52:58.253656+00:00",
+   "dateModified": "2025-06-27T10:52:58.253656+00:00",
+   "contentUrl": "https://api.rohub.org/api/resources/0a063ed5-08ef-4c88-b2d7-838001adae71/download/",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "contentSize": 138754,
+   "encodingFormat": "image/png"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "http://purl.org/wf4ever/ro#ResearchObject"
+   ],
+   "name": "Designing a FAIR National Adaptation Hub",
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2025-06-27T10:56:43.364977+00:00",
+   "dateCreated": "2025-06-27T10:56:43.364977+00:00",
+   "dateModified": "2025-06-27T10:56:43.364977+00:00",
+   "contentUrl": "https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941",
+   "license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
+   "description": "Research Object of the case study 'Developing and testing a FAIR-by-design national adaptation hub' from the FAIR2Adapt project."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/447465f2-4083-4d02-a034-ef45bc9455cd",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "PresentationDigitalDocument"
+   ],
+   "name": "FAIR data and Open Science in support of climate change adaptation",
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2025-07-03T12:04:42.527283+00:00",
+   "dateCreated": "2025-07-03T12:04:42.527283+00:00",
+   "dateModified": "2025-07-03T12:04:42.527283+00:00",
+   "contentUrl": "https://api.rohub.org/api/resources/447465f2-4083-4d02-a034-ef45bc9455cd/download/",
+   "license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
+   "contentSize": 6805348,
+   "encodingFormat": "application/pdf",
+   "description": "Session presentation at the European Climate Change Conference 2025, in Rimini - Italy",
+   "bibo:doi": "10.24424/d8yy-bv20"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/resources/bbd1e98c-8c54-4988-8f76-ade0cbbcc4f2",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "https://w3id.org/ro/terms/earth-science#Figure"
+   ],
+   "name": "F2A Logo",
+   "creator": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2025-10-31T11:37:39.814835+00:00",
+   "dateCreated": "2025-10-31T11:37:39.814835+00:00",
+   "dateModified": "2025-10-31T11:37:39.814835+00:00",
+   "contentUrl": "https://api.rohub.org/api/resources/bbd1e98c-8c54-4988-8f76-ade0cbbcc4f2/download/",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "contentSize": 44358,
+   "encodingFormat": "image/jpeg"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/nanopublications/effective-fair-tooling-for-climate-change-adaptation-requires-alignment-with-the-specific-knowledge-domains-and-data-production-methods-utilized-by-stakeholders",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "http://www.nanopub.org/nschema#Nanopublication"
+   ],
+   "name": "effective-fair-tooling-for-climate-change-adaptation-requires-alignment-with-the-specific-knowledge-domains-and-data-production-methods-utilized-by-stakeholders",
+   "creator": [
+    {
+     "@id": "mailto:rpalma@man.poznan.pl"
+    }
+   ],
+   "author": [
+    {
+     "@id": "https://orcid.org/0000-0002-2104-3187"
+    },
+    {
+     "@id": "https://orcid.org/0000-0002-8796-5993"
+    }
+   ],
+   "contributor": [
+    {
+     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
+    },
+    {
+     "@id": "https://orcid.org/0000-0001-6976-9297"
+    }
+   ],
+   "sdDatePublished": "2026-11-11T11:41:38.591633+00:00",
+   "dateCreated": "2026-11-11T11:41:38.591633+00:00",
+   "dateModified": "2026-11-11T11:41:38.591633+00:00",
+   "contentUrl": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/nanopublications/effective-fair-tooling-for-climate-change-adaptation-requires-alignment-with-the-specific-knowledge-domains-and-data-production-methods-utilized-by-stakeholders",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "This is a nanopublication generated automatically by rohub2020 from Extended Analytics claim /'Effective FAIR tooling for climate change adaptation requires alignment with the specific knowledge domains and data production methods utilized by stakeholders./'."
+  },
+  {
+   "@id": "https://orcid.org/0000-0002-8796-5993",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent",
+    "http://schema.org/Person"
+   ],
+   "email": "tcapela@fc.ul.pt",
+   "name": "Tiago Capela Lourenço",
+   "https://w3id.org/dingo#orcid": "0000-0002-8796-5993",
+   "affiliation": "ClimRisk, CE3C, Faculty of Sciences, U Lisbon"
+  },
+  {
+   "@id": "mailto:ce3c@ciencias.ulisboa.pt",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent",
+    "http://schema.org/Organization"
+   ],
+   "email": "ce3c@ciencias.ulisboa.pt",
+   "name": "CE3C - Centre for Ecology, Evolution and Environmental Changes"
+  },
+  {
+   "@id": "mailto:francisca.simoes@edu.ulisboa.pt",
+   "email": "francisca.simoes@edu.ulisboa.pt",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent",
+    "http://schema.org/Person"
+   ],
+   "name": "Francisca Simões"
+  },
+  {
+   "@id": "https://orcid.org/0000-0001-6976-9297",
+   "https://w3id.org/dingo#orcid": "0000-0001-6976-9297",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent",
+    "http://schema.org/Person"
+   ],
+   "email": "biroy@ciencias.ulisboa.pt",
+   "name": "Bishwajit Roy",
+   "affiliation": "Scientific Researcher"
+  },
+  {
+   "@id": "https://orcid.org/0000-0002-2104-3187",
+   "email": "igmarques@fc.ul.pt",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent",
+    "http://schema.org/Person"
+   ],
+   "name": "Ines Gomes Marques",
+   "https://w3id.org/dingo#orcid": "0000-0002-2104-3187",
+   "affiliation": "Centre for Ecology, Evolution and Environmental Changes, University of Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/cbf30c87-2001-467b-9439-58cc4b3d717c",
+   "http://www.opengis.net/ont/geosparql#asWKT": "POINT (12.57989480160177 44.068643068110674)",
+   "@type": [
+    "http://www.opengis.net/ont/geosparql#Geometry",
+    "http://www.opengis.net/ont/sf#Point"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1762bc60-d099-435c-a2fd-a7033cb95f0a",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9a366bba-0686-4f11-a8b4-ce9fe0fb184f"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a366bba-0686-4f11-a8b4-ce9fe0fb184f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/72493bd7-e63b-4b8a-9592-6fca48f58e1d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a71fb2f7-e42b-4f22-873d-681cd8b5ff4e",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/beda4232-e4fb-4d32-83b3-ef0de2ad1d2f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e6c196d9-d1a9-4625-a1bd-d4d0664ae1e1",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe55bec6-88eb-47fb-94df-fef787d73ae8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0b3238c6-390f-410c-b45f-8a349d7c15a8",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d04146dd-5180-422b-9e39-9285b49ed397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa3026d5-000d-4e5d-9713-818b1b1da5fc",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/72493bd7-e63b-4b8a-9592-6fca48f58e1d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/55aa1c60-ac87-497c-8a58-3b95bbdba890",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fe55bec6-88eb-47fb-94df-fef787d73ae8"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/32552e87-a00a-4f1a-a359-acfdd099cf54",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a82205e4-d2e4-4454-aff5-b45ac7e3bdbe",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c6b77137-e261-4295-ae11-909304eaaf79"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c53559a3-0d6d-4fe4-8c89-661f8933cf8e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/54f8bbb6-58ce-4ecd-9d36-2a886423b862"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/54f8bbb6-58ce-4ecd-9d36-2a886423b862",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61474076-acc5-4518-8433-3d3ab61d0616",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a71fb2f7-e42b-4f22-873d-681cd8b5ff4e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d04146dd-5180-422b-9e39-9285b49ed397",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a5c47ec0-0aa3-476b-b22a-43a69fe8f806",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/beda4232-e4fb-4d32-83b3-ef0de2ad1d2f"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f96decd3-7665-4a28-9661-b33fb1659092",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e6c196d9-d1a9-4625-a1bd-d4d0664ae1e1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/64420afc-0fad-45d3-8a5f-4a24bf2f00aa",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/32552e87-a00a-4f1a-a359-acfdd099cf54"
+   },
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6b77137-e261-4295-ae11-909304eaaf79",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6196bebd-6889-4c6e-9901-c736eae61bbb",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/86f26d8d-b301-4d13-878e-a68d319d6636",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6196bebd-6889-4c6e-9901-c736eae61bbb"
+   }
+  }
+ ]
+}

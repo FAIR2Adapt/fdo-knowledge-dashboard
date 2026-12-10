@@ -1,0 +1,523 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.3390/app10062193",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
+     "@type": "File"
+    },
+    {
+     "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-03T12:39:51.327414+00:00",
+   "dateCreated": "2026-11-03T12:39:51.327414+00:00",
+   "dateModified": "2026-12-10 16:03:49.635393+00:00",
+   "contributor": [],
+   "name": "Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal",
+   "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2).",
+   "contentSize": 14203,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/6707937e-4d37-41d6-bc15-32289858a7f1/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/085ebab8-0ea6-48be-83a9-6a99a7092911"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/137966f1-0508-44fd-a3a1-98bccd9adbef"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2bae8e43-c64b-4acb-9af8-3e9b037fdd59"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3b3beded-7eba-46a5-b5e9-6b2f2103de7d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3bf7756e-7ca1-4164-a545-5c1879f465a9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4821c6dd-c55b-4df5-a2de-ccaec567a3e2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5995994e-8a44-492e-9371-85d34d96a8e9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5dd1be24-dae6-4da3-8e0f-bf37b3024833"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a35c13e0-5af7-42c2-abbe-5bade5d1882f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dc587144-3510-4648-92e9-0d7ad1b0425d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e16c39aa-3259-47f4-b5ab-c21aaee97b6d"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.3390/app10062193",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/antonio-lopes-6gw0ccsv1z56"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:39:56.153493+00:00",
+   "dateCreated": "2026-11-03T12:39:56.153493+00:00",
+   "dateModified": "2026-11-03T12:39:56.153493+00:00",
+   "contentUrl": "https://doi.org/10.3390/app10062193",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2)."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/marcia-matias-6gw0ccsv1z56",
+   "foaf:givenName": "MÃ¡rcia",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "MÃ¡rcia Matias",
+   "foaf:familyName": "Matias",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0003-3090-5559"
+   }
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2076-3417",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2076-3417",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "2076-3417",
+   "name": "Applied Sciences",
+   "bibo:issn": "2076-3417"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/antonio-lopes-6gw0ccsv1z56",
+   "name": "AntÃ³nio Lopes",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:givenName": "AntÃ³nio",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0002-9357-7639"
+   },
+   "foaf:familyName": "Lopes"
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: South-facing urban facades exhibit surface temperatures exceeding those of north-facing facades by m...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:39:58.216687+00:00",
+   "dateCreated": "2026-11-03T12:39:58.216687+00:00",
+   "dateModified": "2026-11-03T12:39:58.216687+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Asphalt surfaces exhibit a significantly higher radiative balance than light-colored stone sidewalks...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:39:59.036697+00:00",
+   "dateCreated": "2026-11-03T12:39:59.036697+00:00",
+   "dateModified": "2026-11-03T12:39:59.036697+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "AIDA sentence: Urban surfaces with higher solar absorptivity, such as asphalt, generate significantly greater radia...",
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-03T12:39:59.864553+00:00",
+   "dateCreated": "2026-11-03T12:39:59.864553+00:00",
+   "dateModified": "2026-11-03T12:39:59.864553+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   },
+   "https://schema.org/name": "Atlantic Ocean"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/1",
+   "https://schema.org/name": "Lisbon",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "shortwave radiation blocking, surface radiation balance, reduction of UHI, intensity of the UHI, higher-albedo material, development of heat islands, effects of UHI, Lisbon City Hall, cloud cover data, facade of the building, Lisbon's climate, air temperature data, climate of Lisbon, south facade, north-south orientation, percentage of the facade, orientation north/south, collected data, monitoring of air temperature"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2262787"
+   },
+   "https://schema.org/name": "Tagus River"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e16c39aa-3259-47f4-b5ab-c21aaee97b6d",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d9bbdc0c-a837-4411-ab50-7b639636705e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/085ebab8-0ea6-48be-83a9-6a99a7092911",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cc071072-3cff-4abe-92a7-4b76d41f49db"
+   },
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0f64a298-b559-43c2-9666-d5244e9ae9e4",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d376d011-8550-496a-9ecf-3224d2767b19",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4d2f0848-1a06-419a-a56a-c726559a0d49",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2bae8e43-c64b-4acb-9af8-3e9b037fdd59",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/dc36e85d-a281-43a4-b60c-865f6d7b6544"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a35c13e0-5af7-42c2-abbe-5bade5d1882f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/18770972-8051-4e86-bf8a-01ae8f00b617"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b3beded-7eba-46a5-b5e9-6b2f2103de7d",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4d2f0848-1a06-419a-a56a-c726559a0d49"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9f388fcf-41b1-4bbc-864f-259727fb2e74",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5dd1be24-dae6-4da3-8e0f-bf37b3024833",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d376d011-8550-496a-9ecf-3224d2767b19"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cc071072-3cff-4abe-92a7-4b76d41f49db",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dc36e85d-a281-43a4-b60c-865f6d7b6544",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d9bbdc0c-a837-4411-ab50-7b639636705e",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dc587144-3510-4648-92e9-0d7ad1b0425d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0f64a298-b559-43c2-9666-d5244e9ae9e4"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/137966f1-0508-44fd-a3a1-98bccd9adbef",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/894e92be-380d-4c0d-ab45-76f7200311cf"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e911fdfc-926e-4b70-aff7-7614218e9cf9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3bf7756e-7ca1-4164-a545-5c1879f465a9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e911fdfc-926e-4b70-aff7-7614218e9cf9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5995994e-8a44-492e-9371-85d34d96a8e9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9f388fcf-41b1-4bbc-864f-259727fb2e74"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/894e92be-380d-4c0d-ab45-76f7200311cf",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/18770972-8051-4e86-bf8a-01ae8f00b617",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4821c6dd-c55b-4df5-a2de-ccaec567a3e2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bff13648-fdf4-4701-ac2c-51bb13d0d8a4"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bff13648-fdf4-4701-ac2c-51bb13d0d8a4",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "name": "Esteban Gonzalez"
+  }
+ ]
+}

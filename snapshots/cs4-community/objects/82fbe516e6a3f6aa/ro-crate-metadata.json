@@ -1,0 +1,522 @@
+{
+ "@context": [
+  "https://w3id.org/ro/crate/1.2/context",
+  {
+   "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
+   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
+   "community": "http://w3id.org/ro-id/rohub/model#community",
+   "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
+   "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
+   "prov": "http://www.w3.org/ns/prov#",
+   "archivedAtTime": "http://purl.org/wf4ever/roevo#archivedAtTime",
+   "archivedBy": "http://purl.org/wf4ever/roevo#archivedBy",
+   "hasArchive": "http://purl.org/wf4ever/roevo#hasArchive",
+   "hasSnapshot": "http://purl.org/wf4ever/roevo#hasSnapshot",
+   "isArchiveOf": "http://purl.org/wf4ever/roevo#isArchiveOf",
+   "isFinalized": "http://purl.org/wf4ever/roevo#isFinalized",
+   "isSnapshotOf": "http://purl.org/wf4ever/roevo#isSnapshotOf",
+   "snapshotedAtTime": "http://purl.org/wf4ever/roevo#snapshotedAtTime",
+   "snapshotedBy": "http://purl.org/wf4ever/roevo#snapshotedBy",
+   "forkedAtTime": "http://purl.org/wf4ever/roevo#forkedAtTime",
+   "forkedBy": "http://purl.org/wf4ever/roevo#forkedBy",
+   "hasFork": "http://purl.org/wf4ever/roevo#hasFork",
+   "asWKT": "http://www.opengis.net/ont/geosparql#asWKT",
+   "hasGeometry": "http://www.opengis.net/ont/geosparql#hasGeometry",
+   "Concept": "https://w3id.org/ro/terms/earth-science#Concept",
+   "FieldOfResearch": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "IPTC": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "Lemma": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "NASA": "https://w3id.org/ro/terms/earth-science#NASA",
+   "Person1": "https://w3id.org/contentdesc#Person",
+   "Phrase": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "Sentence": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "TimeReference": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "Domain": "https://w3id.org/contentdesc#Domain",
+   "Organization1": "https://w3id.org/contentdesc#Organization",
+   "Place": "https://w3id.org/contentdesc#Place",
+   "normScore": "https://w3id.org/ro/terms/earth-science#normScore",
+   "path": "https://w3id.org/ro/terms/earth-science#path",
+   "score": "https://w3id.org/ro/terms/earth-science#score",
+   "wikidata": "https://w3id.org/ro/terms/earth-science#wikidata",
+   "doi": "http://purl.org/ontology/bibo/doi",
+   "orcid": "https://w3id.org/dingo#orcid",
+   "template": "https://w3id.org/ro/terms/earth-science#template",
+   "dataType": "https://w3id.org/ro/terms/earth-science#dataType",
+   "datasetManager": "https://w3id.org/ro/terms/earth-science#datasetManager",
+   "minValue": "https://w3id.org/ro/terms/earth-science#minValue",
+   "maxValue": "https://w3id.org/ro/terms/earth-science#maxValue",
+   "status": "https://w3id.org/ro/terms/earth-science#status",
+   "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
+   "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
+   "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
+   "softwareRequirements": "https://schema.org/softwareRequirements",
+   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
+   "value": "https://w3id.org/ro/terms/earth-science#value",
+   "accountablePerson": "https://schema.org/accountablePerson",
+   "earth-science": "https://w3id.org/ro/terms/earth-science#",
+   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
+   "test": "https://w3id.org/ro/terms/test#"
+  }
+ ],
+ "@graph": [
+  {
+   "@type": "CreativeWork",
+   "@id": "ro-crate-metadata.json",
+   "conformsTo": [
+    {
+     "@id": "https://w3id.org/ro/crate/1.2"
+    }
+   ],
+   "about": {
+    "@id": "./"
+   }
+  },
+  {
+   "@id": "./",
+   "identifier": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928",
+   "hasPart": [
+    {
+     "@id": "https://doi.org/10.1016/j.buildenv.2017.10.027",
+     "@type": "File"
+    }
+   ],
+   "@type": [
+    "Dataset",
+    "http://purl.org/wf4ever/ro#ResearchObject",
+    "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
+    "http://purl.org/wf4ever/roevo#LiveRO"
+   ],
+   "creator": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "datePublished": "2026-11-02T09:58:44.446084+00:00",
+   "dateCreated": "2026-11-02T09:58:44.446084+00:00",
+   "dateModified": "2026-12-10 16:01:04.581857+00:00",
+   "contributor": [],
+   "name": "Examining default urban-aspect-ratios and sky-view-factors to identify priorities for thermal-sensitive public space design in hot-summer Mediterranean climates: The Lisbon case",
+   "description": "This study evaluates Lisbon's bioclimatic risk factors, and how such microclimatic considerations can be transferred into priorities for thermal sensitive Public Space Design (PSD) during periods of accentuated thermal stimuli. The examination was structured into three sequential stages to address how the often lack of meteorological information can be overcome to assess pedestrian thermal comfort thresholds within specific morphological configurations within the historical district of the city. Firstly, through the application of the human-biometeorological model RayMan, the monthly variations of diurnal Physiologically Equivalent Temperature (PET) and corresponding Physiological Stress (PS) fluctuations were examined to obtain an overall comprehension of annual thermal bioclimate conditions within Lisbon. Secondly, diurnal variations were analysed in more detail through hourly oscillations for July in order to obtain an understanding of how thermal comfort thresholds were influenced during one of the hottest months of the year. Thirdly, such results was subsequently cross examined within the constructed default urban Aspect Ratios (AR) and Sky-View-Factors (SVF) within the SkyHelios model to evaluate concrete hourly PSD priority for urban canyons with diverse morphological compositions. Based upon the results obtained from the study, adaptations of the thermo-physiological index were tested/used, namely the modified PET (mPET), PET Load (PETL), and the cumulative PETL (cPETL) in order identify Thermal Attenuation Priorities (TAP) for PSD within concrete locations of the identified canyons during specific periods of the day.",
+   "contentSize": 13169,
+   "encodingFormat": "application/ld+json",
+   "contentUrl": "https://api.rohub.org/api/ros/bbae2c35-b739-4ff0-b387-e7097ff46928/crate/download/",
+   "citeAs": "Gonzalez, Esteban. \"Examining default urban-aspect-ratios and sky-view-factors to identify priorities for thermal-sensitive public space design in hot-summer Mediterranean climates: The Lisbon case.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "about": {
+    "@id": "http://eurovoc.europa.eu/2919"
+   },
+   "http://w3id.org/ro-id/rohub/model#community": [
+    {
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+    }
+   ],
+   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
+   "https://schema.org/isRelatedTo": {
+    "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/product/1"
+   },
+   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1e7fdfe1-66e6-4928-ba30-73332a4f6c5a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1fd26769-eaea-40c2-b624-b8f9d93456fa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/25757b9c-84b9-449c-9e63-8334c7609322"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2a38d610-d889-42d5-98e3-55eaf3c77f4e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/983ec932-90dd-482c-bb89-c848d6449545"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9e72c4a5-4708-4d03-9b51-dee7735f5b9e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a4b36e69-2a27-4e87-8942-bc9d85f69e46"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d5e09bde-f35c-44ab-84f2-8d95a3d8e779"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d71935e0-bf44-4a45-8e96-d520c017f4e2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d8ea1e28-4195-4808-b2d5-1315a0d1f46d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fe1d969f-6ec5-43ac-b9eb-3e7dd6aa818c"
+    }
+   ]
+  },
+  {
+   "@id": "http://eurovoc.europa.eu/2919",
+   "@type": "http://schema.org/DefinedTerm",
+   "name": "Environmental research",
+   "description": ""
+  },
+  {
+   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
+   "@type": "http://w3id.org/ro-id/rohub/model#community",
+   "name": "Climate Adaptation Hub Portugal",
+   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
+   "email": "igmarques@fc.ul.pt",
+   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+  },
+  {
+   "@id": "https://doi.org/10.1016/j.buildenv.2017.10.027",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "name": "Examining default urban-aspect-ratios and sky-view-factors to identify priorities for thermal-sensitive public space design in hot-summer Mediterranean climates: The Lisbon case",
+   "creator": [
+    {
+     "@id": "https://id.crossref.org/contributor/a-matzarakis-vrvmtr1rr2tg"
+    }
+   ],
+   "author": [
+    {
+     "@id": "mailto:eg.guardia@gmail.com"
+    }
+   ],
+   "contributor": [],
+   "sdDatePublished": "2026-11-02T09:59:05.155647+00:00",
+   "dateCreated": "2026-11-02T09:59:05.155647+00:00",
+   "dateModified": "2026-11-02T09:59:05.155647+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.buildenv.2017.10.027",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "description": "This study evaluates Lisbon's bioclimatic risk factors, and how such microclimatic considerations can be transferred into priorities for thermal sensitive Public Space Design (PSD) during periods of accentuated thermal stimuli. The examination was structured into three sequential stages to address how the often lack of meteorological information can be overcome to assess pedestrian thermal comfort thresholds within specific morphological configurations within the historical district of the city. Firstly, through the application of the human-biometeorological model RayMan, the monthly variations of diurnal Physiologically Equivalent Temperature (PET) and corresponding Physiological Stress (PS) fluctuations were examined to obtain an overall comprehension of annual thermal bioclimate conditions within Lisbon. Secondly, diurnal variations were analysed in more detail through hourly oscillations for July in order to obtain an understanding of how thermal comfort thresholds were influenced during one of the hottest months of the year. Thirdly, such results was subsequently cross examined within the constructed default urban Aspect Ratios (AR) and Sky-View-Factors (SVF) within the SkyHelios model to evaluate concrete hourly PSD priority for urban canyons with diverse morphological compositions. Based upon the results obtained from the study, adaptations of the thermo-physiological index were tested/used, namely the modified PET (mPET), PET Load (PETL), and the cumulative PETL (cPETL) in order identify Thermal Attenuation Priorities (TAP) for PSD within concrete locations of the identified canyons during specific periods of the day."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/a-matzarakis-vrvmtr1rr2tg",
+   "name": "A. Matzarakis",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "foaf:familyName": "Matzarakis",
+   "foaf:givenName": "A."
+  },
+  {
+   "@id": "https://id.crossref.org/issn/0360-1323",
+   "@type": "http://purl.org/ontology/bibo/Journal",
+   "name": "Building and Environment",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "0360-1323",
+   "bibo:issn": "0360-1323",
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0360-1323"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/a-santos-nouri-vrvmtr1rr2tg",
+   "foaf:familyName": "Nouri",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "http://www.w3.org/2002/07/owl#sameAs": {
+    "@id": "https://orcid.org/0000-0001-8084-3339"
+   },
+   "name": "A. Santos Nouri",
+   "foaf:givenName": "A. Santos"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/joao-pedro-costa-vrvmtr1rr2tg",
+   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "name": "JoÃ£o Pedro Costa",
+   "foaf:givenName": "JoÃ£o Pedro",
+   "foaf:familyName": "Costa"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/5",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3562981"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Cuba"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/9",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3199766"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Obcina Grad"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/3",
+   "https://schema.org/name": "Lisbon",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267057"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/product/1",
+   "https://schema.org/spatialCoverage": [
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/10"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/12"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/3"
+    }
+   ],
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "PET load, Attenuation priority, comfort threshold, weather station, climate condition, bioclimatic risk factors, diurnal Physiologically Equivalent Temperature, b research centre Human Biometeorology, default canyon, canyon length, determined Sky-View-Factors, canyon height, PET value, canyon façade, solar radiation, canyon width, PS value, default canyon variable, meteorological station value, PS grade, diurnal Physiological Stress, default AR, microclimatic risk factors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/8",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2262787"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Tagus River"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/12",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2267056"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Distrito de Lisboa"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/4",
+   "https://schema.org/name": "Freiburg",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2925177"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/4099753"
+   },
+   "https://schema.org/name": "Arkansas"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/6",
+   "https://schema.org/name": "American Samoa",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5880801"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/10",
+   "https://schema.org/name": "British Columbia",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5909050"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/11",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/9408659"
+   },
+   "https://schema.org/name": "Western Europe"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928/spatial/1",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2867714"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Munich"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4b36e69-2a27-4e87-8942-bc9d85f69e46",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/dd447b57-e302-41d5-9396-330c3d4bd65b"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/332b4f3b-d769-406d-aaaa-d3716056b63d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9e72c4a5-4708-4d03-9b51-dee7735f5b9e",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fa3ec0b3-ea3e-4f11-9097-baacff4cfc10"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2a38d610-d889-42d5-98e3-55eaf3c77f4e",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2e8a437c-7013-4e70-84f1-369ec1af512c"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/983ec932-90dd-482c-bb89-c848d6449545",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e83a82a5-6784-4c10-aad4-77f1601251f1"
+   },
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61c47fb4-922c-460b-837d-ca39001c8e99",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d71935e0-bf44-4a45-8e96-d520c017f4e2",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/332b4f3b-d769-406d-aaaa-d3716056b63d"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fab1ecd2-930a-49de-bfce-fdbf3ef96a1a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b6515c00-6da9-4ae6-8310-a5670c68e4cb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25757b9c-84b9-449c-9e63-8334c7609322",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b4af858b-0db8-4545-9082-87eb261f251f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe1d969f-6ec5-43ac-b9eb-3e7dd6aa818c",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6df9c8c3-facf-4085-9740-a0c8b1de410f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dd447b57-e302-41d5-9396-330c3d4bd65b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e83a82a5-6784-4c10-aad4-77f1601251f1",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa3ec0b3-ea3e-4f11-9097-baacff4cfc10",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1fd26769-eaea-40c2-b624-b8f9d93456fa",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/61c47fb4-922c-460b-837d-ca39001c8e99"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b4af858b-0db8-4545-9082-87eb261f251f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6df9c8c3-facf-4085-9740-a0c8b1de410f",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d5e09bde-f35c-44ab-84f2-8d95a3d8e779",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fab1ecd2-930a-49de-bfce-fdbf3ef96a1a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/09a609a2-5148-4a57-97c4-04107a03ed23",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e7fdfe1-66e6-4928-ba30-73332a4f6c5a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b6515c00-6da9-4ae6-8310-a5670c68e4cb"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e8a437c-7013-4e70-84f1-369ec1af512c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d8ea1e28-4195-4808-b2d5-1315a0d1f46d",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/09a609a2-5148-4a57-97c4-04107a03ed23"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "name": "Esteban Gonzalez",
+   "@type": "http://xmlns.com/foaf/0.1/Agent"
+  }
+ ]
+}

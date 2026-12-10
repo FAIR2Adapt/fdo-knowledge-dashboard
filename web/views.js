@@ -444,7 +444,7 @@ function cardHtml(row) {
     <h3 id="t-${esc(row.key)}">${esc(row.title)}</h3>
     ${meta ? `<span class="meta">${meta}</span>` : ""}
     ${row.duplicate_title ? `<span class="meta dim">identifier …/${esc(tail(row.pid))}</span>` : ""}
-    ${row.keywords.length ? `<span class="tags">${row.keywords.slice(0, 3).map((k, i) => `<span class="tag ${TONES[i % TONES.length]}">${esc(k)}</span>`).join("")}</span>` : ""}</a></li>`;
+    ${row.keywords.length ? `<span class="tags">${row.keywords.slice(0, 3).map((k) => `<span class="tag">${esc(k)}</span>`).join("")}</span>` : ""}</a></li>`;
 }
 
 function notShownHtml(cat) {
@@ -473,7 +473,7 @@ export function resourceHtml(cat, rec, backHash) {
       <h1>${esc(rec.title)}</h1>
       ${rec.authors.length ? `<p class="authors">${esc(rec.authors.join("; "))}</p>` : ""}
       ${rec.description ? descriptionHtml(rec.description) : `<p class="lead dim">${notRead(rec, "description") ? "Description not read by this site." : "No description stated."}</p>`}
-      ${rec.keywords.length ? `<p class="tags">${rec.keywords.map((k, i) => `<a class="tag ${TONES[i % TONES.length]}" href="${keywordFacet ? facetHash(keywordFacet.id, k) : "#/resources"}">${esc(k)}</a>`).join("")}</p>` : ""}
+      ${rec.keywords.length ? `<p class="tags">${rec.keywords.map((k) => `<a class="tag" href="${keywordFacet ? facetHash(keywordFacet.id, k) : "#/resources"}">${esc(k)}</a>`).join("")}</p>` : ""}
       ${unread ? `<p class="warn-line">Parts of this record could not be read (${unread}), so some of its information may be missing below.</p>` : ""}
       ${isHttp(rec.pid) ? `<a class="pill-btn solid" href="${esc(rec.pid)}" rel="noopener noreferrer" target="_blank">View original source</a>` : ""}
     </article>

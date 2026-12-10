@@ -1,8 +1,7 @@
 name: data refresh
 
-# Records the configured PIDs again from ROHub, commits the snapshot and deploys the site; a failed PID keeps the last
-# snapshot and deployment. By hand only; a push made with GITHUB_TOKEN starts no other workflow, so the deployment is done here.
-# TODO: weekly schedule for statistics snapshot, once the membership rule is confirmed (community tag, Collection FDO or PID list).
+# Records the configured members again from ROHub, commits the snapshot and deploys the site; a failed PID keeps the last
+# snapshot and deployment. Daily and by hand; a push made with GITHUB_TOKEN starts no other workflow, so the deployment is done here.
 
 on:
   workflow_dispatch:
@@ -13,8 +12,8 @@ on:
         description: "promote when at least one PID was recorded (failed PIDs keep their last copy)"
         type: boolean
         default: false
-  # schedule:
-  #   - cron: "17 3 * * 1"      # Mondays 03:17 UTC
+  schedule:
+    - cron: "17 3 * * *"        # daily 03:17 UTC; a scheduled run uses the repository variable LISTING_CONFIG and accept_partial false
 
 permissions:
   contents: read

@@ -265,7 +265,7 @@ export function discoveryHtml(d) {
 }
 
 // ---- list ---------------------------------------------------------------------------------
-export const CAROUSEL = 3;                                     // cards per carousel page
+export const CAROUSEL = 9;                                     // cards per carousel page, three rows of the three-column grid
 export const LIST_PAGE = 10;                                   // rows per page of the catalogue layout
 export const listLayout = (cat) => ((cat?.site || {}).resources_layout === "catalogue" ? "catalogue" : "cards");
 export const pageStep = (cat) => (listLayout(cat) === "catalogue" ? LIST_PAGE : CAROUSEL);

@@ -15,7 +15,21 @@ fields:
   keywords: {iri: "https://schema.org/keywords", level: may, many: true}
   type: {iri: "https://schema.org/additionalType", level: may, many: true}
   classes: {iri: "@type", level: may, many: true}   # the root's RDF classes (ROHub research object kinds); reading.type_from_class may infer a resource type from them
+  # Consumer mapping: keywords of the ROHub enrichment entity the root links to by isRelatedTo (one comma-separated string).
+  enrichment_keywords: {iri: ["https://schema.org/isRelatedTo", "https://schema.org/keywords"], level: may, many: true}
 entities:
+  # Consumer mapping: the publication file is typed with the bare term "Publication" in ROHub exports; its creators typed Person are the authors.
+  # Creators identified by e-mail (ROHub accounts) are foaf:Agent, not Person, and are not read.
+  Publication:
+    type: "Publication"
+    level: may
+    fields: {}
+  Author:
+    via: "https://schema.org/creator"
+    type: "http://xmlns.com/foaf/0.1/Person"
+    level: may
+    fields:
+      name: {iri: "https://schema.org/name", level: should}
   File:
     via: "https://schema.org/hasPart"
     type: "https://schema.org/MediaObject"

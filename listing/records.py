@@ -48,12 +48,16 @@ def to_record(pid: str, read: dict, cfg: dict, read_at: str, reader_version: str
     by_class = cfg["reading"].get("type_from_class") or {}          # inferred resource type for a record that states none
     date = fields.get("date") or obj.get("date")
     names = _list(fields.get("author_name"))            # the Loom map delivers the Person's IRI as `author` and the name apart
+    ids = [a for a in _list(fields.get("author")) if HTTP.match(a)]
+    if not names:                                        # the ROHub map delivers the publication's creators typed Person as Author entities
+        authors = [e for e in binding["entities"] if e["type"] == "Author" and e["fields"].get("name")]
+        names, ids = [e["fields"]["name"] for e in authors], [e["id"] for e in authors if HTTP.match(e["id"])]
     record.update({
         "title": obj["name"], "description": obj.get("description"),
         "resource_type": _list(fields.get("type")) or list(dict.fromkeys(by_class[c] for c in _list(fields.get("classes")) if c in by_class)),
-        "keywords": keywords_of(fields.get("keywords")),
+        "keywords": list(dict.fromkeys(keywords_of(fields.get("keywords")) + [k for v in _list(fields.get("enrichment_keywords")) for k in keywords_of(v)])),
         "authors": names or _list(fields.get("author")),
-        "author_ids": [a for a in _list(fields.get("author")) if HTTP.match(a)] if names else [],
+        "author_ids": ids if names else [],
         "identifier": obj.get("identifier") or fields.get("identifier"),
         "date": str(date)[:10] if date else None, "year": str(date)[:4] if date and str(date)[:4].isdigit() else None,
         "licence": _licence(obj.get("licence")),

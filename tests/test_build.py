@@ -45,6 +45,8 @@ class BuildTest(unittest.TestCase):
         self.assertEqual((portugal["source_kind"], portugal["generation"]["data_origin"], portugal["counts"]["usable"], portugal["counts"]["not_usable"]), ("community", "real", 40, 0))
         self.assertEqual((nordic["source_kind"], nordic["generation"]["data_origin"], nordic["counts"]["usable"], nordic["counts"]["not_usable"]), ("community", "real", 9, 0))
         self.assertEqual(portugal["counts"]["by_type"], {"scientific article": 36, portugal["not_stated"]: 4})   # 36 inferred from the ROHub class (reading.type_from_class), 4 state none
+        rows = portugal["rows"]                                                 # ROHub map consumer mappings: creators typed Person, enrichment keywords
+        self.assertEqual((sum(bool(r["authors"]) for r in rows), sum(bool(r["keywords"]) for r in rows)), (29, 39))
 
     def test_every_member_has_a_record_file_and_every_snapshot_item_is_recorded(self):
         for name, (out, cat) in self.builds.items():

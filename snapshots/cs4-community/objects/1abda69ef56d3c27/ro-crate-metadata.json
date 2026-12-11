@@ -125,7 +125,9 @@
     "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
+    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
      "@id": "https://w3id.org/ro-id/enrichment/18333528-51b0-4d3f-9219-9b0ad67ceb26"
@@ -206,10 +208,7 @@
    "sdDatePublished": "2026-06-17T19:47:57.304601+00:00",
    "dateCreated": "2026-06-17T19:47:57.304601+00:00",
    "dateModified": "2026-06-17T19:47:57.304601+00:00",
-   "contentUrl": "https://doi.org/10.1371/journal.pone.0203666",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/85d2ed40-6bfc-4145-8854-a150b5e64271/download/",
    "description": "The nature of species distribution boundaries is a key subject in ecology and evolution. Edge populations are potentially more exposed to climate-related environmental pressures. Despite research efforts, little is known about variability in fitness-related traits in leading (i.e., colder, high latitude) versus trailing (i.e., warmer, low latitude) edge populations. We tested whether the resilience, i.e. the resistance and recovery, of key traits differs between a distributional cold (Greenland) and warm (Portugal) range edge population of two foundation marine macrophytes, the intertidal macroalga Fucus vesiculosus and the subtidal seagrass Zostera marina. The resistance and recovery of edge populations to elevated seawater temperatures was compared under common experimental conditions using photosynthetic efficiency and expression of heat shock proteins (HSP). Cold and warm edge populations differed in their response, but this was species specific. The warm edge population of F. vesiculosus showed higher thermal resistance and recovery whereas the cold leading edge was less tolerant. The opposite was observed in Z. marina, with reduced recovery at the warm edge, while the cold edge was not markedly affected by warming. Our results confirm that differentiation of thermal stress responses can occur between leading and trailing edges, but such responses depend on local population traits and are thus not predictable just based on thermal pressures."
   },
   {
@@ -335,7 +334,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "heat-shock response, seagrasses of the genus Zostera, macrophyte canopy, heat shock, edge population, population persistence, seagrass root, Z. marina, leaf clip holder, seawater surface temperatures, mean seawater surface temperature, macrophyte response, temperature treatment, Fucus vesiculosus, ClpB chaperone, quantum yield, data matrix, folded protein, effects of edge"
+   "https://schema.org/keywords": "heat-shock response, seagrasses of the genus Zostera, macrophyte canopy, heat shock, edge population, population persistence, seagrass root, Z. marina, leaf clip holder, seawater surface temperatures, mean seawater surface temperature, macrophyte response, temperature treatment, Fucus vesiculosus, ClpB chaperone, quantum yield, data matrix, folded protein, effects of edge",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/spatial/17",

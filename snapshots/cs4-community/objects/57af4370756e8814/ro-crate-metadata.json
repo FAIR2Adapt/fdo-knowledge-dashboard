@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-11-03T10:18:50.986484+00:00",
    "dateCreated": "2026-11-03T10:18:50.986484+00:00",
-   "dateModified": "2026-12-10 16:01:42.323278+00:00",
+   "dateModified": "2026-12-11 09:01:12.472890+00:00",
    "contributor": [],
    "name": "Interactive short-term effects of equivalent temperature and air pollution on human mortality in Berlin and Lisbon",
    "description": "There is substantial evidence that both temperature and air pollution are predictors of mortality. Thus far, few studies have focused on the potential interactive effects between the thermal environment and different measures of air pollution. Such interactions, however, are biologically plausible, as (extreme) temperature or increased air pollution might make individuals more susceptible to the effects of each respective predictor. This study investigated the interactive effects between equivalent temperature and air pollution (ozone and particulate matter) in Berlin (Germany) and Lisbon (Portugal) using different types of Poisson regression models. The findings suggest that interactive effects exist between air pollutants and equivalent temperature. Bivariate response surface models and generalised additive models (GAMs) including interaction terms showed an increased risk of mortality during periods of elevated equivalent temperatures and air pollution. Cold effects were mostly unaffected by air pollution. The study underscores the importance of air pollution control in mitigating heat effects.",
-   "contentSize": 14248,
+   "contentSize": 14225,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/764f9ce9-e655-48dc-91f3-53e1f9811a9c/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Interactive short-term effects of equivalent temperature and air pollution on human mortality in Berlin and Lisbon.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c.",
@@ -135,37 +135,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/02fde0a6-1efe-4535-8105-6fe1b3e71c0f"
+     "@id": "https://w3id.org/ro-id/enrichment/53f49ed9-0c89-4919-8e6c-a856a96e09e0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/233aed4a-c7fe-4af0-8a4e-94aca2fd1c50"
+     "@id": "https://w3id.org/ro-id/enrichment/60431451-cde2-4c60-8a3c-8793f96dbfdc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2c98a841-67eb-403f-bfc4-0b5758ab70c6"
+     "@id": "https://w3id.org/ro-id/enrichment/6a6549df-76ed-4ed7-a817-eab2820b09ed"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/355d14b1-ff8f-41bc-aa8e-ced125a267f9"
+     "@id": "https://w3id.org/ro-id/enrichment/6be85e6a-1cf2-427b-b286-e1ab5b2cf0c8"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/41f2398d-62b9-49c5-aa06-4d22ee2b9dd0"
+     "@id": "https://w3id.org/ro-id/enrichment/a0531cf6-9fb0-4d88-b531-2d98d6660b66"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/500d8631-b830-44bb-abbb-059147ba1c04"
+     "@id": "https://w3id.org/ro-id/enrichment/a98a36d2-4f05-4e18-9158-b4ed94d1349c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7202ddc9-0655-4594-9daa-218dbb2bbe11"
+     "@id": "https://w3id.org/ro-id/enrichment/bc42f1bc-74e6-45a0-9fbd-7bc224435f78"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/887df68a-0c82-47cc-a3da-3af8d005d0f6"
+     "@id": "https://w3id.org/ro-id/enrichment/cd6a7eaf-b350-42bb-867a-e2ac19662f1a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8efa4576-f5e5-42b9-9b1b-4936154a92ed"
+     "@id": "https://w3id.org/ro-id/enrichment/e09f272f-df0e-4dbe-9fbd-0d57993ae2fc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9142f0cf-d7a2-4bc2-91a8-996cd8831487"
+     "@id": "https://w3id.org/ro-id/enrichment/e8c72f60-7372-40f2-91a6-31c699d83f8b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/dba198cb-c197-4f31-988f-d6173e52e840"
+     "@id": "https://w3id.org/ro-id/enrichment/fe248b82-e20d-4b99-91f3-35148a0a1b86"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-11-03T10:18:55.416029+00:00",
    "dateCreated": "2026-11-03T10:18:55.416029+00:00",
    "dateModified": "2026-11-03T10:18:55.416029+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.envpol.2013.06.002",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/4fec08f7-f98e-424c-a67d-08793bfa80c9/download/",
    "description": "There is substantial evidence that both temperature and air pollution are predictors of mortality. Thus far, few studies have focused on the potential interactive effects between the thermal environment and different measures of air pollution. Such interactions, however, are biologically plausible, as (extreme) temperature or increased air pollution might make individuals more susceptible to the effects of each respective predictor. This study investigated the interactive effects between equivalent temperature and air pollution (ozone and particulate matter) in Berlin (Germany) and Lisbon (Portugal) using different types of Poisson regression models. The findings suggest that interactive effects exist between air pollutants and equivalent temperature. Bivariate response surface models and generalised additive models (GAMs) including interaction terms showed an increased risk of mortality during periods of elevated equivalent temperatures and air pollution. Cold effects were mostly unaffected by air pollution. The study underscores the importance of air pollution control in mitigating heat effects."
   },
   {
@@ -297,10 +294,7 @@
    "sdDatePublished": "2026-11-03T10:18:58.422185+00:00",
    "dateCreated": "2026-11-03T10:18:58.422185+00:00",
    "dateModified": "2026-11-03T10:18:58.422185+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA4jD6MoQEbdUw1yWMgSuPIzfDlg7S8DvMjnOpSA0H6aY",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/db2319a8-1c44-4460-af41-61eee511380d/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAIuBi1cWV6r681U9gtoS1t_RSsJPvbNei_9PHR5IHBeQ",
@@ -324,10 +318,7 @@
    "sdDatePublished": "2026-11-03T10:19:19.355519+00:00",
    "dateCreated": "2026-11-03T10:19:19.355519+00:00",
    "dateModified": "2026-11-03T10:19:19.355519+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAIuBi1cWV6r681U9gtoS1t_RSsJPvbNei_9PHR5IHBeQ",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/631b0f11-c54f-41e0-8d15-e30a0c6f06eb/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAu_w8pRpV_7oWLg223UhDlTjGTJm7-VMY9lNLC-p7puY",
@@ -351,10 +342,7 @@
    "sdDatePublished": "2026-11-03T10:19:21.928664+00:00",
    "dateCreated": "2026-11-03T10:19:21.928664+00:00",
    "dateModified": "2026-11-03T10:19:21.928664+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAu_w8pRpV_7oWLg223UhDlTjGTJm7-VMY9lNLC-p7puY",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/5b27a66d-ac3e-44eb-89b6-28d23ab43a53/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c/spatial/7",
@@ -421,7 +409,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "air pollution data, heat effect, effect modification, equivalent temperature, temperature-mortality curve, b Universidade de Lisboa, particulate matter, Humboldt-Universität zu Berlin, air pollution effect, UTCI-mortality curve, air pollution curve, effects in Berlin, air pollution indicator, air pollution level, sensitivity analysis, air pollution measurements, dependent variable, V-shaped UTCI-mortality curve, lag period, temperature distribution, lent temperature, study period in Berlin, threshold temperature, air pollution category, cor- relation, C. Generally"
+   "https://schema.org/keywords": "air pollution data, heat effect, effect modification, equivalent temperature, temperature-mortality curve, b Universidade de Lisboa, particulate matter, Humboldt-Universität zu Berlin, air pollution effect, UTCI-mortality curve, air pollution curve, effects in Berlin, air pollution indicator, air pollution level, sensitivity analysis, air pollution measurements, dependent variable, V-shaped UTCI-mortality curve, lag period, temperature distribution, lent temperature, study period in Berlin, threshold temperature, air pollution category, cor- relation, C. Generally",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c/spatial/10",
@@ -496,145 +487,145 @@
    "https://schema.org/name": "Brandenburg"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/887df68a-0c82-47cc-a3da-3af8d005d0f6",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a7f1fd70-ba11-430f-add2-f3bf02598fde"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/dba198cb-c197-4f31-988f-d6173e52e840",
+   "@id": "https://w3id.org/ro-id/enrichment/e8c72f60-7372-40f2-91a6-31c699d83f8b",
+   "name": "Key Type Measures",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0bddb602-8e95-43ff-89fb-305e738256c4"
-   },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4069ec3a-71f1-488c-b412-8d4f517eb262",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7202ddc9-0655-4594-9daa-218dbb2bbe11",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4069ec3a-71f1-488c-b412-8d4f517eb262"
+    "@id": "https://w3id.org/ro-id/enrichment/7d192ab6-8866-47ea-aa0e-ab4da780491a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/355d14b1-ff8f-41bc-aa8e-ced125a267f9",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3da7c668-d188-487e-985c-986316df5f76"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2d44eca6-ce65-4d4f-9135-9692c4d5a9fb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0fb13811-af52-4282-ac74-c567bc1db64c",
+   "@id": "https://w3id.org/ro-id/enrichment/fc4869aa-6d80-4baf-bc54-a879b49300be",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/233aed4a-c7fe-4af0-8a4e-94aca2fd1c50",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2d44eca6-ce65-4d4f-9135-9692c4d5a9fb"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9142f0cf-d7a2-4bc2-91a8-996cd8831487",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6b2d7d5c-120d-4c73-9af7-509dcbf4af86"
-   },
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/41f2398d-62b9-49c5-aa06-4d22ee2b9dd0",
-   "name": "Climate Hazard",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0fb13811-af52-4282-ac74-c567bc1db64c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/06ae160f-3d08-4c84-bafb-a9ad85fbae5d",
+   "@id": "https://w3id.org/ro-id/enrichment/e6c4948d-8d06-4b6d-b806-46231b98d37a",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/500d8631-b830-44bb-abbb-059147ba1c04",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f29e299a-44d0-42fd-8f4c-f1c78694abf1"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/6be85e6a-1cf2-427b-b286-e1ab5b2cf0c8",
+   "name": "Policy Scale",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a6dea71a-1551-4e99-bd0e-92c3e9503c62"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2c98a841-67eb-403f-bfc4-0b5758ab70c6",
+   "@id": "https://w3id.org/ro-id/enrichment/6a6549df-76ed-4ed7-a817-eab2820b09ed",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8f1ed272-c03f-4f9c-989b-bb7ab62d5278"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/53f49ed9-0c89-4919-8e6c-a856a96e09e0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b6babf79-c749-4b80-8653-3265e006b69d"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd6a7eaf-b350-42bb-867a-e2ac19662f1a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/98898b58-ea8a-4388-8935-613b2014188a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/98898b58-ea8a-4388-8935-613b2014188a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe248b82-e20d-4b99-91f3-35148a0a1b86",
    "name": "Knowledge Sector (EEA)",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/567e166b-fd9c-4182-a015-50ffaa5a1746"
+    "@id": "https://w3id.org/ro-id/enrichment/e6c4948d-8d06-4b6d-b806-46231b98d37a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/02fde0a6-1efe-4535-8105-6fe1b3e71c0f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/bc42f1bc-74e6-45a0-9fbd-7bc224435f78",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/06ae160f-3d08-4c84-bafb-a9ad85fbae5d"
+    "@id": "https://w3id.org/ro-id/enrichment/035b4819-04df-471c-9a5c-0a6cb7983409"
    },
-   "name": "IPCC"
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/567e166b-fd9c-4182-a015-50ffaa5a1746",
+   "@id": "https://w3id.org/ro-id/enrichment/8f1ed272-c03f-4f9c-989b-bb7ab62d5278",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8efa4576-f5e5-42b9-9b1b-4936154a92ed",
+   "@id": "https://w3id.org/ro-id/enrichment/a0531cf6-9fb0-4d88-b531-2d98d6660b66",
+   "name": "Methodology",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4de479ce-81ba-4d6b-9370-3e1563ad2b8a"
-   },
-   "name": "Methodology"
+    "@id": "https://w3id.org/ro-id/enrichment/c7580e47-a0fe-49be-b579-01fb9c9b40a2"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f29e299a-44d0-42fd-8f4c-f1c78694abf1",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6b2d7d5c-120d-4c73-9af7-509dcbf4af86",
+   "@id": "https://w3id.org/ro-id/enrichment/ba4eb17c-2b1e-434c-b2e5-9824b698e359",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4de479ce-81ba-4d6b-9370-3e1563ad2b8a",
+   "@id": "https://w3id.org/ro-id/enrichment/a98a36d2-4f05-4e18-9158-b4ed94d1349c",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fc4869aa-6d80-4baf-bc54-a879b49300be"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c7580e47-a0fe-49be-b579-01fb9c9b40a2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e09f272f-df0e-4dbe-9fbd-0d57993ae2fc",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4c4e5b39-5900-41df-ae7d-b07531242b04"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b6babf79-c749-4b80-8653-3265e006b69d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a6dea71a-1551-4e99-bd0e-92c3e9503c62",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3da7c668-d188-487e-985c-986316df5f76",
+   "@id": "https://w3id.org/ro-id/enrichment/60431451-cde2-4c60-8a3c-8793f96dbfdc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ba4eb17c-2b1e-434c-b2e5-9824b698e359"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/035b4819-04df-471c-9a5c-0a6cb7983409",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a7f1fd70-ba11-430f-add2-f3bf02598fde",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/4c4e5b39-5900-41df-ae7d-b07531242b04",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0bddb602-8e95-43ff-89fb-305e738256c4",
+   "@id": "https://w3id.org/ro-id/enrichment/7d192ab6-8866-47ea-aa0e-ab4da780491a",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },

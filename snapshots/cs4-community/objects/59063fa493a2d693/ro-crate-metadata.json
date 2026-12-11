@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-11-03T14:19:58.578427+00:00",
    "dateCreated": "2026-11-03T14:19:58.578427+00:00",
-   "dateModified": "2026-12-10 16:04:42.515030+00:00",
+   "dateModified": "2026-12-11 08:47:56.966461+00:00",
    "contributor": [],
    "name": "Weather and climate versus mortality in Lisbon (Portugal) since the 19th century",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures.",
-   "contentSize": 15249,
+   "contentSize": 15281,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Weather and climate versus mortality in Lisbon (Portugal) since the 19th century.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a.",
@@ -135,37 +135,37 @@
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/30e09b26-409b-4bee-b987-aa4eece63185"
+     "@id": "https://w3id.org/ro-id/enrichment/711f8ce9-67c3-4f3a-bb1c-6a5787ea7541"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4ad4cf70-fea0-449e-9c35-4462b67bfe20"
+     "@id": "https://w3id.org/ro-id/enrichment/71ac1622-eede-4ce1-a6ee-e1d6ba1e74a6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/70c272fd-cfbb-4891-a1bd-111fad0e63d6"
+     "@id": "https://w3id.org/ro-id/enrichment/7bdc9280-1337-4ff8-b32c-0147a43b4a49"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/82f708f6-303d-4f86-85f2-044f5fffe7dc"
+     "@id": "https://w3id.org/ro-id/enrichment/7da45276-f8d8-4763-b857-c162c93e8edb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a8b77966-57f6-4132-8d4b-3d5f58486e2d"
+     "@id": "https://w3id.org/ro-id/enrichment/7e0a6d18-550e-432c-8cef-c45beb7735a6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b37f392c-d45d-404c-bdd8-92f8d59fe87b"
+     "@id": "https://w3id.org/ro-id/enrichment/8b7c4013-a089-4f51-96c1-329ebc251133"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b938809b-91ce-4425-86ea-d6494c39e9d9"
+     "@id": "https://w3id.org/ro-id/enrichment/9077fca9-a396-4f2b-9bf5-2b2940928134"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d7de499a-129a-42ae-9342-0a954eea5c07"
+     "@id": "https://w3id.org/ro-id/enrichment/a7bf57e0-2544-4116-ae14-2d1845b66c9f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e5f98bb3-f8f2-43f8-ae88-1a3436620def"
+     "@id": "https://w3id.org/ro-id/enrichment/c4ecdfab-6572-45fb-9ba8-6da2ac7cee7e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e885b2db-7d1d-47df-8209-8acb078305e0"
+     "@id": "https://w3id.org/ro-id/enrichment/d6a4f164-4640-40bf-b3f9-a1b209639ea7"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f0eca7a3-8541-41e3-8bc3-cac4561dd70f"
+     "@id": "https://w3id.org/ro-id/enrichment/dbbcd08b-ec44-48dd-a6f8-c2bdb4e38db7"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-11-03T14:20:03.466508+00:00",
    "dateCreated": "2026-11-03T14:20:03.466508+00:00",
    "dateModified": "2026-11-03T14:20:03.466508+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.apgeog.2014.12.017",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/0d5ecf32-d814-4c6b-8cdc-31f7e25c81bb/download/",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures."
   },
   {
@@ -299,10 +296,7 @@
    "sdDatePublished": "2026-11-03T14:20:05.836279+00:00",
    "dateCreated": "2026-11-03T14:20:05.836279+00:00",
    "dateModified": "2026-11-03T14:20:05.836279+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RACdcqiPR75vekwoV-8lL9d6dQNI4UYi2B7A6fuhgAwlQ",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/31931bd8-0d31-4e93-953c-58b9182947d0/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
@@ -326,10 +320,7 @@
    "sdDatePublished": "2026-11-03T14:20:06.709352+00:00",
    "dateCreated": "2026-11-03T14:20:06.709352+00:00",
    "dateModified": "2026-11-03T14:20:06.709352+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/79532173-2bd3-4611-aba4-6735cb563e90/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
@@ -353,10 +344,7 @@
    "sdDatePublished": "2026-11-03T14:20:07.504839+00:00",
    "dateCreated": "2026-11-03T14:20:07.504839+00:00",
    "dateModified": "2026-11-03T14:20:07.504839+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/a7f5deb6-f81f-4960-9a1e-4fffaeeff88a/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/9",
@@ -428,6 +416,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "mortality data, Lisbon County, mortality effect, Lisbon Lisbon Council, temperature trend, health-preserving effect, mortality rhythm, mortality seasonality, en- hances, trend test, mortality time pattern, series trend analysis, xi e mortality, ManneKendall test, mortality distribution, January data, sonal mortality pattern, mortality shift, Summer mortality, mortality variability, Lisbon's council mortality rate, mortality value"
   },
   {
@@ -575,145 +566,145 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d7de499a-129a-42ae-9342-0a954eea5c07",
+   "@id": "https://w3id.org/ro-id/enrichment/9077fca9-a396-4f2b-9bf5-2b2940928134",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f345a680-52c7-4f76-aae2-890e8ffd88de"
+    "@id": "https://w3id.org/ro-id/enrichment/c16b79e8-f4b2-48a1-b604-9033d97d89ab"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f345a680-52c7-4f76-aae2-890e8ffd88de",
+   "@id": "https://w3id.org/ro-id/enrichment/d6a4f164-4640-40bf-b3f9-a1b209639ea7",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3d90f520-d5f4-4428-8bb8-5d5e3dcadfcb",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b2446205-d768-4c36-9882-d1bf1ef849b1",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4ad4cf70-fea0-449e-9c35-4462b67bfe20",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/b2446205-d768-4c36-9882-d1bf1ef849b1"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9878152b-da7f-4e08-a939-8f1587160668",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f428e588-b63f-4342-85a9-d6300bdf31e6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/62d235dc-e473-44ce-a3c2-0ce0b7afee18",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b938809b-91ce-4425-86ea-d6494c39e9d9",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d07c71e4-53b3-4b16-ad1b-799d9685b1f2"
+    "@id": "https://w3id.org/ro-id/enrichment/7608013f-f3b3-471e-8b9e-33e57d54e0a3"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b37f392c-d45d-404c-bdd8-92f8d59fe87b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f428e588-b63f-4342-85a9-d6300bdf31e6"
-   },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8ffe9969-67b3-4b55-afb2-31144bd8d2b3",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e885b2db-7d1d-47df-8209-8acb078305e0",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9878152b-da7f-4e08-a939-8f1587160668"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a8b77966-57f6-4132-8d4b-3d5f58486e2d",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3d90f520-d5f4-4428-8bb8-5d5e3dcadfcb"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f0eca7a3-8541-41e3-8bc3-cac4561dd70f",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/62d235dc-e473-44ce-a3c2-0ce0b7afee18"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/82f708f6-303d-4f86-85f2-044f5fffe7dc",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4eb7eddd-5f65-4e1b-a9ef-d3b42d52ddcd"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e5f98bb3-f8f2-43f8-ae88-1a3436620def",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8ffe9969-67b3-4b55-afb2-31144bd8d2b3"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4eb7eddd-5f65-4e1b-a9ef-d3b42d52ddcd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1c01d941-4b0f-40e0-b14a-02ca6a398f4b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/70c272fd-cfbb-4891-a1bd-111fad0e63d6",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5f2e4e3e-baa9-4730-b597-649ee352c5cd"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Methodology"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5f2e4e3e-baa9-4730-b597-649ee352c5cd",
+   "@id": "https://w3id.org/ro-id/enrichment/a08f8d23-d571-411f-ab2a-0fc821fcec9c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/74a0f9c0-20a0-4233-a85d-d8ed13503afa",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/30e09b26-409b-4bee-b987-aa4eece63185",
+   "@id": "https://w3id.org/ro-id/enrichment/7bdc9280-1337-4ff8-b32c-0147a43b4a49",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1c01d941-4b0f-40e0-b14a-02ca6a398f4b"
+    "@id": "https://w3id.org/ro-id/enrichment/9eda42c7-fdd6-4fd6-9e87-611013e4b167"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Key Type Measures"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d07c71e4-53b3-4b16-ad1b-799d9685b1f2",
+   "@id": "https://w3id.org/ro-id/enrichment/8b7c4013-a089-4f51-96c1-329ebc251133",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e5ffd04d-65cb-4e5b-80ed-8f649fb08105"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/64056c25-4f12-4564-950c-e0c6287cd391",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/711f8ce9-67c3-4f3a-bb1c-6a5787ea7541",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/74a0f9c0-20a0-4233-a85d-d8ed13503afa"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dbbcd08b-ec44-48dd-a6f8-c2bdb4e38db7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4a5d33b5-23a5-436b-81f4-0727eb60860d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c16b79e8-f4b2-48a1-b604-9033d97d89ab",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4ecdfab-6572-45fb-9ba8-6da2ac7cee7e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b04789cd-83e3-4e27-abb2-60bb66cd3dcd"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9eda42c7-fdd6-4fd6-9e87-611013e4b167",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a7bf57e0-2544-4116-ae14-2d1845b66c9f",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a08f8d23-d571-411f-ab2a-0fc821fcec9c"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7e0a6d18-550e-432c-8cef-c45beb7735a6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/012abc87-eb0d-4069-9587-22717321cafb"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7da45276-f8d8-4763-b857-c162c93e8edb",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6526f2d1-85d5-4600-b2bd-66dd200bf484"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e5ffd04d-65cb-4e5b-80ed-8f649fb08105",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/012abc87-eb0d-4069-9587-22717321cafb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4a5d33b5-23a5-436b-81f4-0727eb60860d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/71ac1622-eede-4ce1-a6ee-e1d6ba1e74a6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/64056c25-4f12-4564-950c-e0c6287cd391"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b04789cd-83e3-4e27-abb2-60bb66cd3dcd",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6526f2d1-85d5-4600-b2bd-66dd200bf484",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7608013f-f3b3-471e-8b9e-33e57d54e0a3",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },

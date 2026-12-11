@@ -102,11 +102,11 @@
    ],
    "datePublished": "2026-06-17T19:31:58.125803+00:00",
    "dateCreated": "2026-06-17T19:31:58.125803+00:00",
-   "dateModified": "2026-12-10 16:04:13.370969+00:00",
+   "dateModified": "2026-12-11 02:50:48.580757+00:00",
    "contributor": [],
    "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
    "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer.",
-   "contentSize": 12587,
+   "contentSize": 12586,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f.",
@@ -121,44 +121,46 @@
      "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     }
    ],
-   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
+    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   },
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/17b8106b-f0b2-4772-9afc-bd633d936f26"
+     "@id": "https://w3id.org/ro-id/enrichment/00e85b7b-3e69-442f-8248-393c0bd3c551"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/32de7900-f3ad-4d4f-bff5-57067a026723"
+     "@id": "https://w3id.org/ro-id/enrichment/17c6a579-1474-401f-8a02-0788393af3a9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/345f412c-8dee-4d6c-afd3-db2c14309938"
+     "@id": "https://w3id.org/ro-id/enrichment/17ddf62b-d008-4b99-b824-09fb61e9f8aa"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6b8b5f17-52d6-4fd7-bffd-2756fbb68e2c"
+     "@id": "https://w3id.org/ro-id/enrichment/1e9d62b0-c25d-4823-ac77-ad91918a18ba"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6fa0835b-6221-4080-9112-43000cfded96"
+     "@id": "https://w3id.org/ro-id/enrichment/4ed18c66-bb35-4741-939e-3f15ca16ffd3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a421d4de-0eed-4199-9888-694d528ed541"
+     "@id": "https://w3id.org/ro-id/enrichment/676cd879-5f82-49c2-a971-4a0ce60967ef"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b22a1615-b308-4cab-903c-7dedab9dc8ab"
+     "@id": "https://w3id.org/ro-id/enrichment/67b9868d-f0a5-4368-8a8b-80a22fc450fa"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b4154fd6-acd1-41b4-acc8-8c55fedd6c61"
+     "@id": "https://w3id.org/ro-id/enrichment/81715f79-c582-4ed3-b5d3-1a7670f23e3b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c99eaf0f-9cb6-44b1-953b-a0a7d1ee4102"
+     "@id": "https://w3id.org/ro-id/enrichment/980410c9-8fdc-4c25-96ce-6b36c51dbfa9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d9fee653-2e6e-4dd4-8aa0-adca5f88a95a"
+     "@id": "https://w3id.org/ro-id/enrichment/e71f1838-231a-4ced-bea1-309f00ab994f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e730c53e-fd47-48aa-90bb-908b2adbe976"
+     "@id": "https://w3id.org/ro-id/enrichment/f5d81769-6a95-40aa-a133-4b17a7080cda"
     }
    ]
   },
@@ -206,10 +208,7 @@
    "sdDatePublished": "2026-06-17T19:32:00.971231+00:00",
    "dateCreated": "2026-06-17T19:32:00.971231+00:00",
    "dateModified": "2026-06-17T19:32:00.971231+00:00",
-   "contentUrl": "https://doi.org/10.3390/rs15225373",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/863b1933-49b1-42cf-9505-1129a098d8db/download/",
    "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer."
   },
   {
@@ -312,8 +311,11 @@
   },
   {
    "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/product/1",
-   "https://schema.org/keywords": "MODIS land surface temperature MODIS, NASA observation equipment, air temperature dataset, satellite products, temperature information, The E-OBS, gridded dataset, temperature heterogeneity, gridded observational dataset, DDR LST mean raster images, MODIS LST dataset, MODIS land surface temperature, retrieved MODIS LST, temperature difference, PTHRES air temperature, LST products, LST raster",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "MODIS land surface temperature MODIS, NASA observation equipment, air temperature dataset, satellite products, temperature information, The E-OBS, gridded dataset, temperature heterogeneity, gridded observational dataset, DDR LST mean raster images, MODIS LST dataset, MODIS land surface temperature, retrieved MODIS LST, temperature difference, PTHRES air temperature, LST products, LST raster",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/5"
@@ -355,147 +357,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5ea10d9a-0353-456f-96a5-1d25a113442b",
+   "@id": "https://w3id.org/ro-id/enrichment/67b9868d-f0a5-4368-8a8b-80a22fc450fa",
+   "name": "Funding",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5da8bf29-74cc-4a47-8dff-971430fd8596"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fdb31472-7647-481f-a105-5b4bbc04c49f",
+   "@id": "https://w3id.org/ro-id/enrichment/5f5d4343-8c2d-40ed-b19b-c5810741ef47",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e730c53e-fd47-48aa-90bb-908b2adbe976",
+   "@id": "https://w3id.org/ro-id/enrichment/17c6a579-1474-401f-8a02-0788393af3a9",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/b69a5de9-8b70-46fb-83f4-131f920648ce"
+    "@id": "https://w3id.org/ro-id/enrichment/2279f026-80c5-4bf4-b55f-a36bea355e4c"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f5d81769-6a95-40aa-a133-4b17a7080cda",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ff405bc6-7a9a-42a2-94aa-b154323533cc"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/81715f79-c582-4ed3-b5d3-1a7670f23e3b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d12859c3-ad67-4faf-a679-4fc245851dd1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/17ddf62b-d008-4b99-b824-09fb61e9f8aa",
+   "name": "User Needs (RAST)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/046930f3-9a0a-4e97-a2fd-f6286728fb3a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e71f1838-231a-4ced-bea1-309f00ab994f",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ece1ac1b-11f0-4cef-afec-128ff2360da3"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/046930f3-9a0a-4e97-a2fd-f6286728fb3a",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/676cd879-5f82-49c2-a971-4a0ce60967ef",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3b41c41b-28a3-4c08-bab5-1b6b1acde086"
+   },
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/980410c9-8fdc-4c25-96ce-6b36c51dbfa9",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2e45081e-87a1-42fa-935d-a6275e39c5c1"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Methodology"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1f10fa48-c09f-4848-9438-f193b6ccb307",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/345f412c-8dee-4d6c-afd3-db2c14309938",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/312ae874-30ea-4213-902e-cad22ca42ffd"
-   },
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b69a5de9-8b70-46fb-83f4-131f920648ce",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c99eaf0f-9cb6-44b1-953b-a0a7d1ee4102",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5a8eec45-516d-4142-80b2-6ff30b634714"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6b8b5f17-52d6-4fd7-bffd-2756fbb68e2c",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5ea10d9a-0353-456f-96a5-1d25a113442b"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4d27f13a-8330-459a-a097-4879a745c80c",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/32de7900-f3ad-4d4f-bff5-57067a026723",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4d27f13a-8330-459a-a097-4879a745c80c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b22a1615-b308-4cab-903c-7dedab9dc8ab",
-   "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/31079863-4941-4c96-8a2f-319024ec098a"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/96c4a7a0-f976-4a62-a22b-c8fd933f5c6b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b4154fd6-acd1-41b4-acc8-8c55fedd6c61",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1f10fa48-c09f-4848-9438-f193b6ccb307"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d9fee653-2e6e-4dd4-8aa0-adca5f88a95a",
+   "@id": "https://w3id.org/ro-id/enrichment/1e9d62b0-c25d-4823-ac77-ad91918a18ba",
    "name": "Knowledge Sector (EEA)",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/712ff789-bfef-4a7e-a946-d03e04d5c9ee"
+    "@id": "https://w3id.org/ro-id/enrichment/9d12c31a-d74b-492d-91bf-0a5a575937ea"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a421d4de-0eed-4199-9888-694d528ed541",
+   "@id": "https://w3id.org/ro-id/enrichment/00e85b7b-3e69-442f-8248-393c0bd3c551",
+   "name": "Stakeholders",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/96c4a7a0-f976-4a62-a22b-c8fd933f5c6b"
+    "@id": "https://w3id.org/ro-id/enrichment/5f5d4343-8c2d-40ed-b19b-c5810741ef47"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9d12c31a-d74b-492d-91bf-0a5a575937ea",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b41c41b-28a3-4c08-bab5-1b6b1acde086",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d12859c3-ad67-4faf-a679-4fc245851dd1",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4ed18c66-bb35-4741-939e-3f15ca16ffd3",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f6926b3d-ba01-4d12-bb6a-a489756d70b8"
    },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Geographical Scope"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5a8eec45-516d-4142-80b2-6ff30b634714",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/17b8106b-f0b2-4772-9afc-bd633d936f26",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/35ece3d9-984c-4b8e-87ef-16b85ecbde0a"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/35ece3d9-984c-4b8e-87ef-16b85ecbde0a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6fa0835b-6221-4080-9112-43000cfded96",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/fdb31472-7647-481f-a105-5b4bbc04c49f"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/712ff789-bfef-4a7e-a946-d03e04d5c9ee",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/31079863-4941-4c96-8a2f-319024ec098a",
+   "@id": "https://w3id.org/ro-id/enrichment/5da8bf29-74cc-4a47-8dff-971430fd8596",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/312ae874-30ea-4213-902e-cad22ca42ffd",
+   "@id": "https://w3id.org/ro-id/enrichment/2e45081e-87a1-42fa-935d-a6275e39c5c1",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ece1ac1b-11f0-4cef-afec-128ff2360da3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2279f026-80c5-4bf4-b55f-a36bea355e4c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f6926b3d-ba01-4d12-bb6a-a489756d70b8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ff405bc6-7a9a-42a2-94aa-b154323533cc",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-11-02T14:25:00.854459+00:00",
    "dateCreated": "2026-11-02T14:25:00.854459+00:00",
-   "dateModified": "2026-12-10 16:01:18.879355+00:00",
+   "dateModified": "2026-12-11 09:00:54.938576+00:00",
    "contributor": [],
    "name": "Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal",
    "description": "Lisbon is a European Mediterranean city, greatly exposed to heatwaves (HW), according to recent trends and climate change prospects. Considering the Atlantic influence, air temperature observations from Lisbon’s mesoscale network are used to investigate the interactions between background weather and the urban thermal signal (UTS) in summer. Days are classified according to the prevailing regional wind direction, and hourly UTS is compared between HW and non-HW conditions. Northern-wind days predominate, revealing greater maximum air temperatures (up to 40 °C) and greater thermal amplitudes (approximately 10 °C), and account for 37 out of 49 HW days; southern-wind days have milder temperatures, and no HWs occur. Results show that the wind direction groups are significantly different. While southern-wind days have minor UTS variations, northern-wind days have a consistent UTS daily cycle: a diurnal urban cooling island (UCI) (often lower than –1.0 °C), a late afternoon peak urban heat island (UHI) (occasionally surpassing 4.0 °C), and a stable nocturnal UHI (1.5 °C median intensity). UHI/UCI intensities are not significantly different between HW and non-HW conditions, although the synoptic influence is noted. Results indicate that, in Lisbon, the UHI intensity does not increase during HW events, although it is significantly affected by wind. As such, local climate change adaptation strategies must be based on scenarios that account for the synergies between potential changes in regional air temperature and wind.",
-   "contentSize": 14641,
+   "contentSize": 14654,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/94f71ad0-eef9-4568-bc36-9383e08b3cac/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac.",
@@ -135,37 +135,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/01e0eaa0-4203-4fbc-8743-e44c65d591d5"
+     "@id": "https://w3id.org/ro-id/enrichment/28c9ec68-7c08-440e-9fc1-0401393f8237"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0c8e05cd-7f79-4b0c-9937-43bb2aa0f43f"
+     "@id": "https://w3id.org/ro-id/enrichment/41899a73-9e3b-447d-ac17-4c7631ce768e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/23defb68-da3b-4d6e-a611-8cbcffd9b639"
+     "@id": "https://w3id.org/ro-id/enrichment/5c781591-60e0-402c-be97-8582992aa2d6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2ea72043-fa5e-4726-afc1-60a205d91f5e"
+     "@id": "https://w3id.org/ro-id/enrichment/60e3ccca-9721-4846-b9cc-65d200d42eb0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/40f065e9-07f9-493b-98a0-1c38518b666a"
+     "@id": "https://w3id.org/ro-id/enrichment/659ed581-5fd3-4b51-85d3-1bdfab6b73f0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/47aa35b2-08a4-4326-a9cd-ebefa734304e"
+     "@id": "https://w3id.org/ro-id/enrichment/6f292043-29ac-468e-b1f8-64effbb28ba0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/815f5f02-e6c1-4ced-8a14-efe8314bad9e"
+     "@id": "https://w3id.org/ro-id/enrichment/8b552f36-b863-4d10-9858-9789771408ba"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8ab15aef-076d-4062-a163-e041c6d081ac"
+     "@id": "https://w3id.org/ro-id/enrichment/a384fffe-7f97-455a-b1a7-59d28c0b507d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a270085e-1286-45bd-b2ac-e17e7507ade6"
+     "@id": "https://w3id.org/ro-id/enrichment/b1769901-5eac-4bcf-b7d8-5835b7f25b71"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a64ff3cf-c4eb-4783-be06-cb685ed419bf"
+     "@id": "https://w3id.org/ro-id/enrichment/c22bb03a-dd89-4186-afa5-96f0e212b181"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f5ddd918-9ca8-4767-abfb-7ecd865df6c8"
+     "@id": "https://w3id.org/ro-id/enrichment/f375facb-1716-46f8-8557-5fe24209d60d"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-11-02T14:25:05.314395+00:00",
    "dateCreated": "2026-11-02T14:25:05.314395+00:00",
    "dateModified": "2026-11-02T14:25:05.314395+00:00",
-   "contentUrl": "https://doi.org/10.3390/atmos12030292",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/f15aef95-714c-41aa-80da-2f38755397c5/download/",
    "description": "Lisbon is a European Mediterranean city, greatly exposed to heatwaves (HW), according to recent trends and climate change prospects. Considering the Atlantic influence, air temperature observations from Lisbon’s mesoscale network are used to investigate the interactions between background weather and the urban thermal signal (UTS) in summer. Days are classified according to the prevailing regional wind direction, and hourly UTS is compared between HW and non-HW conditions. Northern-wind days predominate, revealing greater maximum air temperatures (up to 40 °C) and greater thermal amplitudes (approximately 10 °C), and account for 37 out of 49 HW days; southern-wind days have milder temperatures, and no HWs occur. Results show that the wind direction groups are significantly different. While southern-wind days have minor UTS variations, northern-wind days have a consistent UTS daily cycle: a diurnal urban cooling island (UCI) (often lower than –1.0 °C), a late afternoon peak urban heat island (UHI) (occasionally surpassing 4.0 °C), and a stable nocturnal UHI (1.5 °C median intensity). UHI/UCI intensities are not significantly different between HW and non-HW conditions, although the synoptic influence is noted. Results indicate that, in Lisbon, the UHI intensity does not increase during HW events, although it is significantly affected by wind. As such, local climate change adaptation strategies must be based on scenarios that account for the synergies between potential changes in regional air temperature and wind."
   },
   {
@@ -291,10 +288,7 @@
    "sdDatePublished": "2026-11-02T14:25:07.538958+00:00",
    "dateCreated": "2026-11-02T14:25:07.538958+00:00",
    "dateModified": "2026-11-02T14:25:07.538958+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAkM3PDIv3v8pRwBJTvb85J3MsNPCUKxXC0uo_K3QwbV8",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/41e68e3e-6db3-40e6-8b01-65b7c9d5e9aa/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q",
@@ -318,10 +312,7 @@
    "sdDatePublished": "2026-11-02T14:25:08.352387+00:00",
    "dateCreated": "2026-11-02T14:25:08.352387+00:00",
    "dateModified": "2026-11-02T14:25:08.352387+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/0dccc98a-2202-4384-a6c3-6f5cad475019/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE",
@@ -345,10 +336,7 @@
    "sdDatePublished": "2026-11-02T14:25:09.152384+00:00",
    "dateCreated": "2026-11-02T14:25:09.152384+00:00",
    "dateModified": "2026-11-02T14:25:09.152384+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/95a4e3ec-beb8-4126-b50f-d7fe34426795/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac/product/1",
@@ -400,6 +388,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "UHI intensity, HW condition, UHI analysis approach, HW events, uci intensity, mesoscale network, UHI effect, calor em Lisboa, Lisbon Airport meteorological station, type combination, mesoscale observation network, type classification system, reference site, pressure data, preparation step, urban thermal signal, wind direction observation, weather type day"
   },
   {
@@ -523,147 +514,147 @@
    "https://schema.org/name": "Atlantic Ocean"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9f2a2ab6-a9e2-42b3-9f4d-3c601fd7e526",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2eecfb3f-ca4c-4831-b6fb-e2e7502ae378",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/47aa35b2-08a4-4326-a9cd-ebefa734304e",
-   "name": "User Needs (RAST)",
+   "@id": "https://w3id.org/ro-id/enrichment/c22bb03a-dd89-4186-afa5-96f0e212b181",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1645e803-ba09-46f0-ab14-dc5eff56ef94"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a64ff3cf-c4eb-4783-be06-cb685ed419bf",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2b1ce683-e788-48f6-a492-2129ab443dba"
+    "@id": "https://w3id.org/ro-id/enrichment/326ecaed-d85c-499d-a444-8820f2023542"
    },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9279c43d-d671-4c88-9961-60c4a714e7bb",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0c8e05cd-7f79-4b0c-9937-43bb2aa0f43f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/346d00ec-93f0-459a-9fe1-1d797d169021"
-   },
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2ea72043-fa5e-4726-afc1-60a205d91f5e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3e1e5bb2-6a51-42ba-9bf0-abf33737bf37"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/346d00ec-93f0-459a-9fe1-1d797d169021",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bf3fb323-2067-48f3-a455-2a8fcbe4ac70",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/40f065e9-07f9-493b-98a0-1c38518b666a",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2eecfb3f-ca4c-4831-b6fb-e2e7502ae378"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2b1ce683-e788-48f6-a492-2129ab443dba",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3e509461-0477-40bd-b063-7b07aa2d01b3",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a270085e-1286-45bd-b2ac-e17e7507ade6",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3e509461-0477-40bd-b063-7b07aa2d01b3"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3e1e5bb2-6a51-42ba-9bf0-abf33737bf37",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/01e0eaa0-4203-4fbc-8743-e44c65d591d5",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/50615c97-4e07-4316-97db-7a7d56778501"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f5ddd918-9ca8-4767-abfb-7ecd865df6c8",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9f2a2ab6-a9e2-42b3-9f4d-3c601fd7e526"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8ab15aef-076d-4062-a163-e041c6d081ac",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/33264e96-f370-425e-8f0a-74343c8873d2"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Key Type Measures"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/23defb68-da3b-4d6e-a611-8cbcffd9b639",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/28c9ec68-7c08-440e-9fc1-0401393f8237",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bf3fb323-2067-48f3-a455-2a8fcbe4ac70"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/33264e96-f370-425e-8f0a-74343c8873d2",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/50615c97-4e07-4316-97db-7a7d56778501",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/815f5f02-e6c1-4ced-8a14-efe8314bad9e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9279c43d-d671-4c88-9961-60c4a714e7bb"
+    "@id": "https://w3id.org/ro-id/enrichment/72776b68-5d1c-4f47-8435-916db9c41720"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1645e803-ba09-46f0-ab14-dc5eff56ef94",
+   "@id": "https://w3id.org/ro-id/enrichment/b1769901-5eac-4bcf-b7d8-5835b7f25b71",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/08d3b7d5-0dc5-4324-91b5-c64374ea5a85"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/326ecaed-d85c-499d-a444-8820f2023542",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/08d3b7d5-0dc5-4324-91b5-c64374ea5a85",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3e19f62c-780b-481a-9c24-522ca463ba57",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/60e3ccca-9721-4846-b9cc-65d200d42eb0",
+   "name": "Knowledge Sector (EEA)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ed0c0d16-eb88-479a-8b38-b9c3d1e74727"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a384fffe-7f97-455a-b1a7-59d28c0b507d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d192187b-c175-4231-ae30-249b6a01f792"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/81f60584-d283-4459-9489-6866cc302b61",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c781591-60e0-402c-be97-8582992aa2d6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8b0648e0-5885-4aed-93df-3033c715d596"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8b0648e0-5885-4aed-93df-3033c715d596",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed0c0d16-eb88-479a-8b38-b9c3d1e74727",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fd4bd014-6561-4b69-9bed-0911389fcfea",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/659ed581-5fd3-4b51-85d3-1bdfab6b73f0",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3e19f62c-780b-481a-9c24-522ca463ba57"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d192187b-c175-4231-ae30-249b6a01f792",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/41899a73-9e3b-447d-ac17-4c7631ce768e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fd4bd014-6561-4b69-9bed-0911389fcfea"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c7aaba6-52da-47e9-8b9e-f94e510cbe26",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c87252b5-1dad-4584-af23-1ef5b8a4042a",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f375facb-1716-46f8-8557-5fe24209d60d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8c7aaba6-52da-47e9-8b9e-f94e510cbe26"
+   },
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8b552f36-b863-4d10-9858-9789771408ba",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c87252b5-1dad-4584-af23-1ef5b8a4042a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6f292043-29ac-468e-b1f8-64effbb28ba0",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/81f60584-d283-4459-9489-6866cc302b61"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/72776b68-5d1c-4f47-8435-916db9c41720",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

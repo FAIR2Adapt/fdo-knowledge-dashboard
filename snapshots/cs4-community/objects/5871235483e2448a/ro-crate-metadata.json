@@ -143,11 +143,11 @@
    },
    "contentLocation": [
     {
-     "@id": "#1ec03aab-aabe-4618-86d3-c42849a81263",
-     "identifier": "1ec03aab-aabe-4618-86d3-c42849a81263",
+     "@id": "#96a54ef2-f2de-46d0-a2c6-dd0fe177911f",
+     "identifier": "96a54ef2-f2de-46d0-a2c6-dd0fe177911f",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#8fca39ec-9105-4f69-a823-065d1a36c3c1"
+      "@id": "#4e9694ec-a6c3-4b38-b6f6-543abbca805d"
      },
      "name": "POINT (12.57989480160177 44.068643068110674)"
     }
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "@id": "#8fca39ec-9105-4f69-a823-065d1a36c3c1",
+   "@id": "#4e9694ec-a6c3-4b38-b6f6-543abbca805d",
    "@type": "http://schema.org/GeoCoordinates",
    "latitude": "12.57989480160177",
    "longitude": "44.068643068110674",
@@ -277,9 +277,6 @@
    "dateCreated": "2025-06-27T07:17:05.338354+00:00",
    "dateModified": "2025-06-27T07:17:05.338354+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/9f3afc74-5d13-4b39-826b-719982a3ec01/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 404565,
    "encodingFormat": "image/png"
   },
@@ -316,9 +313,6 @@
    "dateCreated": "2025-06-27T10:52:58.253656+00:00",
    "dateModified": "2025-06-27T10:52:58.253656+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/0a063ed5-08ef-4c88-b2d7-838001adae71/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 138754,
    "encodingFormat": "image/png"
   },
@@ -354,7 +348,7 @@
    "sdDatePublished": "2025-06-27T10:56:43.364977+00:00",
    "dateCreated": "2025-06-27T10:56:43.364977+00:00",
    "dateModified": "2025-06-27T10:56:43.364977+00:00",
-   "contentUrl": "https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941",
+   "contentUrl": "https://api.rohub.org/api/resources/7e31b32c-891d-4e1d-a8b9-337ab6e97f56/download/",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
    },
@@ -434,9 +428,6 @@
    "dateCreated": "2025-10-31T11:37:39.814835+00:00",
    "dateModified": "2025-10-31T11:37:39.814835+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/bbd1e98c-8c54-4988-8f76-ade0cbbcc4f2/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 44358,
    "encodingFormat": "image/jpeg"
   },
@@ -472,10 +463,7 @@
    "sdDatePublished": "2026-11-11T11:41:38.591633+00:00",
    "dateCreated": "2026-11-11T11:41:38.591633+00:00",
    "dateModified": "2026-11-11T11:41:38.591633+00:00",
-   "contentUrl": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a/nanopublications/effective-fair-tooling-for-climate-change-adaptation-requires-alignment-with-the-specific-knowledge-domains-and-data-production-methods-utilized-by-stakeholders",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/4c47fa2d-dc19-40db-ac32-77b9344d3563/download/",
    "description": "This is a nanopublication generated automatically by rohub2020 from Extended Analytics claim /'Effective FAIR tooling for climate change adaptation requires alignment with the specific knowledge domains and data production methods utilized by stakeholders./'."
   },
   {

@@ -415,9 +415,6 @@
    "dateCreated": "2025-10-13T11:18:02.624724+00:00",
    "dateModified": "2025-10-13T11:18:02.624724+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/ebc84d30-9700-471e-ae2f-d04486f18c8d/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 398943,
    "encodingFormat": "image/png"
   },
@@ -450,9 +447,6 @@
    "dateCreated": "2025-10-13T11:20:07.788069+00:00",
    "dateModified": "2025-10-13T11:20:07.788069+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/b1a0d3cc-179c-4077-9d29-f14b8bada1d7/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 203263,
    "encodingFormat": "image/png"
   },

@@ -102,11 +102,11 @@
    ],
    "datePublished": "2026-11-03T12:18:08.391298+00:00",
    "dateCreated": "2026-11-03T12:18:08.391298+00:00",
-   "dateModified": "2026-12-10 16:02:21.021515+00:00",
+   "dateModified": "2026-12-11 02:41:47.615652+00:00",
    "contributor": [],
    "name": "Modification of Heat-Related Mortality in an Elderly Urban Population by Vegetation (Urban Green) and Proximity to Water (Urban Blue): Evidence from Lisbon, Portugal",
    "description": "Abstract\n                  \n                    Background:\n                    Urban populations are highly vulnerable to the adverse effects of heat, with heat-related mortality showing intra-urban variations that are likely due to differences in urban characteristics and socioeconomic status.\n                  \n                  \n                    Objectives:\n                    We investigated the influence of urban green and urban blue, that is, urban vegetation and water bodies, on heat-related excess mortality in the elderly &amp;gt; 65 years old in Lisbon, Portugal, between 1998 and 2008.\n                  \n                  \n                    Methods:\n                    We used remotely sensed data and geographic information to determine the amount of urban vegetation and the distance to bodies of water (the Atlantic Ocean and the Tagus Estuary). Poisson generalized additive models were fitted, allowing for the interaction between equivalent temperature [universal thermal climate index (UTCI)] and quartiles of urban greenness [classified using the Normalized Difference Vegetation Index (NDVI)] and proximity to water (≤ 4 km vs. &amp;gt; 4 km), while adjusting for potential confounders.\n                  \n                  \n                    Results:\n                    The association between mortality and a 1°C increase in UTCI above the 99th percentile (24.8°C) was stronger for areas in the lowest NDVI quartile (14.7% higher; 95% CI: 1.9, 17.5%) than for areas in the highest quartile (3.0%; 95% CI: 2.0, 4.0%). In areas &amp;gt; 4 km from water, a 1°C increase in UTCI above the 99th percentile was associated with a 7.1% increase in mortality (95% CI: 6.2, 8.1%), whereas in areas ≤ 4 km from water, the estimated increase in mortality was only 2.1% (95% CI: 1.2, 3.0%).\n                  \n                  \n                    Conclusions:\n                    Urban green and blue appeared to have a mitigating effect on heat-related mortality in the elderly population in Lisbon. Increasing the amount of vegetation may be a good strategy to counteract the adverse effects of heat in urban areas. Our findings also suggest potential benefits of urban blue that may be present several kilometers from a body of water.\n                  \n                  \n                    Citation:\n                    Burkart K, Meier F, Schneider A, Breitner S, Canário P, Alcoforado MJ, Scherer D, Endlicher W. 2016. Modification of heat-related mortality in an elderly urban population by vegetation (urban green) and proximity to water (urban blue): evidence from Lisbon, Portugal. Environ Health Perspect 124:927–934; http://dx.doi.org/10.1289/ehp.1409529",
-   "contentSize": 15112,
+   "contentSize": 15086,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Modification of Heat-Related Mortality in an Elderly Urban Population by Vegetation (Urban Green) and Proximity to Water (Urban Blue): Evidence from Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f.",
@@ -127,37 +127,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/07316d30-9ffd-4c7a-bcdc-0c3cd4a98ac1"
+     "@id": "https://w3id.org/ro-id/enrichment/059ea6fe-33d8-4928-b9ef-239662a0eda2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/129e199c-831f-4a6b-a9dd-eab4d55da293"
+     "@id": "https://w3id.org/ro-id/enrichment/0ae86936-9906-4d3e-ae68-0a3311d3e156"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2a9da007-0de0-48b2-8992-17277ae132b7"
+     "@id": "https://w3id.org/ro-id/enrichment/3eca7c9d-8d9b-4800-853a-28d053d179c0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/30956318-ef81-49ee-9fe8-4dd05437d29f"
+     "@id": "https://w3id.org/ro-id/enrichment/50aa4b10-82e3-4fa4-9c0b-6033514b7207"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3ce3a677-2ede-43a8-91cc-21bbe05d9e38"
+     "@id": "https://w3id.org/ro-id/enrichment/71c1b012-cfc8-4e9f-8ef3-3f2e07505923"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3ee9428c-b504-43da-b741-8c43967f489f"
+     "@id": "https://w3id.org/ro-id/enrichment/81d82452-ef84-4a72-a7dd-6f3c06d82d8c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/49cd0b1e-6aea-4009-8011-a82a9eb19f37"
+     "@id": "https://w3id.org/ro-id/enrichment/86f83728-3650-4ba3-a667-a6a5f4db8a11"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4b22e322-5bff-4008-8791-2b6714b3f083"
+     "@id": "https://w3id.org/ro-id/enrichment/98f68691-2100-4e71-9f76-619ba521ad86"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/65fecf11-fc3b-4b1b-bb44-537d1b526ed3"
+     "@id": "https://w3id.org/ro-id/enrichment/c6fa6b29-61fd-4a0d-a8ba-2f0428506124"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7fc9657d-4241-44a1-84d2-c2867d39f5dc"
+     "@id": "https://w3id.org/ro-id/enrichment/f324719c-3be4-46ca-90ae-17016acbd9d7"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8d90bb86-b885-4654-8d1d-fd4b6321b3fd"
+     "@id": "https://w3id.org/ro-id/enrichment/f96ba3e3-a40a-4f14-a4c6-8dda006121e9"
     }
    ]
   },
@@ -197,10 +197,7 @@
    "sdDatePublished": "2026-11-03T12:18:12.278374+00:00",
    "dateCreated": "2026-11-03T12:18:12.278374+00:00",
    "dateModified": "2026-11-03T12:18:12.278374+00:00",
-   "contentUrl": "https://doi.org/10.1289/ehp.1409529",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/affecd24-195d-496e-a223-4dd56c9e2505/download/",
    "description": "Abstract\n                  \n                    Background:\n                    Urban populations are highly vulnerable to the adverse effects of heat, with heat-related mortality showing intra-urban variations that are likely due to differences in urban characteristics and socioeconomic status.\n                  \n                  \n                    Objectives:\n                    We investigated the influence of urban green and urban blue, that is, urban vegetation and water bodies, on heat-related excess mortality in the elderly &amp;gt; 65 years old in Lisbon, Portugal, between 1998 and 2008.\n                  \n                  \n                    Methods:\n                    We used remotely sensed data and geographic information to determine the amount of urban vegetation and the distance to bodies of water (the Atlantic Ocean and the Tagus Estuary). Poisson generalized additive models were fitted, allowing for the interaction between equivalent temperature [universal thermal climate index (UTCI)] and quartiles of urban greenness [classified using the Normalized Difference Vegetation Index (NDVI)] and proximity to water (≤ 4 km vs. &amp;gt; 4 km), while adjusting for potential confounders.\n                  \n                  \n                    Results:\n                    The association between mortality and a 1°C increase in UTCI above the 99th percentile (24.8°C) was stronger for areas in the lowest NDVI quartile (14.7% higher; 95% CI: 1.9, 17.5%) than for areas in the highest quartile (3.0%; 95% CI: 2.0, 4.0%). In areas &amp;gt; 4 km from water, a 1°C increase in UTCI above the 99th percentile was associated with a 7.1% increase in mortality (95% CI: 6.2, 8.1%), whereas in areas ≤ 4 km from water, the estimated increase in mortality was only 2.1% (95% CI: 1.2, 3.0%).\n                  \n                  \n                    Conclusions:\n                    Urban green and blue appeared to have a mitigating effect on heat-related mortality in the elderly population in Lisbon. Increasing the amount of vegetation may be a good strategy to counteract the adverse effects of heat in urban areas. Our findings also suggest potential benefits of urban blue that may be present several kilometers from a body of water.\n                  \n                  \n                    Citation:\n                    Burkart K, Meier F, Schneider A, Breitner S, Canário P, Alcoforado MJ, Scherer D, Endlicher W. 2016. Modification of heat-related mortality in an elderly urban population by vegetation (urban green) and proximity to water (urban blue): evidence from Lisbon, Portugal. Environ Health Perspect 124:927–934; http://dx.doi.org/10.1289/ehp.1409529"
   },
   {
@@ -298,10 +295,7 @@
    "sdDatePublished": "2026-11-03T12:18:15.570404+00:00",
    "dateCreated": "2026-11-03T12:18:15.570404+00:00",
    "dateModified": "2026-11-03T12:18:15.570404+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAj12xDkY3tFw0kpEVxUprfwadGXq3cvEau__EhDthA7s",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/3a6b5dbf-0595-424e-84ee-78966a93e051/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/8",
@@ -320,15 +314,11 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/4",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6252001"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "United States of America"
-  },
-  {
    "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/product/1",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
+   "@type": "https://schema.org/Product",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/5"
@@ -367,8 +357,15 @@
      "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/4"
     }
    ],
-   "@type": "https://schema.org/Product",
    "https://schema.org/keywords": "cloud coverage, shading effect, temperature distribution, radiant temperature, meso- climate, sensed data, urban heat island, solar energy, data avail, mortality data, nighttime land surface temperature, lst pixel, NDVI composite, MODIS pixel, Akaike's information criterion, nadir-adjusted data, l NDVI indicator variable, model outcome, mortality increase, NDVI quartile, UTCI percentile, spearman correlation coefficient, mean NDVI, nighttime LST, standard deviation, college graduate, mortality neighborhood, y t, heat-health relation, risk of mortality, three-dimensional DLNM, increase in UTCI"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/4",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6252001"
+   },
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "United States of America"
   },
   {
    "@id": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/spatial/3",
@@ -443,145 +440,145 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d1237dca-c4b4-442b-a951-22f000997a71",
+   "@id": "https://w3id.org/ro-id/enrichment/86f83728-3650-4ba3-a667-a6a5f4db8a11",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/19529323-9e13-4167-9106-433d509cee10",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3ee9428c-b504-43da-b741-8c43967f489f",
+   "name": "Knowledge Sector (EEA)",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5b226539-2cd8-4c9c-8ae1-5cb7d9f59c6b"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5b226539-2cd8-4c9c-8ae1-5cb7d9f59c6b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f789b9fc-96b4-42c7-a951-de2fe5c6d1e0",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8d90bb86-b885-4654-8d1d-fd4b6321b3fd",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2384afd1-2fcc-423a-a8aa-299d58fe9e45"
+    "@id": "https://w3id.org/ro-id/enrichment/bda027c7-613b-4ca0-aa12-36e9cbba1b32"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2a9da007-0de0-48b2-8992-17277ae132b7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7da1e812-8c8e-460e-b38f-895ed1bbfcd0"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4fd5bb92-3a17-49da-9061-28037b99cb4f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/49cd0b1e-6aea-4009-8011-a82a9eb19f37",
+   "@id": "https://w3id.org/ro-id/enrichment/f324719c-3be4-46ca-90ae-17016acbd9d7",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/91f618f3-28ce-4d27-844f-bf462777ccfd"
+    "@id": "https://w3id.org/ro-id/enrichment/e7dd707b-5f46-47f4-abdc-064d5a37fc6e"
    },
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/30956318-ef81-49ee-9fe8-4dd05437d29f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4fd5bb92-3a17-49da-9061-28037b99cb4f"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5ec67373-0f8f-46db-8c15-4345df1a91ec",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/859350a5-94b4-454d-bc69-7bf76624c6f2",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/129e199c-831f-4a6b-a9dd-eab4d55da293",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/19529323-9e13-4167-9106-433d509cee10"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7fc9657d-4241-44a1-84d2-c2867d39f5dc",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d1237dca-c4b4-442b-a951-22f000997a71"
-   },
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/36d3099c-c65b-4462-9413-7eac64e3d80d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/07316d30-9ffd-4c7a-bcdc-0c3cd4a98ac1",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/859350a5-94b4-454d-bc69-7bf76624c6f2"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Policy Scale"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3ce3a677-2ede-43a8-91cc-21bbe05d9e38",
+   "@id": "https://w3id.org/ro-id/enrichment/ab507828-9b7f-4f07-bff4-20950ebf278e",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/36d3099c-c65b-4462-9413-7eac64e3d80d"
-   },
-   "name": "Knowledge Sector (EEA)"
+   "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/65fecf11-fc3b-4b1b-bb44-537d1b526ed3",
+   "@id": "https://w3id.org/ro-id/enrichment/c6fa6b29-61fd-4a0d-a8ba-2f0428506124",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5ec67373-0f8f-46db-8c15-4345df1a91ec"
+    "@id": "https://w3id.org/ro-id/enrichment/5cb3074c-41a4-4c5f-a2ce-341ba4f511b2"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e07e3c0-8fca-4c8d-ba2b-b9910d396077",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0dab6624-bc6f-46de-bb97-0ba4d9b120a0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7dd707b-5f46-47f4-abdc-064d5a37fc6e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/81d82452-ef84-4a72-a7dd-6f3c06d82d8c",
+   "name": "User Needs (RAST)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bf629632-7df2-4f5a-b1da-8740aa5ffee8"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61808c59-c951-496a-938c-f7eabbd1be96",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/71c1b012-cfc8-4e9f-8ef3-3f2e07505923",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/61808c59-c951-496a-938c-f7eabbd1be96"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fce94f93-5759-422e-92eb-fbf46c2e6bd5",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50aa4b10-82e3-4fa4-9c0b-6033514b7207",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e5e06fe4-41a4-4302-b307-75cb2fdb8b12"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/98f68691-2100-4e71-9f76-619ba521ad86",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0dab6624-bc6f-46de-bb97-0ba4d9b120a0"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Stakeholders"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7da1e812-8c8e-460e-b38f-895ed1bbfcd0",
+   "@id": "https://w3id.org/ro-id/enrichment/bf629632-7df2-4f5a-b1da-8740aa5ffee8",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4b22e322-5bff-4008-8791-2b6714b3f083",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f789b9fc-96b4-42c7-a951-de2fe5c6d1e0"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding"
+   "@id": "https://w3id.org/ro-id/enrichment/dc0de68e-0502-43b0-895a-a3dd290739c5",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/91f618f3-28ce-4d27-844f-bf462777ccfd",
+   "@id": "https://w3id.org/ro-id/enrichment/3eca7c9d-8d9b-4800-853a-28d053d179c0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/1e07e3c0-8fca-4c8d-ba2b-b9910d396077"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f96ba3e3-a40a-4f14-a4c6-8dda006121e9",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ab507828-9b7f-4f07-bff4-20950ebf278e"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bda027c7-613b-4ca0-aa12-36e9cbba1b32",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0ae86936-9906-4d3e-ae68-0a3311d3e156",
+   "name": "Geographical Scope",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/dc0de68e-0502-43b0-895a-a3dd290739c5"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/059ea6fe-33d8-4928-b9ef-239662a0eda2",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fce94f93-5759-422e-92eb-fbf46c2e6bd5"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5cb3074c-41a4-4c5f-a2ce-341ba4f511b2",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2384afd1-2fcc-423a-a8aa-299d58fe9e45",
+   "@id": "https://w3id.org/ro-id/enrichment/e5e06fe4-41a4-4302-b307-75cb2fdb8b12",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },

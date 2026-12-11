@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-10-21T13:06:14.909492+00:00",
    "dateCreated": "2026-10-21T13:06:14.909492+00:00",
-   "dateModified": "2026-12-10 16:00:37.543927+00:00",
+   "dateModified": "2026-12-10 22:32:23.774064+00:00",
    "contributor": [],
    "name": "A surface modelling approach for attribution and disentanglement of the effects of global warming from urbanization in temperature extremes: application to Lisbon",
    "description": "Abstract\n               Attribution and disentanglement of the effects of global greenhouse gas and land-use changes on temperature extremes in urban areas is a complex and critical issue in the context of regional-to-local climate change mitigation and adaptation. Here, an innovative modelling framework based on a large ensemble of urban climate simulations, using SURFEX (a land-surface model) coupled to TEB (an urban canopy model), forced by E20C (a GCM-based reanalysis), is proposed, and applied to the capital of Portugal—Lisbon. This approach allowed to disentangle the main drivers of change of extreme temperatures in Lisbon, while also improving the simulated summer temperature variability compared to E20C, using station observations as reference. The improvements were physically linked to the strong sensitivity of summer mean and extreme temperatures to local land-use properties. The sensitivity was systematically investigated and robustly demonstrated here, with built-fraction (buildings + roads), albedo and emissivity emerging as key surface parameters. The results revealed a very strong summer temperature increase between 1951–1980 and 1981–2010 periods: 0.90 °C for daily maximum temperature (T\n                  max), and 0.76 °C for daily minimum temperature (T\n                  max). These changes were sensitive to considering different (but constant throughout the simulation) land-uses, varying by about 10% for T\n                  max, and around 17% for T\n                  min. Regarding the temperature extremes (quantified by extreme hot days, EHD, and extreme hot nights, EHN, respectively defined as exceeding the 95th-percentile of T\n                  max and T\n                  min) the changes and their dependencies with the land-use are much more drastic. The isolated effect of changing land-use (keeping the climate forcing unchanged) from rural/natural (low built-fraction) towards dense urbanization (high built-fraction) caused a significant increase in EHN (up to ∼+130 d per 30 years, larger than the effect due to climate forcing alone), and in EHD (∼+60 d per 30 years, which is similar to the effect due to climate forcing alone).",
-   "contentSize": 14399,
+   "contentSize": 14388,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/c594948e-cf4f-44ce-b96e-097e6ba5cd8e/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"A surface modelling approach for attribution and disentanglement of the effects of global warming from urbanization in temperature extremes: application to Lisbon.\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e.",
@@ -135,37 +135,37 @@
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0fab7571-ac25-485e-bac6-9eb360781f0e"
+     "@id": "https://w3id.org/ro-id/enrichment/208ab74d-cec8-47e8-9192-6d90e588a92e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/21f1a080-869d-4a30-ac14-e01c48f05bf4"
+     "@id": "https://w3id.org/ro-id/enrichment/3f8e54ed-165d-4259-a1c9-dcd35f34edbe"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/48b495cf-7faa-4078-ad07-779f1a6e33a4"
+     "@id": "https://w3id.org/ro-id/enrichment/4ce7db08-5ad1-4e82-a408-5eb50d026d1b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/585c0a84-06b7-4727-a211-d9b7b5cf8689"
+     "@id": "https://w3id.org/ro-id/enrichment/67b301fd-25c4-4aaf-9237-72c47ac012a3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/61452553-ff1f-41a2-a8b9-dc421ab43751"
+     "@id": "https://w3id.org/ro-id/enrichment/8f770a68-4482-4b96-b85c-c12fcc1af4fb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7d0993a3-57af-4e13-b81d-5d714bb25b78"
+     "@id": "https://w3id.org/ro-id/enrichment/9c87573e-3cda-4858-97d3-9d743988af3a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8b87fd4e-0c53-4904-b162-7374018cdb81"
+     "@id": "https://w3id.org/ro-id/enrichment/a57deab5-9f46-4ad2-ac09-67f9d6d41594"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a91693a9-89ec-4e72-a52d-808f2c4f5ebe"
+     "@id": "https://w3id.org/ro-id/enrichment/b9b035f1-096b-4fa8-8433-b5f1bfece515"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d77e8224-0b66-493c-bc9c-80eae9145ce7"
+     "@id": "https://w3id.org/ro-id/enrichment/f849a737-5388-4dab-8456-371e41dd0bb0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fa36088d-c71f-43d4-9fa2-c86c32fd804e"
+     "@id": "https://w3id.org/ro-id/enrichment/f927f145-4181-4fe3-ae7f-72abae2367be"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fb2f8a89-0486-4302-b9e1-4b35439a9c84"
+     "@id": "https://w3id.org/ro-id/enrichment/fce4c33e-bee0-4760-8bea-ab9c069ca5a5"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-10-21T13:06:20.139525+00:00",
    "dateCreated": "2026-10-21T13:06:20.139525+00:00",
    "dateModified": "2026-10-21T13:06:20.139525+00:00",
-   "contentUrl": "https://doi.org/10.1088/1748-9326/ab465f",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/f44a9878-f836-4078-b541-1d86a86f21bd/download/",
    "description": "Abstract\n               Attribution and disentanglement of the effects of global greenhouse gas and land-use changes on temperature extremes in urban areas is a complex and critical issue in the context of regional-to-local climate change mitigation and adaptation. Here, an innovative modelling framework based on a large ensemble of urban climate simulations, using SURFEX (a land-surface model) coupled to TEB (an urban canopy model), forced by E20C (a GCM-based reanalysis), is proposed, and applied to the capital of Portugal—Lisbon. This approach allowed to disentangle the main drivers of change of extreme temperatures in Lisbon, while also improving the simulated summer temperature variability compared to E20C, using station observations as reference. The improvements were physically linked to the strong sensitivity of summer mean and extreme temperatures to local land-use properties. The sensitivity was systematically investigated and robustly demonstrated here, with built-fraction (buildings + roads), albedo and emissivity emerging as key surface parameters. The results revealed a very strong summer temperature increase between 1951–1980 and 1981–2010 periods: 0.90 °C for daily maximum temperature (T\n                  max), and 0.76 °C for daily minimum temperature (T\n                  max). These changes were sensitive to considering different (but constant throughout the simulation) land-uses, varying by about 10% for T\n                  max, and around 17% for T\n                  min. Regarding the temperature extremes (quantified by extreme hot days, EHD, and extreme hot nights, EHN, respectively defined as exceeding the 95th-percentile of T\n                  max and T\n                  min) the changes and their dependencies with the land-use are much more drastic. The isolated effect of changing land-use (keeping the climate forcing unchanged) from rural/natural (low built-fraction) towards dense urbanization (high built-fraction) caused a significant increase in EHN (up to ∼+130 d per 30 years, larger than the effect due to climate forcing alone), and in EHD (∼+60 d per 30 years, which is similar to the effect due to climate forcing alone)."
   },
   {
@@ -258,10 +255,7 @@
    "sdDatePublished": "2026-10-21T14:00:55.175705+00:00",
    "dateCreated": "2026-10-21T14:00:55.175705+00:00",
    "dateModified": "2026-10-21T14:00:55.175705+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RACxKJTud2NB0PIkVILlmE_fPqpjB9hwTiFDl1xe_eFwk",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/42746ce5-f662-43f1-9178-8e5563656238/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA-homXWYSYppy1iVP8vWcCqD_-YlsotNVW0C_Y1if0LE",
@@ -285,10 +279,7 @@
    "sdDatePublished": "2026-10-21T14:01:15.840914+00:00",
    "dateCreated": "2026-10-21T14:01:15.840914+00:00",
    "dateModified": "2026-10-21T14:01:15.840914+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA-homXWYSYppy1iVP8vWcCqD_-YlsotNVW0C_Y1if0LE",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/d844046c-63f4-4fa3-9d8f-6659b6c0654e/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAK6IH0qBp9RBJPIPWTdnfjkhPlOBUVdCommHcNm5Y8ho",
@@ -312,10 +303,7 @@
    "sdDatePublished": "2026-10-21T14:01:31.157643+00:00",
    "dateCreated": "2026-10-21T14:01:31.157643+00:00",
    "dateModified": "2026-10-21T14:01:31.157643+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAK6IH0qBp9RBJPIPWTdnfjkhPlOBUVdCommHcNm5Y8ho",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/2ed73985-ca77-4d2d-835b-cef8fb434ce6/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e/product/1",
@@ -331,7 +319,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "temperature event, climate change hotspot, global warming impact, simulation ensemble, summer temperature extremes, Commons attribution, Res. Lett, application to Lisbon, Lisbon station pressure data, SURFEX-TEB simulation result, CTL simulation, Tmax value, land-surface model, SURFEX-TEB simulations Rur, observation data availability, land-use characterization"
+   "https://schema.org/keywords": "temperature event, climate change hotspot, global warming impact, simulation ensemble, summer temperature extremes, Commons attribution, Res. Lett, application to Lisbon, Lisbon station pressure data, SURFEX-TEB simulation result, CTL simulation, Tmax value, land-surface model, SURFEX-TEB simulations Rur, observation data availability, land-use characterization",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e/spatial/3",
@@ -358,145 +349,145 @@
    "https://schema.org/name": "Lisbon"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0fab7571-ac25-485e-bac6-9eb360781f0e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/35fa61dd-01d0-41b6-abcb-e4a61a3b75ff"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/35fa61dd-01d0-41b6-abcb-e4a61a3b75ff",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/900359f7-7df3-42c4-ba1a-27f61bd644b4",
+   "@id": "https://w3id.org/ro-id/enrichment/0941b24e-ea26-4c3d-b5a4-28c3344b5d37",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fb2f8a89-0486-4302-b9e1-4b35439a9c84",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/8f770a68-4482-4b96-b85c-c12fcc1af4fb",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9cd64300-64c1-4f5c-80cd-bd167382107a"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/585c0a84-06b7-4727-a211-d9b7b5cf8689",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/89b41477-6bb7-4dac-b7d6-bc9600e07d8e"
-   },
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/11c1063b-b96e-4d70-b5aa-27a1e799d904",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bd9969d7-d5a7-4c4a-9274-894a76897b8d",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7d0993a3-57af-4e13-b81d-5d714bb25b78",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/05820f10-fff5-4536-affb-b0699eb51c72"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/21f1a080-869d-4a30-ac14-e01c48f05bf4",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bd9969d7-d5a7-4c4a-9274-894a76897b8d"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a91693a9-89ec-4e72-a52d-808f2c4f5ebe",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5995282c-f9e5-4d99-a135-fbcd8c25a37c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/03013b2a-5c5c-418b-a20e-be37359decf0",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d77e8224-0b66-493c-bc9c-80eae9145ce7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/019e7af4-b500-4dbb-8f5c-3f4ef9ac6f86"
-   },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/48b495cf-7faa-4078-ad07-779f1a6e33a4",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/75f23101-bc81-43c2-b111-6d20937d0bbf"
+    "@id": "https://w3id.org/ro-id/enrichment/7e3d7c62-5b93-49c9-98dc-6df0c14d02f7"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Methodology"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/05820f10-fff5-4536-affb-b0699eb51c72",
+   "@id": "https://w3id.org/ro-id/enrichment/4ce7db08-5ad1-4e82-a408-5eb50d026d1b",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0119b7a6-d1db-433f-ad52-103327ec6e12"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/85796b4b-f8eb-4680-8fcb-adc7e879e739",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5995282c-f9e5-4d99-a135-fbcd8c25a37c",
+   "@id": "https://w3id.org/ro-id/enrichment/aa7baca2-cfb5-4801-abc8-e5775b7201af",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/61452553-ff1f-41a2-a8b9-dc421ab43751",
+   "@id": "https://w3id.org/ro-id/enrichment/9c87573e-3cda-4858-97d3-9d743988af3a",
+   "name": "IPCC",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/11c1063b-b96e-4d70-b5aa-27a1e799d904"
+    "@id": "https://w3id.org/ro-id/enrichment/85796b4b-f8eb-4680-8fcb-adc7e879e739"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f927f145-4181-4fe3-ae7f-72abae2367be",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/aa7baca2-cfb5-4801-abc8-e5775b7201af"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/76310202-68e1-4f09-b965-0f5194898a8c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/208ab74d-cec8-47e8-9192-6d90e588a92e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bd669248-86b0-4e91-955e-2432ea275536"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/85d84bc8-e736-41d2-a4ac-f5ab234bce86",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f849a737-5388-4dab-8456-371e41dd0bb0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/85d84bc8-e736-41d2-a4ac-f5ab234bce86"
    },
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/89b41477-6bb7-4dac-b7d6-bc9600e07d8e",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fa36088d-c71f-43d4-9fa2-c86c32fd804e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/a57deab5-9f46-4ad2-ac09-67f9d6d41594",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/900359f7-7df3-42c4-ba1a-27f61bd644b4"
+    "@id": "https://w3id.org/ro-id/enrichment/655cc0ad-947c-46cc-a8bc-7bf58e46a819"
    },
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8b87fd4e-0c53-4904-b162-7374018cdb81",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/03013b2a-5c5c-418b-a20e-be37359decf0"
-   },
-   "name": "Policy Scale"
+   "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9cd64300-64c1-4f5c-80cd-bd167382107a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/75f23101-bc81-43c2-b111-6d20937d0bbf",
+   "@id": "https://w3id.org/ro-id/enrichment/0119b7a6-d1db-433f-ad52-103327ec6e12",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/019e7af4-b500-4dbb-8f5c-3f4ef9ac6f86",
+   "@id": "https://w3id.org/ro-id/enrichment/f25ff558-0d2c-4260-b757-367c5f595210",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3f8e54ed-165d-4259-a1c9-dcd35f34edbe",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0941b24e-ea26-4c3d-b5a4-28c3344b5d37"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bd669248-86b0-4e91-955e-2432ea275536",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fce4c33e-bee0-4760-8bea-ab9c069ca5a5",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3a8fa0a8-0df4-4cbd-85df-b7dc3d2931b3"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3a8fa0a8-0df4-4cbd-85df-b7dc3d2931b3",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/67b301fd-25c4-4aaf-9237-72c47ac012a3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f25ff558-0d2c-4260-b757-367c5f595210"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7e3d7c62-5b93-49c9-98dc-6df0c14d02f7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b9b035f1-096b-4fa8-8433-b5f1bfece515",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/76310202-68e1-4f09-b965-0f5194898a8c"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/655cc0ad-947c-46cc-a8bc-7bf58e46a819",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },

@@ -102,11 +102,11 @@
    ],
    "datePublished": "2026-06-17T19:24:55.646319+00:00",
    "dateCreated": "2026-06-17T19:24:55.646319+00:00",
-   "dateModified": "2026-12-10 16:02:03.322282+00:00",
+   "dateModified": "2026-12-11 02:40:56.459417+00:00",
    "contributor": [],
    "name": "Modelling climate change impacts on attributable-related deaths and demographic changes in the largest metropolitan area in Portugal: A time-series analysis",
    "description": "Previous studies have consistently analyzed the impact that extreme temperatures will have on human health. However, there are very few data on temperature-related mortality burden considering future demographic changes in a context of climate change in Portugal. This study aims to quantify the impact of climate change on heat-, cold-, and net change mortality burdens, taking into account the future demographic changes in Lisbon Metropolitan Area, Portugal. We applied a time-series generalized linear model with a quasi-Poisson model via a distributed lag nonlinear model to project temperature-related mortality burden for two climatological scenarios: a present (or reference, 1986–2005) scenario and a future scenario (2046–2065), in this case the Representative Concentration Pathway RCP8.5, which reflects the worst set of expectations (with the most onerous impacts). The results show that the total attributable fraction due to temperature, extreme and moderate cold, is statistically significant in the historical period and the future projected scenarios, while extreme and moderate heat were only significant in the projected future summer period. Net differences were attributed to moderate cold in the future winter months. Projections show a consistent and significant increase in future heat-related mortality burden. The attributable fraction due to heat in the future period, compared to the historical period, ranges from 0 to 1.5% for moderate heat and from 0 to 0.5% for extreme heat. Adaptation should be implemented at the local level, so as to prevent and diminish the effects on citizens and healthcare services, in a context of climate change.",
-   "contentSize": 13152,
+   "contentSize": 13162,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/57100c25-e50a-4274-9d57-a426b33e3989/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Modelling climate change impacts on attributable-related deaths and demographic changes in the largest metropolitan area in Portugal: A time-series analysis.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989.",
@@ -125,40 +125,42 @@
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989/product/1"
    },
-   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
+    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/09efe3f2-31f9-4e04-9e41-967198752a0c"
+     "@id": "https://w3id.org/ro-id/enrichment/10ee224e-aa60-4a98-a315-33317b91d69c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1288dc83-2eea-4c9b-b154-80b53c9ba658"
+     "@id": "https://w3id.org/ro-id/enrichment/270b06c2-3cb3-48b4-9f35-b3323564e796"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/12f92660-7ceb-40bd-b6d0-fe5e77f9d855"
+     "@id": "https://w3id.org/ro-id/enrichment/4ba30cb8-ba1b-41c1-9fdc-e0971a5ece44"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2097b431-87ed-4071-ab86-813a43c9a41b"
+     "@id": "https://w3id.org/ro-id/enrichment/63f6a2a9-f54d-4f93-b60c-87174365b224"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2541b8b9-2b53-429f-99b0-4bf7fcaedf6b"
+     "@id": "https://w3id.org/ro-id/enrichment/837d9675-b05f-4538-9276-818e1a4f25da"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/441c0ba6-93b1-4606-8375-8cf72d6fa75c"
+     "@id": "https://w3id.org/ro-id/enrichment/b49cae04-a312-4924-86f7-097818bac0ce"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/66858c76-46b9-449a-a358-438d5f240e45"
+     "@id": "https://w3id.org/ro-id/enrichment/c555f110-0dae-4774-a217-64fe0a5a3f4e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7550e000-1fe3-421b-b850-d87dba64bdd0"
+     "@id": "https://w3id.org/ro-id/enrichment/c89c7910-38e6-4b88-a817-6722f420d561"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7fa14741-96f5-4632-87ea-46298205509d"
+     "@id": "https://w3id.org/ro-id/enrichment/da2df158-bf24-4e2a-a337-1c10fa05d01a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a274ba23-d54e-4a2b-84ac-066a6f54ea5a"
+     "@id": "https://w3id.org/ro-id/enrichment/eaee2283-60fa-435a-b6cd-8671ddea15dc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b09f2516-4d0c-4d56-a1c6-d803021dc6f5"
+     "@id": "https://w3id.org/ro-id/enrichment/f58c34d0-9fc7-4f33-81a5-a2efac3d6224"
     }
    ]
   },
@@ -206,10 +208,7 @@
    "sdDatePublished": "2026-06-17T19:24:58.588249+00:00",
    "dateCreated": "2026-06-17T19:24:58.588249+00:00",
    "dateModified": "2026-06-17T19:24:58.588249+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.envres.2020.109998",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/3b00809d-b39f-4a88-8c94-12d6188b6f09/download/",
    "description": "Previous studies have consistently analyzed the impact that extreme temperatures will have on human health. However, there are very few data on temperature-related mortality burden considering future demographic changes in a context of climate change in Portugal. This study aims to quantify the impact of climate change on heat-, cold-, and net change mortality burdens, taking into account the future demographic changes in Lisbon Metropolitan Area, Portugal. We applied a time-series generalized linear model with a quasi-Poisson model via a distributed lag nonlinear model to project temperature-related mortality burden for two climatological scenarios: a present (or reference, 1986–2005) scenario and a future scenario (2046–2065), in this case the Representative Concentration Pathway RCP8.5, which reflects the worst set of expectations (with the most onerous impacts). The results show that the total attributable fraction due to temperature, extreme and moderate cold, is statistically significant in the historical period and the future projected scenarios, while extreme and moderate heat were only significant in the projected future summer period. Net differences were attributed to moderate cold in the future winter months. Projections show a consistent and significant increase in future heat-related mortality burden. The attributable fraction due to heat in the future period, compared to the historical period, ranges from 0 to 1.5% for moderate heat and from 0 to 0.5% for extreme heat. Adaptation should be implemented at the local level, so as to prevent and diminish the effects on citizens and healthcare services, in a context of climate change."
   },
   {
@@ -314,6 +313,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "mortality burden, population projection, b department of physics, time-series analysis, projections scenario, metropolitan area, temperature projection, cause of death, temperature-mortality association, temperatures temperature, exposure event, mortality count, projected period, time-series plot, mortality temperature, temperature difference, lag-mortality relationship, middle panel, temperature-lag-mortality association, risks of mortality, temperature-mortality relationship, mortality curve, summary of mortality"
   },
   {
@@ -381,147 +383,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7fa14741-96f5-4632-87ea-46298205509d",
+   "@id": "https://w3id.org/ro-id/enrichment/c89c7910-38e6-4b88-a817-6722f420d561",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/94c42ee1-0a43-430f-9919-3c4f91db8f9d"
+    "@id": "https://w3id.org/ro-id/enrichment/a8f322bf-77bf-4b8c-831d-b216c3e01aa7"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/170396b3-f73c-4973-a5c8-44707cdef909",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/87764139-a599-4da8-9b5d-b9469e02c5b8",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/31f75dc0-95b1-47d0-9cd3-ff8ea7942fe5",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b09f2516-4d0c-4d56-a1c6-d803021dc6f5",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/87764139-a599-4da8-9b5d-b9469e02c5b8"
-   },
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/66858c76-46b9-449a-a358-438d5f240e45",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/08eccfc3-32d4-41ce-8f1d-7e8050859149"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7337c6f9-52c0-4842-8e7c-a160cb58c6ba",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/24c30607-51c7-499c-9eb4-358e983b4c81",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f96f4e56-c13c-417d-9b9a-b1f9791b698e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2097b431-87ed-4071-ab86-813a43c9a41b",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3c33b5e4-df6c-4ce0-9c0b-ea3ce3d62ff0"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/12f92660-7ceb-40bd-b6d0-fe5e77f9d855",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7337c6f9-52c0-4842-8e7c-a160cb58c6ba"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/94c42ee1-0a43-430f-9919-3c4f91db8f9d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1288dc83-2eea-4c9b-b154-80b53c9ba658",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/24c30607-51c7-499c-9eb4-358e983b4c81"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/09efe3f2-31f9-4e04-9e41-967198752a0c",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/170396b3-f73c-4973-a5c8-44707cdef909"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3c33b5e4-df6c-4ce0-9c0b-ea3ce3d62ff0",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7550e000-1fe3-421b-b850-d87dba64bdd0",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/31f75dc0-95b1-47d0-9cd3-ff8ea7942fe5"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2541b8b9-2b53-429f-99b0-4bf7fcaedf6b",
+   "@id": "https://w3id.org/ro-id/enrichment/ac20eb3e-f4db-4ea9-9c28-ea30344cc4fe",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/63f6a2a9-f54d-4f93-b60c-87174365b224",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8ad834a1-ee2a-4023-9d6b-7279f032f61a"
+    "@id": "https://w3id.org/ro-id/enrichment/f965d934-8b1c-4db5-84bb-ffca5f34f4d3"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Geographical Scope"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/441c0ba6-93b1-4606-8375-8cf72d6fa75c",
+   "@id": "https://w3id.org/ro-id/enrichment/da2df158-bf24-4e2a-a337-1c10fa05d01a",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f96f4e56-c13c-417d-9b9a-b1f9791b698e"
+    "@id": "https://w3id.org/ro-id/enrichment/d007e926-111f-42ef-bcf7-2aaf6a568b11"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/173622fe-5a53-4d26-8a98-4b4af4adb6d5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a8f322bf-77bf-4b8c-831d-b216c3e01aa7",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/10ee224e-aa60-4a98-a315-33317b91d69c",
+   "name": "Knowledge Sector (EEA)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/1df40892-1bd2-40f3-b37a-91a78d350ec0"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eaee2283-60fa-435a-b6cd-8671ddea15dc",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7521b9c0-fda7-4c83-ad87-36ca9908bc57"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c555f110-0dae-4774-a217-64fe0a5a3f4e",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/87bdd13f-5ecc-4616-ab99-e71d66f2fcac"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a274ba23-d54e-4a2b-84ac-066a6f54ea5a",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/53cfa80a-f232-4e21-8a90-2a4c8c606dfd"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/837d9675-b05f-4538-9276-818e1a4f25da",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/173622fe-5a53-4d26-8a98-4b4af4adb6d5"
+   },
+   "name": "Policy Scale"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/53cfa80a-f232-4e21-8a90-2a4c8c606dfd",
+   "@id": "https://w3id.org/ro-id/enrichment/270b06c2-3cb3-48b4-9f35-b3323564e796",
+   "name": "IPCC",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4e90b3c3-b228-4ded-8a99-3c5aa268f3a7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e90b3c3-b228-4ded-8a99-3c5aa268f3a7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7521b9c0-fda7-4c83-ad87-36ca9908bc57",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b49cae04-a312-4924-86f7-097818bac0ce",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0005d271-4445-4672-a1aa-48db7ec5ed69"
+   },
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4ba30cb8-ba1b-41c1-9fdc-e0971a5ece44",
+   "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ac20eb3e-f4db-4ea9-9c28-ea30344cc4fe"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f965d934-8b1c-4db5-84bb-ffca5f34f4d3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d007e926-111f-42ef-bcf7-2aaf6a568b11",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1df40892-1bd2-40f3-b37a-91a78d350ec0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f58c34d0-9fc7-4f33-81a5-a2efac3d6224",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cb6e28d5-3061-4a34-bc34-1c3d4773f702"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87bdd13f-5ecc-4616-ab99-e71d66f2fcac",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0005d271-4445-4672-a1aa-48db7ec5ed69",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8ad834a1-ee2a-4023-9d6b-7279f032f61a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/08eccfc3-32d4-41ce-8f1d-7e8050859149",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/cb6e28d5-3061-4a34-bc34-1c3d4773f702",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

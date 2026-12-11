@@ -110,7 +110,7 @@
    ],
    "datePublished": "2026-11-03T12:24:58.668983+00:00",
    "dateCreated": "2026-11-03T12:24:58.668983+00:00",
-   "dateModified": "2026-12-10 16:02:43.733717+00:00",
+   "dateModified": "2026-12-10 16:48:13.520148+00:00",
    "contributor": [],
    "name": "Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework",
    "description": "Climate change and related events, such as rising temperatures and extreme weather, threaten population health and well-being. This study quantified the impact of climate change on temperature-related, cause-specific mortality while considering adaptations and future demographic changes in Lisbon Metropolitan Area, Portugal. A distributed lag non-linear model (DLNM) was applied to quantify the burden of temperature-related mortality during the present (or reference, 1986–2005) scenario and a future scenario (2046–2065). There was an increase of 0.33% in temperature-related excess mortality (95% CI: 0.02 to 0.59) and significantly lower all-cause deaths in the future. These measurements were attributable to extreme cold and considered an adaptation threshold of 1 °C with no population changes, resulting in an estimated net difference of −0.15% (95% CI: −0.26 to −0.02), a threshold of 1 °C with a high population scenario of −0.15% (95% CI: −0.26 to −0.01), and a threshold of 1 °C with a low population scenario of −0.15% (95% CI: −0.26 to −0.01). Moderate cold exposure under a threshold of 1 °C and a high population scenario reduced future temperature-related deaths and diabetes mellitus (−1.32, 95% CI: −2.65 to 0.23). Similarly, moderate heat exposure under a threshold of 4 °C and a high population scenario had the highest increase in net changes (6.75, 95% CI: −5.06 to 15.32). The net difference in AF% was due to ischemic heart disease, which was the highest for moderate heat exposure with an adaptation threshold of 4 °C only. It decreased slightly with increasing adaptation levels. The most significant increase in net differences for temperature-related excess deaths occurred in respiratory diseases and was associated with heat. A significant decline in net differences was also observed in excess cold-related deaths due to respiratory disease. These findings contribute to the discussion of how climate change impacts human health. Furthermore, they can help guide and monitor adaptation policies in response to climate change.",
@@ -135,37 +135,37 @@
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/051cf791-e7dd-413e-ba46-870864f5c4e7"
+     "@id": "https://w3id.org/ro-id/enrichment/08a9cac0-ee42-4f7d-bf0a-dfcd1f6f780c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0f5c3f68-ffca-4dc3-a634-809104ca4359"
+     "@id": "https://w3id.org/ro-id/enrichment/230bed7c-f276-41c5-8ac0-0d707f1d0025"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/132507f6-7559-429a-9593-b01b9ee5531f"
+     "@id": "https://w3id.org/ro-id/enrichment/239ba78e-ec55-4329-8d11-bf6a60ec4912"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4c9b34bf-8b42-4aba-a11d-f7fa148fb3e8"
+     "@id": "https://w3id.org/ro-id/enrichment/3bfa155d-d462-4a27-8c83-dbd1cba3a715"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6a40f6e8-ba5b-4005-b21b-88e4a867c2c3"
+     "@id": "https://w3id.org/ro-id/enrichment/5b867257-d719-4dae-a60a-a4df5b803c51"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6e7d6260-cada-4989-95f7-28f61e120775"
+     "@id": "https://w3id.org/ro-id/enrichment/90c4a608-f5f1-4eb6-a56e-2e37aaec49a6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7436cab6-c40b-45e4-befc-8c497bba6683"
+     "@id": "https://w3id.org/ro-id/enrichment/981f43fa-35b2-4acb-883b-dbc8f66cac13"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/79aee73d-6536-406c-8753-2889b44d0ecf"
+     "@id": "https://w3id.org/ro-id/enrichment/a083dafa-c90e-4c81-b98d-9342d084d315"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7cda4518-43a9-4741-9911-2a979773a319"
+     "@id": "https://w3id.org/ro-id/enrichment/a6859192-2965-40f9-86b6-247468206e1b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7f21164e-5583-4781-8438-9cd46b4b9644"
+     "@id": "https://w3id.org/ro-id/enrichment/abe24dc1-08ac-4716-b515-cbfbb77e9e88"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b04daee9-7122-4a03-a7b1-78332231e8b0"
+     "@id": "https://w3id.org/ro-id/enrichment/de55b0c0-fd55-4b54-b101-fe2caba3fac6"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-11-03T12:25:04.383060+00:00",
    "dateCreated": "2026-11-03T12:25:04.383060+00:00",
    "dateModified": "2026-11-03T12:25:04.383060+00:00",
-   "contentUrl": "https://doi.org/10.3390/atmos14050775",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/e1022408-9ce3-4f59-8886-f3e156c05586/download/",
    "description": "Climate change and related events, such as rising temperatures and extreme weather, threaten population health and well-being. This study quantified the impact of climate change on temperature-related, cause-specific mortality while considering adaptations and future demographic changes in Lisbon Metropolitan Area, Portugal. A distributed lag non-linear model (DLNM) was applied to quantify the burden of temperature-related mortality during the present (or reference, 1986–2005) scenario and a future scenario (2046–2065). There was an increase of 0.33% in temperature-related excess mortality (95% CI: 0.02 to 0.59) and significantly lower all-cause deaths in the future. These measurements were attributable to extreme cold and considered an adaptation threshold of 1 °C with no population changes, resulting in an estimated net difference of −0.15% (95% CI: −0.26 to −0.02), a threshold of 1 °C with a high population scenario of −0.15% (95% CI: −0.26 to −0.01), and a threshold of 1 °C with a low population scenario of −0.15% (95% CI: −0.26 to −0.01). Moderate cold exposure under a threshold of 1 °C and a high population scenario reduced future temperature-related deaths and diabetes mellitus (−1.32, 95% CI: −2.65 to 0.23). Similarly, moderate heat exposure under a threshold of 4 °C and a high population scenario had the highest increase in net changes (6.75, 95% CI: −5.06 to 15.32). The net difference in AF% was due to ischemic heart disease, which was the highest for moderate heat exposure with an adaptation threshold of 4 °C only. It decreased slightly with increasing adaptation levels. The most significant increase in net differences for temperature-related excess deaths occurred in respiratory diseases and was associated with heat. A significant decline in net differences was also observed in excess cold-related deaths due to respiratory disease. These findings contribute to the discussion of how climate change impacts human health. Furthermore, they can help guide and monitor adaptation policies in response to climate change."
   },
   {
@@ -248,10 +245,7 @@
    "sdDatePublished": "2026-11-03T12:25:06.407181+00:00",
    "dateCreated": "2026-11-03T12:25:06.407181+00:00",
    "dateModified": "2026-11-03T12:25:06.407181+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA7o9scQt89dda-Lf1S9x_gMnsPGQ5DMR4tEuoKPAFaSQ",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/dc28a159-7168-4d04-9b7a-80f44ae2a36c/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA",
@@ -275,10 +269,7 @@
    "sdDatePublished": "2026-11-03T12:25:07.202548+00:00",
    "dateCreated": "2026-11-03T12:25:07.202548+00:00",
    "dateModified": "2026-11-03T12:25:07.202548+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/eebfe0d2-7b51-4581-857a-8aa7918fd090/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o",
@@ -302,10 +293,7 @@
    "sdDatePublished": "2026-11-03T12:25:08.035709+00:00",
    "dateCreated": "2026-11-03T12:25:08.035709+00:00",
    "dateModified": "2026-11-03T12:25:08.035709+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/4160fe59-0c5b-42ea-b65d-d5b4d3d9f3ee/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f/product/1",
@@ -324,6 +312,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "temperature-mortality function, temperature distribution, temperature-mortality relationship, lag-mortality function, population health, mortality projection, heat temperature, mortality hypothesis, temperature-mortality risk curve, temperature-mortality curve, temperature-mortality association, mortality trend, temperature threshold, mortality count, excess mortality"
   },
   {
@@ -359,147 +350,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7436cab6-c40b-45e4-befc-8c497bba6683",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9909b1cc-4808-4923-849d-11021548bd8f"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/5b867257-d719-4dae-a60a-a4df5b803c51",
+   "name": "Stakeholders",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bc91b1f9-cd39-4eae-ad14-9139c7f77a5d"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/79aee73d-6536-406c-8753-2889b44d0ecf",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6be2e488-8ce4-4955-bd4f-519ae6209fb0"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/90c4a608-f5f1-4eb6-a56e-2e37aaec49a6",
+   "name": "User Needs (RAST)",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/41557530-136e-44fe-912b-c719c03b1f24"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/6986a8ff-a4de-4093-a966-918724e85705",
+   "@id": "https://w3id.org/ro-id/enrichment/08a9cac0-ee42-4f7d-bf0a-dfcd1f6f780c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/52eeb9b8-6cfe-496d-9bb4-989b9cb8464f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/981f43fa-35b2-4acb-883b-dbc8f66cac13",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cd6ce9b8-5d2e-4c05-8aeb-8b364504b60d"
+   },
+   "name": "Climate Hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/abe24dc1-08ac-4716-b515-cbfbb77e9e88",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/48527b5a-ea34-4a0a-a960-38415829fab6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bc91b1f9-cd39-4eae-ad14-9139c7f77a5d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ce4e5b7c-664b-486a-a7c3-b8ab4302040c",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7f21164e-5583-4781-8438-9cd46b4b9644",
+   "@id": "https://w3id.org/ro-id/enrichment/cd6ce9b8-5d2e-4c05-8aeb-8b364504b60d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/de55b0c0-fd55-4b54-b101-fe2caba3fac6",
    "name": "Geographical Scope",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/31053c43-b195-4e4a-9992-7b8296e3ce9b"
+    "@id": "https://w3id.org/ro-id/enrichment/dcc496d2-6562-433f-a81b-4df077ab5c3a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7cda4518-43a9-4741-9911-2a979773a319",
+   "@id": "https://w3id.org/ro-id/enrichment/c81c1b25-6524-44c0-badc-23ae800c1049",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b63774a-dca8-47df-b16b-6f181444f801",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/48527b5a-ea34-4a0a-a960-38415829fab6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/52eeb9b8-6cfe-496d-9bb4-989b9cb8464f",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4362ac4-97e1-4e1d-99cc-9f35e2a54eae",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a083dafa-c90e-4c81-b98d-9342d084d315",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5b63774a-dca8-47df-b16b-6f181444f801"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/239ba78e-ec55-4329-8d11-bf6a60ec4912",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9526d4a6-e6e0-4497-a3e9-2c88ba9d1319"
+    "@id": "https://w3id.org/ro-id/enrichment/ebcd72af-a603-4ec2-99cf-11d007c3c58d"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/230bed7c-f276-41c5-8ac0-0d707f1d0025",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ce4e5b7c-664b-486a-a7c3-b8ab4302040c"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3bfa155d-d462-4a27-8c83-dbd1cba3a715",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a4362ac4-97e1-4e1d-99cc-9f35e2a54eae"
    },
    "name": "Funding"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/31053c43-b195-4e4a-9992-7b8296e3ce9b",
+   "@id": "https://w3id.org/ro-id/enrichment/ebcd72af-a603-4ec2-99cf-11d007c3c58d",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/132507f6-7559-429a-9593-b01b9ee5531f",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/eed251d2-ce27-4147-a7d1-d887f977ae25"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/41557530-136e-44fe-912b-c719c03b1f24",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/6a40f6e8-ba5b-4005-b21b-88e4a867c2c3",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/a6859192-2965-40f9-86b6-247468206e1b",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f079636e-d303-4df8-b18e-a6dbb2edf144"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1a895e90-b291-469c-9bdf-e63252ef271a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/051cf791-e7dd-413e-ba46-870864f5c4e7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a24649f6-b073-4520-a646-fc1251764c93"
+    "@id": "https://w3id.org/ro-id/enrichment/c81c1b25-6524-44c0-badc-23ae800c1049"
    },
-   "name": "Policy Scale"
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d1e585ee-b6d6-4c60-a89e-1572503ae4ea",
+   "@id": "https://w3id.org/ro-id/enrichment/dcc496d2-6562-433f-a81b-4df077ab5c3a",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/eed251d2-ce27-4147-a7d1-d887f977ae25",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4c9b34bf-8b42-4aba-a11d-f7fa148fb3e8",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8f8687b5-b8f2-4822-8406-c5426c09bad7"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8f8687b5-b8f2-4822-8406-c5426c09bad7",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9909b1cc-4808-4923-849d-11021548bd8f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0f5c3f68-ffca-4dc3-a634-809104ca4359",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1a895e90-b291-469c-9bdf-e63252ef271a"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b04daee9-7122-4a03-a7b1-78332231e8b0",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d1e585ee-b6d6-4c60-a89e-1572503ae4ea"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a24649f6-b073-4520-a646-fc1251764c93",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6e7d6260-cada-4989-95f7-28f61e120775",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6986a8ff-a4de-4093-a966-918724e85705"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f079636e-d303-4df8-b18e-a6dbb2edf144",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9526d4a6-e6e0-4497-a3e9-2c88ba9d1319",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6be2e488-8ce4-4955-bd4f-519ae6209fb0",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

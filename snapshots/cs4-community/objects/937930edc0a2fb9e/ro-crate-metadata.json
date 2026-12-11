@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-11-03T14:08:31.752043+00:00",
    "dateCreated": "2026-11-03T14:08:31.752043+00:00",
-   "dateModified": "2026-12-10 16:04:18.923394+00:00",
+   "dateModified": "2026-12-11 08:47:16.762967+00:00",
    "contributor": [],
    "name": "TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES",
    "description": "Although climate is perceived as an essential part of tourism, influencing touristic regional and seasonal distribution patterns, ideal climate conditions for tourism are often assumed, rather than demonstrated. After reviewing the distinct tools that have been applied in order to evaluate climate potential for tourism, as well as tourists’ preferences, Besancenots’ weather-types method was chosen. This model was adapted and applied to Lisbon, evaluating the suitability of the summer season for tourism activities. The resulting weather type pattern was then crossed with the seasonal tourist demands (visitation sta\u0002tistics), allowing to conclude that even when the weather is categorized as extremely hot (type 7) or unfavourable for tourism (type 8) it does not reflect in the room occupation rates of the city of Lisbon, reinforcing recent advances in tourism climatology, that defy expert based thresholds of thermal preferences and comfort. A reformulation of the weather type model with our findings can be a useful tool for future assessments of tourist potential under projected climate changes",
-   "contentSize": 14347,
+   "contentSize": 14335,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/37d74c43-c75a-4aab-a134-64bf4fe9a360/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360.",
@@ -135,37 +135,37 @@
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1bbeb825-690a-406b-be93-3a5579b3944a"
+     "@id": "https://w3id.org/ro-id/enrichment/000bfdb6-cdfd-4b59-a2f5-586a0d5f1655"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/33052712-057f-4cf7-af70-c9a073b9281e"
+     "@id": "https://w3id.org/ro-id/enrichment/282e4f2c-e876-4fb8-91b6-28b994081c32"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/332fdbf1-ead2-499d-8b3e-0df2beff1885"
+     "@id": "https://w3id.org/ro-id/enrichment/6447d32f-3ae2-4928-8bc6-db809a6aa3a0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/34044454-b07c-4f73-a022-818395b3fbc9"
+     "@id": "https://w3id.org/ro-id/enrichment/6a8b3cf6-f015-4998-8d52-f8b7c05b95d2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/45909b24-173c-4dde-b1ea-12dfe873da28"
+     "@id": "https://w3id.org/ro-id/enrichment/8b7ff474-921d-4b4b-ba01-53c96cf7bbee"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/47634c40-0e20-45a2-87ae-09908b3d1941"
+     "@id": "https://w3id.org/ro-id/enrichment/8f026e1b-a1ed-45ca-9385-dd271793b9ee"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/52dad26e-0c96-4986-9f00-41604e684d7a"
+     "@id": "https://w3id.org/ro-id/enrichment/b107dd5f-6179-41ba-b81e-724b032d7f6a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5417246e-c004-44cc-baef-9541c2021d04"
+     "@id": "https://w3id.org/ro-id/enrichment/c35e0a32-d0a3-459e-a102-29ea755a0e67"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b1c75fa5-f1aa-4acb-a55e-0441c60fc43c"
+     "@id": "https://w3id.org/ro-id/enrichment/d1c48428-50cf-48ac-9388-6f0648c2790d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c437d069-0dbf-4ee8-b9e2-f8484edd14b7"
+     "@id": "https://w3id.org/ro-id/enrichment/e7751f7e-c3ad-412d-bdfd-a5d088ec22a5"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c7cd6b4d-b41e-4832-b76a-4c4fba3c07e9"
+     "@id": "https://w3id.org/ro-id/enrichment/e888d9fc-c84b-4d10-ba17-1d0970b561c2"
     }
    ]
   },
@@ -206,7 +206,7 @@
    "sdDatePublished": "2026-11-03T14:08:36.697228+00:00",
    "dateCreated": "2026-11-03T14:08:36.697228+00:00",
    "dateModified": "2026-11-03T14:08:36.697228+00:00",
-   "contentUrl": "https://doi.org/10.18055/Finis6466",
+   "contentUrl": "https://api.rohub.org/api/resources/e5bcb192-0d20-4024-9b3a-d9c89f89a6f7/download/",
    "license": {
     "@id": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
    },
@@ -215,6 +215,9 @@
     "@id": "http://w3id.org/ro-id/rohub/model#N111c6f2076454ee5addf71778e6863b6"
    },
    "description": "Although climate is perceived as an essential part of tourism, influencing touristic regional and seasonal distribution patterns, ideal climate conditions for tourism are often assumed, rather than demonstrated. After reviewing the distinct tools that have been applied in order to evaluate climate potential for tourism, as well as tourists’ preferences, Besancenots’ weather-types method was chosen. This model was adapted and applied to Lisbon, evaluating the suitability of the summer season for tourism activities. The resulting weather type pattern was then crossed with the seasonal tourist demands (visitation sta\u0002tistics), allowing to conclude that even when the weather is categorized as extremely hot (type 7) or unfavourable for tourism (type 8) it does not reflect in the room occupation rates of the city of Lisbon, reinforcing recent advances in tourism climatology, that defy expert based thresholds of thermal preferences and comfort. A reformulation of the weather type model with our findings can be a useful tool for future assessments of tourist potential under projected climate changes",
+   "publisher": {
+    "@id": "http://w3id.org/ro-id/rohub/model#Nae4f3f1dafdd43e49476e1f5eeeee6a4"
+   },
    "periodical": {
     "@id": "http://w3id.org/ro-id/rohub/model#N7241024f4e7d4294b1853eaf52d98c1d"
    },
@@ -296,10 +299,7 @@
    "sdDatePublished": "2026-11-03T14:08:40.142319+00:00",
    "dateCreated": "2026-11-03T14:08:40.142319+00:00",
    "dateModified": "2026-11-03T14:08:40.142319+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAXjHp0-4sYTcYiqYaJSCdhgtepC0_QsQ50c13s5nakuk",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/c4d94b40-eb2b-4f16-a478-96406c90ba15/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M",
@@ -323,10 +323,7 @@
    "sdDatePublished": "2026-11-03T14:08:43.118126+00:00",
    "dateCreated": "2026-11-03T14:08:43.118126+00:00",
    "dateModified": "2026-11-03T14:08:43.118126+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/3cf84df9-d915-4cfe-9acf-a440887a95f0/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0",
@@ -350,10 +347,7 @@
    "sdDatePublished": "2026-11-03T14:08:47.317444+00:00",
    "dateCreated": "2026-11-03T14:08:47.317444+00:00",
    "dateModified": "2026-11-03T14:08:47.317444+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/b48a953e-3489-405a-bd97-ea15df841a92/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360/spatial/2",
@@ -403,6 +397,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "weather interaction, type pattern, weather information, weather type model, weather parameter, tourist destination, tourism literature, World tourism organization, climate suitability, tourism revenue, landscape planning, assessment of climate resource"
   },
   {
@@ -462,147 +459,147 @@
    "https://schema.org/name": "Lisbon"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c5e01ee4-56ad-4768-b79a-4cd736fc0ecf",
+   "@id": "https://w3id.org/ro-id/enrichment/e888d9fc-c84b-4d10-ba17-1d0970b561c2",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/030063dc-f781-41cc-a376-a86434c145c0"
+   },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Key Type Measures"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c437d069-0dbf-4ee8-b9e2-f8484edd14b7",
-   "name": "Key Type Measures",
+   "@id": "https://w3id.org/ro-id/enrichment/e7751f7e-c3ad-412d-bdfd-a5d088ec22a5",
+   "name": "Methodology",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3620c3ef-11db-43a9-a927-44e729374726"
+    "@id": "https://w3id.org/ro-id/enrichment/dad989bd-f7f4-4b3d-a572-e0e863b71a30"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/332fdbf1-ead2-499d-8b3e-0df2beff1885",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/b107dd5f-6179-41ba-b81e-724b032d7f6a",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7a207978-e244-472d-abbd-7b982d0e3294"
-   }
+    "@id": "https://w3id.org/ro-id/enrichment/2a338f36-4886-43e8-956e-c66e7fc05c69"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/47634c40-0e20-45a2-87ae-09908b3d1941",
+   "@id": "https://w3id.org/ro-id/enrichment/282e4f2c-e876-4fb8-91b6-28b994081c32",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/927ce17b-cea0-4405-a962-87bc517cb844"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f026e1b-a1ed-45ca-9385-dd271793b9ee",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/539f9415-d4d3-443f-bacb-653cb341f33d"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/927ce17b-cea0-4405-a962-87bc517cb844",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3947f0e9-1c38-400d-bae5-ed46f0c79b33",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/000bfdb6-cdfd-4b59-a2f5-586a0d5f1655",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9b49bc65-91c3-419b-b462-028ab1acdd11"
+   },
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dad989bd-f7f4-4b3d-a572-e0e863b71a30",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6447d32f-3ae2-4928-8bc6-db809a6aa3a0",
    "name": "Stakeholders",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e307bef2-1a92-422f-ad9a-1b150d9a65d8"
+    "@id": "https://w3id.org/ro-id/enrichment/3947f0e9-1c38-400d-bae5-ed46f0c79b33"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3620c3ef-11db-43a9-a927-44e729374726",
+   "@id": "https://w3id.org/ro-id/enrichment/553074b1-7887-4426-9248-3db005044a59",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/52dad26e-0c96-4986-9f00-41604e684d7a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ead16c49-d408-404f-b758-95606827a97c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1bbeb825-690a-406b-be93-3a5579b3944a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c5e01ee4-56ad-4768-b79a-4cd736fc0ecf"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b1c75fa5-f1aa-4acb-a55e-0441c60fc43c",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/fe892d47-5454-4719-ba7f-234914d311ac"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c7cd6b4d-b41e-4832-b76a-4c4fba3c07e9",
-   "name": "Climate Hazard",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f2c12304-8ea5-4d01-abd2-ba8a8e024ed7"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ead16c49-d408-404f-b758-95606827a97c",
+   "@id": "https://w3id.org/ro-id/enrichment/9b49bc65-91c3-419b-b462-028ab1acdd11",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e307bef2-1a92-422f-ad9a-1b150d9a65d8",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7a207978-e244-472d-abbd-7b982d0e3294",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/34044454-b07c-4f73-a022-818395b3fbc9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/d1c48428-50cf-48ac-9388-6f0648c2790d",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2b44c884-f256-4cb7-91d4-32259124cc45"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/95a766c7-0559-478f-baf5-c29beec6f3e2",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f2c12304-8ea5-4d01-abd2-ba8a8e024ed7",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5417246e-c004-44cc-baef-9541c2021d04",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ab1566a8-1e3f-4b1b-9c8d-2d848a4d1f9b"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2b44c884-f256-4cb7-91d4-32259124cc45",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fe892d47-5454-4719-ba7f-234914d311ac",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ab1566a8-1e3f-4b1b-9c8d-2d848a4d1f9b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/508dc630-efd9-47c6-87d0-1611d53002c0",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/33052712-057f-4cf7-af70-c9a073b9281e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/508dc630-efd9-47c6-87d0-1611d53002c0"
+    "@id": "https://w3id.org/ro-id/enrichment/553074b1-7887-4426-9248-3db005044a59"
    },
-   "name": "Methodology"
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/45909b24-173c-4dde-b1ea-12dfe873da28",
-   "name": "Policy Scale",
+   "@id": "https://w3id.org/ro-id/enrichment/c35e0a32-d0a3-459e-a102-29ea755a0e67",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/95a766c7-0559-478f-baf5-c29beec6f3e2"
-   }
+    "@id": "https://w3id.org/ro-id/enrichment/39ee2c95-17f1-457a-aa91-cb4dfdb744fe"
+   },
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9273e1ba-b2df-4c0d-b793-9cd44c67e744",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2a338f36-4886-43e8-956e-c66e7fc05c69",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8b7ff474-921d-4b4b-ba01-53c96cf7bbee",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9273e1ba-b2df-4c0d-b793-9cd44c67e744"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/39ee2c95-17f1-457a-aa91-cb4dfdb744fe",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/539f9415-d4d3-443f-bacb-653cb341f33d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6a8b3cf6-f015-4998-8d52-f8b7c05b95d2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/671a3601-20db-42b0-9e54-f154d2ea80a3"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/671a3601-20db-42b0-9e54-f154d2ea80a3",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/030063dc-f781-41cc-a376-a86434c145c0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

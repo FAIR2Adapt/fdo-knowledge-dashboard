@@ -102,11 +102,11 @@
    ],
    "datePublished": "2026-11-03T13:45:56.629581+00:00",
    "dateCreated": "2026-11-03T13:45:56.629581+00:00",
-   "dateModified": "2026-12-10 16:04:07.924280+00:00",
+   "dateModified": "2026-12-11 08:47:03.542740+00:00",
    "contributor": [],
    "name": "The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal",
    "description": "Based upon the case of Lisbon, this article examined the in-situ effects of vegetation upon pedestrian thermal comfort levels. Focussing specifically upon the historic quarter that often witnesses the highest Tamb values and Urban Heat Island (UHI) intensities during the summer, the most common urban canyon cases (UCCs) were modelled, along with one of the most commonly used vegetative semi-deciduous species found in the city, Tipuana tipu. Based upon a reference point (RP) system, the assessments were undertaken through the use of a new version of the SkyHelios model, local obtained Grad values, and the modified physiologically equivalent temperature (mPET) index calculated through the human-biometeorological model RayMan. The study identified the in-situ thermo-physiological influences of Tipuana tipu during different periods of the year: (1) during the summer, which revealed considerable reductions of PET/mPET of up to 15.6 °C/11.6 °C during a very hot day (where daily maximum Tamb surpassed 35 °C); and (2) during the winter, which revealed the risks of oversharing as a result of the species keeping its foliage during the winter with reductions of PET/mPET of up to 2.7 °C/2.6 °C. Furthermore, the study utilised the climate tourism/transfer information scheme (CTIS) to categorise and facilitate the interpretation of the results.",
-   "contentSize": 13567,
+   "contentSize": 13625,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751.",
@@ -124,37 +124,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/10f8f5e5-ec93-4d86-bd11-125cdaa89135"
+     "@id": "https://w3id.org/ro-id/enrichment/2082b33d-486d-4768-931c-492d41463642"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/571894fb-3413-4e6b-a9e5-9eca431b168a"
+     "@id": "https://w3id.org/ro-id/enrichment/7591cd34-285c-46e9-b9c2-c8c35b68089b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8747068b-b7d5-4886-9d11-223fb66e4558"
+     "@id": "https://w3id.org/ro-id/enrichment/81ac6128-56cd-40bc-8b56-c1b326c2a4cd"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9b998a0c-a4dd-4efb-9520-7f1c964250af"
+     "@id": "https://w3id.org/ro-id/enrichment/9eb2395c-aa59-45bf-87c7-4060c840ab53"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9dc42026-f7d9-4cfc-ad7c-636ea102c020"
+     "@id": "https://w3id.org/ro-id/enrichment/abefeaf0-83ab-42e7-ac73-b7140fdbe44d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bfc2ce63-149c-466f-8cf5-24871aa9a925"
+     "@id": "https://w3id.org/ro-id/enrichment/b4533240-d095-4028-8351-4d77e946082e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c049428e-7445-4add-9645-4f6fe5c85dd7"
+     "@id": "https://w3id.org/ro-id/enrichment/b8404c6a-3066-48b0-8e42-252c256a0016"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c37c8201-7f6b-4b6f-89e9-24b854070bcf"
+     "@id": "https://w3id.org/ro-id/enrichment/bc1fc684-8e83-46a9-96fe-31ac62addfd2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c82bacb7-a030-4fd3-817b-294ffa724849"
+     "@id": "https://w3id.org/ro-id/enrichment/c9384206-e22f-4f59-b18a-1373d0f606c5"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d742b6ca-8584-44dc-8479-0a6da652f09d"
+     "@id": "https://w3id.org/ro-id/enrichment/e7fc3e6d-75d9-4905-a08b-551d14ced81d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fa3b0b87-e47b-471a-810b-5de15ab02a11"
+     "@id": "https://w3id.org/ro-id/enrichment/f1ba189f-8812-44f3-a102-5a631e461ce5"
     }
    ],
    "https://schema.org/isRelatedTo": {
@@ -197,10 +197,7 @@
    "sdDatePublished": "2026-11-03T13:46:01.296866+00:00",
    "dateCreated": "2026-11-03T13:46:01.296866+00:00",
    "dateModified": "2026-11-03T13:46:01.296866+00:00",
-   "contentUrl": "https://doi.org/10.3390/atmos9010012",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/27991e90-816f-4f87-bb63-af6070e94120/download/",
    "description": "Based upon the case of Lisbon, this article examined the in-situ effects of vegetation upon pedestrian thermal comfort levels. Focussing specifically upon the historic quarter that often witnesses the highest Tamb values and Urban Heat Island (UHI) intensities during the summer, the most common urban canyon cases (UCCs) were modelled, along with one of the most commonly used vegetative semi-deciduous species found in the city, Tipuana tipu. Based upon a reference point (RP) system, the assessments were undertaken through the use of a new version of the SkyHelios model, local obtained Grad values, and the modified physiologically equivalent temperature (mPET) index calculated through the human-biometeorological model RayMan. The study identified the in-situ thermo-physiological influences of Tipuana tipu during different periods of the year: (1) during the summer, which revealed considerable reductions of PET/mPET of up to 15.6 °C/11.6 °C during a very hot day (where daily maximum Tamb surpassed 35 °C); and (2) during the winter, which revealed the risks of oversharing as a result of the species keeping its foliage during the winter with reductions of PET/mPET of up to 2.7 °C/2.6 °C. Furthermore, the study utilised the climate tourism/transfer information scheme (CTIS) to categorise and facilitate the interpretation of the results."
   },
   {
@@ -273,151 +270,148 @@
    "sdDatePublished": "2026-11-03T13:46:03.599141+00:00",
    "dateCreated": "2026-11-03T13:46:03.599141+00:00",
    "dateModified": "2026-11-03T13:46:03.599141+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAW0hoWi5NAVud0JVWBGn-VOgL9nuwr4SNWO8Rl-NqVD4",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/c7c6cb5a-f3ec-4664-86e3-0e03638f8eea/download/"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c37c8201-7f6b-4b6f-89e9-24b854070bcf",
-   "name": "IPCC",
+   "@id": "https://w3id.org/ro-id/enrichment/7591cd34-285c-46e9-b9c2-c8c35b68089b",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/514f4c32-e43d-43d2-9ea6-332e1c916427"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/49bbdc65-9b77-43cd-9916-a9d8c46b6d03",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9dc42026-f7d9-4cfc-ad7c-636ea102c020",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/66eb98c5-7198-4b68-9e69-6dacf0d4e9a3"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/af4d935d-9d2e-40b5-b6fd-2f8c97810af2",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/10f8f5e5-ec93-4d86-bd11-125cdaa89135",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/289b60c7-fe39-4f6c-a144-a28791d1a747"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/289b60c7-fe39-4f6c-a144-a28791d1a747",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9a931c83-8810-427c-9ed5-7c99cd17a049",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8747068b-b7d5-4886-9d11-223fb66e4558",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/49bbdc65-9b77-43cd-9916-a9d8c46b6d03"
+    "@id": "https://w3id.org/ro-id/enrichment/f93f36e1-a2c7-43e9-a7fe-0b1a116fc28b"
    },
    "name": "Policy Scale"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/571894fb-3413-4e6b-a9e5-9eca431b168a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)",
+   "@id": "https://w3id.org/ro-id/enrichment/f93f36e1-a2c7-43e9-a7fe-0b1a116fc28b",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b4533240-d095-4028-8351-4d77e946082e",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/39a77812-a289-4d7c-96d4-0e6e64d70b63"
+    "@id": "https://w3id.org/ro-id/enrichment/afdb1558-62e3-4d99-b9cb-ba8a128869e0"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2082b33d-486d-4768-931c-492d41463642",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/12cacfed-2796-4e55-a451-c42553bac36b"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e81697c-4c83-4b29-b2c9-6b3f015f791f",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7fc3e6d-75d9-4905-a08b-551d14ced81d",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c8a81451-bbd9-4cd4-987d-3b97e4f8c350"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c049428e-7445-4add-9645-4f6fe5c85dd7",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9572a6e8-7289-42b9-a204-bcbee533311d"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/66eb98c5-7198-4b68-9e69-6dacf0d4e9a3",
+   "@id": "https://w3id.org/ro-id/enrichment/9f91633c-c8cd-4130-bb5d-7b40d5dddc22",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9b998a0c-a4dd-4efb-9520-7f1c964250af",
-   "name": "Key Type Measures",
+   "@id": "https://w3id.org/ro-id/enrichment/81ac6128-56cd-40bc-8b56-c1b326c2a4cd",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/47fe0f10-b4ac-43cc-8d37-cbd7922968fc"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/12cacfed-2796-4e55-a451-c42553bac36b",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c9384206-e22f-4f59-b18a-1373d0f606c5",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/82ad1e71-09d4-4d48-b969-809b206eaf0d"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/abefeaf0-83ab-42e7-ac73-b7140fdbe44d",
+   "name": "IPCC",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/25d3bc2f-9f55-4305-86a8-c09906e950c9"
+    "@id": "https://w3id.org/ro-id/enrichment/b919bf9a-c60f-4941-9d87-33626fa4b79a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d742b6ca-8584-44dc-8479-0a6da652f09d",
+   "@id": "https://w3id.org/ro-id/enrichment/6806739f-662f-4703-b891-7072b7f2eeab",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f1ba189f-8812-44f3-a102-5a631e461ce5",
+   "name": "Knowledge Sector (EEA)",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4423f6b1-ee30-4d47-8435-94e3a04b702f"
+    "@id": "https://w3id.org/ro-id/enrichment/9f91633c-c8cd-4130-bb5d-7b40d5dddc22"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/82ad1e71-09d4-4d48-b969-809b206eaf0d",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e3b8a86-5980-4417-9e42-ae4b80bfd4fd",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b8404c6a-3066-48b0-8e42-252c256a0016",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6806739f-662f-4703-b891-7072b7f2eeab"
    },
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/bfc2ce63-149c-466f-8cf5-24871aa9a925",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope",
+   "@id": "https://w3id.org/ro-id/enrichment/bc1fc684-8e83-46a9-96fe-31ac62addfd2",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9a931c83-8810-427c-9ed5-7c99cd17a049"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/39a77812-a289-4d7c-96d4-0e6e64d70b63",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c82bacb7-a030-4fd3-817b-294ffa724849",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/af4d935d-9d2e-40b5-b6fd-2f8c97810af2"
+    "@id": "https://w3id.org/ro-id/enrichment/4e81697c-4c83-4b29-b2c9-6b3f015f791f"
    },
-   "name": "Funding"
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4423f6b1-ee30-4d47-8435-94e3a04b702f",
+   "@id": "https://w3id.org/ro-id/enrichment/afdb1558-62e3-4d99-b9cb-ba8a128869e0",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/514f4c32-e43d-43d2-9ea6-332e1c916427",
+   "@id": "https://w3id.org/ro-id/enrichment/c8a81451-bbd9-4cd4-987d-3b97e4f8c350",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e74c465e-9eda-4895-9e99-cd508a7ccecf",
+   "@id": "https://w3id.org/ro-id/enrichment/b919bf9a-c60f-4941-9d87-33626fa4b79a",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9572a6e8-7289-42b9-a204-bcbee533311d",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fa3b0b87-e47b-471a-810b-5de15ab02a11",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/9eb2395c-aa59-45bf-87c7-4060c840ab53",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e74c465e-9eda-4895-9e99-cd508a7ccecf"
-   }
+    "@id": "https://w3id.org/ro-id/enrichment/2e3b8a86-5980-4417-9e42-ae4b80bfd4fd"
+   },
+   "name": "Key Type Measures"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/25d3bc2f-9f55-4305-86a8-c09906e950c9",
+   "@id": "https://w3id.org/ro-id/enrichment/47fe0f10-b4ac-43cc-8d37-cbd7922968fc",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
@@ -496,7 +490,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "Tipuana tipu, transfer information scheme, modified physiologically equivalent temperature, Tamb value, Tamb Rh V1.1 Okt, extracted data, northwest wind, University of Lisbon, flux assessment, field recording, evapotranspiration effect, amount radiation, tree composition, attenuation radiation level, shading tree, wind field, cosine of the azimuth angle, planner SVF, proj × cos, impact of a pixel"
+   "https://schema.org/keywords": "Tipuana tipu, transfer information scheme, modified physiologically equivalent temperature, Tamb value, Tamb Rh V1.1 Okt, extracted data, northwest wind, University of Lisbon, flux assessment, field recording, evapotranspiration effect, amount radiation, tree composition, attenuation radiation level, shading tree, wind field, cosine of the azimuth angle, planner SVF, proj × cos, impact of a pixel",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/spatial/9",

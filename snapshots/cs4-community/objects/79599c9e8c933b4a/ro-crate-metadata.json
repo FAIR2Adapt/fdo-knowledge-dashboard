@@ -106,11 +106,11 @@
    ],
    "datePublished": "2026-11-02T15:06:22.841879+00:00",
    "dateCreated": "2026-11-02T15:06:22.841879+00:00",
-   "dateModified": "2026-12-10 16:01:12.089974+00:00",
+   "dateModified": "2026-12-11 09:00:48.056248+00:00",
    "contributor": [],
    "name": "Green roofs energy performance in Mediterranean climate",
    "description": "This paper quantifies green roofs energy savings which is a challenging topic, namely in Mediterranean climate with distinct heating and cooling seasons. The thermal behavior of a green roof case study in Lisbon, Portugal, was assessed through an experimental campaign during heating and cooling periods of the year of 2013. These experimental results were then used to calibrate a building energy simulation in EnergyPlus. After validation, the numerical model was used to compare the energy performance of intensive, semi-intensive and extensive green roofs. The three green roof types lead to similar heating energy needs but extensive green roof solution shows higher cooling energy needs than semi-intensive and intensive ones, of 2.8 and 5.9 times more, respectively. Furthermore, the performance of each type of green roof and different insulation properties was compared to traditional roof solutions. With no thermal insulation, extensive green roofs require 20% less energy use than black roofs and show a similar annual behavior than white roofs. Semi-intensive and intensive green roofs energy use is 60–70% and 45–60% lower than black and white roofs, respectively. Well insulated roofs do not take full advantage of evapotranspiration cooling effects, which is particularly noticeable when comparing with high reflective white roofs.",
-   "contentSize": 12426,
+   "contentSize": 12437,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Green roofs energy performance in Mediterranean climate.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b.",
@@ -131,37 +131,37 @@
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2df4a7bd-0dbf-4640-97c8-86f7a9652a42"
+     "@id": "https://w3id.org/ro-id/enrichment/151a1e38-41ef-4d14-a502-ff9cab99aa0b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3274cc15-8d5e-4be5-813f-76073178ddb5"
+     "@id": "https://w3id.org/ro-id/enrichment/160ab243-c4f9-43d3-99fa-158a6116c4cc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/64f6f85c-6088-442b-9e17-9eef3373dae8"
+     "@id": "https://w3id.org/ro-id/enrichment/44b498e3-f370-4882-9a2c-9a37b8ede158"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/895aaab7-491f-464c-81db-846502c6b40a"
+     "@id": "https://w3id.org/ro-id/enrichment/4f71aefe-fa94-45c7-85c3-151f14ee5624"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8f560773-a2a3-458f-9fff-57273cc72942"
+     "@id": "https://w3id.org/ro-id/enrichment/515d97fb-6a78-44c5-bdc1-19033257ff5f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9a033609-87a0-44c2-aedf-826ea70acf2f"
+     "@id": "https://w3id.org/ro-id/enrichment/5b537284-fc29-4598-ab1f-0465682e06a6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9ec989d3-9884-4808-b516-cc27773c8b39"
+     "@id": "https://w3id.org/ro-id/enrichment/855c8dbe-66dd-49ca-b6c8-6cfa9e649991"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c1366dd9-6e06-420a-a900-8d26312f6d2f"
+     "@id": "https://w3id.org/ro-id/enrichment/bb7385d9-00b1-48c5-8174-f0bb9b55bf65"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d965873a-75e3-4eff-aa74-f43eb0c305e9"
+     "@id": "https://w3id.org/ro-id/enrichment/bbc5440b-2d7a-47cf-bec5-536faf4f2ccd"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/da10280a-002a-4ae4-9069-3e26e715117d"
+     "@id": "https://w3id.org/ro-id/enrichment/f110686a-4a7e-4ab9-93a0-0ade07603ad2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e7f902bc-5698-4578-97fb-b19b14c215f5"
+     "@id": "https://w3id.org/ro-id/enrichment/f43b9c88-96bf-435f-89a6-3bd82b745ab6"
     }
    ]
   },
@@ -201,10 +201,7 @@
    "sdDatePublished": "2026-11-02T15:06:27.308263+00:00",
    "dateCreated": "2026-11-02T15:06:27.308263+00:00",
    "dateModified": "2026-11-02T15:06:27.308263+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.enbuild.2016.01.012",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/fd85ae8c-31e9-4e6f-ad36-5a8b55081e3d/download/",
    "description": "This paper quantifies green roofs energy savings which is a challenging topic, namely in Mediterranean climate with distinct heating and cooling seasons. The thermal behavior of a green roof case study in Lisbon, Portugal, was assessed through an experimental campaign during heating and cooling periods of the year of 2013. These experimental results were then used to calibrate a building energy simulation in EnergyPlus. After validation, the numerical model was used to compare the energy performance of intensive, semi-intensive and extensive green roofs. The three green roof types lead to similar heating energy needs but extensive green roof solution shows higher cooling energy needs than semi-intensive and intensive ones, of 2.8 and 5.9 times more, respectively. Furthermore, the performance of each type of green roof and different insulation properties was compared to traditional roof solutions. With no thermal insulation, extensive green roofs require 20% less energy use than black roofs and show a similar annual behavior than white roofs. Semi-intensive and intensive green roofs energy use is 60–70% and 45–60% lower than black and white roofs, respectively. Well insulated roofs do not take full advantage of evapotranspiration cooling effects, which is particularly noticeable when comparing with high reflective white roofs."
   },
   {
@@ -258,10 +255,7 @@
    "sdDatePublished": "2026-11-02T15:06:29.580835+00:00",
    "dateCreated": "2026-11-02T15:06:29.580835+00:00",
    "dateModified": "2026-11-02T15:06:29.580835+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA4cnNANhvbKGDix9A1qRbXwrlCQWoaPc-qXWDct5NUFo",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/c4b01721-5c97-45e5-b73e-04a36d017b7a/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA6Ji5Y5X6_RLTDNNrHxj6H88WDHionYsxu29ZJ9OqrpU",
@@ -285,10 +279,7 @@
    "sdDatePublished": "2026-11-02T15:06:30.355309+00:00",
    "dateCreated": "2026-11-02T15:06:30.355309+00:00",
    "dateModified": "2026-11-02T15:06:30.355309+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RA6Ji5Y5X6_RLTDNNrHxj6H88WDHionYsxu29ZJ9OqrpU",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/553ff43f-fcb7-4a19-87e3-7893130e8981/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/3",
@@ -315,7 +306,10 @@
     {
      "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/2"
     }
-   ]
+   ],
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/spatial/4",
@@ -342,147 +336,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/895aaab7-491f-464c-81db-846502c6b40a",
+   "@id": "https://w3id.org/ro-id/enrichment/bbc5440b-2d7a-47cf-bec5-536faf4f2ccd",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e04f9bf9-81ff-47d5-84bb-9c40ee98339f"
-   },
-   "name": "IPCC"
+    "@id": "https://w3id.org/ro-id/enrichment/41eb8842-b340-4bda-be32-7b173292b1f4"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c1366dd9-6e06-420a-a900-8d26312f6d2f",
+   "@id": "https://w3id.org/ro-id/enrichment/e0bf26f7-c45b-4e03-a459-1f4a86bbed60",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/151a1e38-41ef-4d14-a502-ff9cab99aa0b",
    "name": "Stakeholders",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e35b0378-95ea-4219-b645-e29c0bd0bec7"
+    "@id": "https://w3id.org/ro-id/enrichment/48869719-b948-4515-84f8-2e6a24009597"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/818a9fe9-c669-4407-ad86-88c809fc4ffd",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/160ab243-c4f9-43d3-99fa-158a6116c4cc",
+   "name": "Funding",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e5d29f1b-c091-418b-b31c-59bcc1672b7f"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f2051575-d8f1-43e4-96ed-3af37fb31494",
+   "@id": "https://w3id.org/ro-id/enrichment/9ef5ec0d-b55f-4d08-980d-7fca4595c79e",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/94e5e846-772a-4303-bdb6-95ec990f917c",
+   "@id": "https://w3id.org/ro-id/enrichment/3afd99fc-5049-47ff-9ccc-2cdb297b51ba",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e8051568-8f7f-4b76-b779-26a753d42646",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8f560773-a2a3-458f-9fff-57273cc72942",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f2051575-d8f1-43e4-96ed-3af37fb31494"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9a033609-87a0-44c2-aedf-826ea70acf2f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0c1e900c-c658-45e3-875b-5139919479c0"
-   },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/da10280a-002a-4ae4-9069-3e26e715117d",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e8051568-8f7f-4b76-b779-26a753d42646"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3274cc15-8d5e-4be5-813f-76073178ddb5",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/94e5e846-772a-4303-bdb6-95ec990f917c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0c1e900c-c658-45e3-875b-5139919479c0",
+   "@id": "https://w3id.org/ro-id/enrichment/e5d29f1b-c091-418b-b31c-59bcc1672b7f",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e35b0378-95ea-4219-b645-e29c0bd0bec7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1d762cdc-1204-4b27-82ad-db6f85c686ef",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/11d6f412-0f21-4dd1-85e2-080f48f1f4e0",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/64f6f85c-6088-442b-9e17-9eef3373dae8",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/4f71aefe-fa94-45c7-85c3-151f14ee5624",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/029f2128-9091-4d8d-aabe-c198847c5c66"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d965873a-75e3-4eff-aa74-f43eb0c305e9",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4dfca02a-1925-45eb-a04b-c77efdddf97a"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2df4a7bd-0dbf-4640-97c8-86f7a9652a42",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/11d6f412-0f21-4dd1-85e2-080f48f1f4e0"
+    "@id": "https://w3id.org/ro-id/enrichment/b2dbe88c-781e-489c-b4d0-9e35dc0756ee"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/029f2128-9091-4d8d-aabe-c198847c5c66",
+   "@id": "https://w3id.org/ro-id/enrichment/b2dbe88c-781e-489c-b4d0-9e35dc0756ee",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4dfca02a-1925-45eb-a04b-c77efdddf97a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/41eb8842-b340-4bda-be32-7b173292b1f4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9ec989d3-9884-4808-b516-cc27773c8b39",
-   "name": "Key Type Measures",
+   "@id": "https://w3id.org/ro-id/enrichment/515d97fb-6a78-44c5-bdc1-19033257ff5f",
+   "name": "User Needs (RAST)",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1d762cdc-1204-4b27-82ad-db6f85c686ef"
+    "@id": "https://w3id.org/ro-id/enrichment/d5ca4ab2-7927-409b-a435-da9528687d24"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e7f902bc-5698-4578-97fb-b19b14c215f5",
+   "@id": "https://w3id.org/ro-id/enrichment/f43b9c88-96bf-435f-89a6-3bd82b745ab6",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/818a9fe9-c669-4407-ad86-88c809fc4ffd"
+    "@id": "https://w3id.org/ro-id/enrichment/9ef5ec0d-b55f-4d08-980d-7fca4595c79e"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bb7385d9-00b1-48c5-8174-f0bb9b55bf65",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3afd99fc-5049-47ff-9ccc-2cdb297b51ba"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/855c8dbe-66dd-49ca-b6c8-6cfa9e649991",
+   "name": "Methodology",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0dcc645e-a138-4ce8-bb49-5ac741637bcf"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/44b498e3-f370-4882-9a2c-9a37b8ede158",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/943c6720-6cc3-4eae-8df9-57a0e65ec3cb"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f110686a-4a7e-4ab9-93a0-0ade07603ad2",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6520401b-658c-4f86-a63d-bc38c1139251"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/48869719-b948-4515-84f8-2e6a24009597",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/943c6720-6cc3-4eae-8df9-57a0e65ec3cb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6520401b-658c-4f86-a63d-bc38c1139251",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d5ca4ab2-7927-409b-a435-da9528687d24",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0dcc645e-a138-4ce8-bb49-5ac741637bcf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b537284-fc29-4598-ab1f-0465682e06a6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e0bf26f7-c45b-4e03-a459-1f4a86bbed60"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e04f9bf9-81ff-47d5-84bb-9c40ee98339f",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

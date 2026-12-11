@@ -110,11 +110,11 @@
    ],
    "datePublished": "2026-11-03T12:53:45.829428+00:00",
    "dateCreated": "2026-11-03T12:53:45.829428+00:00",
-   "dateModified": "2026-12-10 16:04:01.955672+00:00",
+   "dateModified": "2026-12-11 02:50:11.837462+00:00",
    "contributor": [],
    "name": "The cooling effect of green spaces as a contribution to the mitigation of urban heat: A case study in Lisbon",
    "description": "Green areas in the urban environment can contribute to the mitigation of the Urban Heat Island. In a context of climate change, with the expected increase in temperature, dryness and intensity of heat waves, green areas assume even higher importance as they can create a cooling effect that extends to the surrounding areas. This study analyses the thermal performance of a small green space (0.24 ha) and its influence in the surrounding atmospheric environment of a densely urbanised area in Lisbon. Measurements of weather parameters (temperature, relative humidity, wind speed, solar and infrared radiation) were carried out along a selected path, starting from inside the green area to surrounding streets with different orientations and solar exposure. It was found that the garden was cooler than the surrounding areas, either in the sun or in the shade. These differences were higher in hotter days and particularly related to the mean radiant temperature (Tmrt). The highest difference found was of 6.9 °C in relation to air temperature and 39.2 °C in relation to Tmrt; in both cases this difference occurred between the shaded site inside the garden and the sunny site in an E–W oriented street in the southern part of the studied area. Besides the local weather conditions, particularly the low wind speed, the sun exposure and the urban geometry are the potential factors that explain these differences. The cooling effect of green areas on the surrounding environment can be enhanced by additional measures related to the urban features of each city.",
-   "contentSize": 14191,
+   "contentSize": 14212,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/013bcf0c-4e5c-4938-9715-4aeeb72d3f95/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"The cooling effect of green spaces as a contribution to the mitigation of urban heat: A case study in Lisbon.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95.",
@@ -135,37 +135,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2a68ccfe-9463-49e4-b4bb-88c08f92a5f8"
+     "@id": "https://w3id.org/ro-id/enrichment/1dfdd0da-051a-4803-b9b1-5ee066c4db3d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2f8b325d-11b7-4687-bf9f-4fbdb240c6ca"
+     "@id": "https://w3id.org/ro-id/enrichment/42b390d6-0934-4cb8-b861-7a86af003f76"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4824920d-80d8-48c5-9130-0d09cb810a29"
+     "@id": "https://w3id.org/ro-id/enrichment/6f7ff75d-9c34-4670-a5d7-48c6ac236b62"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/70195bf1-9023-4995-8490-9891b52eda33"
+     "@id": "https://w3id.org/ro-id/enrichment/864032c2-388b-4e71-a9ef-c35a0a72afa5"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7d7dbd3e-542d-4f6e-91b6-6efb979eeac8"
+     "@id": "https://w3id.org/ro-id/enrichment/9092fee1-3038-400f-b483-fa9f2e0d7eca"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7db0d165-ff84-4035-b93c-18dfcb2efbfa"
+     "@id": "https://w3id.org/ro-id/enrichment/9b7ba239-d414-4c3f-b3de-2382cf1dbe2b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7ffd4efb-1255-4fd5-b441-8a708a95abf3"
+     "@id": "https://w3id.org/ro-id/enrichment/a31be1c7-79c6-4796-b04e-da8194d8ee7e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/88cd6bcf-1a92-4253-a588-b331bb6961f0"
+     "@id": "https://w3id.org/ro-id/enrichment/afef86be-b32b-43ec-8d9e-f2efd7b7b916"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bf7d3db6-41f6-4f6e-8aff-2ff50450c6d5"
+     "@id": "https://w3id.org/ro-id/enrichment/bf60ada8-a681-433c-b581-b31576f174bf"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e4c6b3e2-a3d8-4fe5-a8fe-e64890546f37"
+     "@id": "https://w3id.org/ro-id/enrichment/fa72f882-824a-4c4f-ba84-2c78929af6fe"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f10fac31-ea6d-4b5c-b50b-9d60a1661e10"
+     "@id": "https://w3id.org/ro-id/enrichment/fcfb25af-860c-400b-9ceb-18f2fbd54e43"
     }
    ]
   },
@@ -205,10 +205,7 @@
    "sdDatePublished": "2026-11-03T12:53:51.087058+00:00",
    "dateCreated": "2026-11-03T12:53:51.087058+00:00",
    "dateModified": "2026-11-03T12:53:51.087058+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.buildenv.2011.04.034",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/bb7ac8d8-3859-469d-beec-1661395604f9/download/",
    "description": "Green areas in the urban environment can contribute to the mitigation of the Urban Heat Island. In a context of climate change, with the expected increase in temperature, dryness and intensity of heat waves, green areas assume even higher importance as they can create a cooling effect that extends to the surrounding areas. This study analyses the thermal performance of a small green space (0.24 ha) and its influence in the surrounding atmospheric environment of a densely urbanised area in Lisbon. Measurements of weather parameters (temperature, relative humidity, wind speed, solar and infrared radiation) were carried out along a selected path, starting from inside the green area to surrounding streets with different orientations and solar exposure. It was found that the garden was cooler than the surrounding areas, either in the sun or in the shade. These differences were higher in hotter days and particularly related to the mean radiant temperature (Tmrt). The highest difference found was of 6.9 °C in relation to air temperature and 39.2 °C in relation to Tmrt; in both cases this difference occurred between the shaded site inside the garden and the sunny site in an E–W oriented street in the southern part of the studied area. Besides the local weather conditions, particularly the low wind speed, the sun exposure and the urban geometry are the potential factors that explain these differences. The cooling effect of green areas on the surrounding environment can be enhanced by additional measures related to the urban features of each city."
   },
   {
@@ -262,10 +259,7 @@
    "sdDatePublished": "2026-11-03T12:53:54.050903+00:00",
    "dateCreated": "2026-11-03T12:53:54.050903+00:00",
    "dateModified": "2026-11-03T12:53:54.050903+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAwX-5-byPya3YnrbX4V9aWc5ahpWpaRTEXgghwxhc9zg",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/9f6e746f-5518-413f-a7f1-374d217653a8/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAre6fcQ_ZGU8HzPRjorsK_ifLvsxtoUDB2myFys_G0cc",
@@ -289,10 +283,7 @@
    "sdDatePublished": "2026-11-03T12:53:54.995769+00:00",
    "dateCreated": "2026-11-03T12:53:54.995769+00:00",
    "dateModified": "2026-11-03T12:53:54.995769+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAre6fcQ_ZGU8HzPRjorsK_ifLvsxtoUDB2myFys_G0cc",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/46a972bc-ec42-4c9c-afd3-beb071c31dea/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RABQ42OZUxISsGr052b1H8UQi2ny118B3yPBX7gQdpGxw",
@@ -316,10 +307,7 @@
    "sdDatePublished": "2026-11-03T12:53:55.820712+00:00",
    "dateCreated": "2026-11-03T12:53:55.820712+00:00",
    "dateModified": "2026-11-03T12:53:55.820712+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RABQ42OZUxISsGr052b1H8UQi2ny118B3yPBX7gQdpGxw",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/9be7ceac-2bb7-4403-a25c-1e8321173ed0/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95/spatial/9",
@@ -378,7 +366,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "cooling effect result, weather parameter, global warming, air humidity, Celtis australis, University of Lisbon, Taxodium mucronatum, plant community, RH measurement device, Pet pci, PCI value, park cool island, values of RH, weather conditions, the mean radiative temperature, daytime PCI, cooling effect, characteristics of the green space, values of the PCI, differences in the method, spaces in Florence"
+   "https://schema.org/keywords": "cooling effect result, weather parameter, global warming, air humidity, Celtis australis, University of Lisbon, Taxodium mucronatum, plant community, RH measurement device, Pet pci, PCI value, park cool island, values of RH, weather conditions, the mean radiative temperature, daytime PCI, cooling effect, characteristics of the green space, values of the PCI, differences in the method, spaces in Florence",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95/spatial/12",
@@ -461,147 +452,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f8d3fa69-2658-452d-9f22-f56a5aef52e7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7ffd4efb-1255-4fd5-b441-8a708a95abf3",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d322943f-abb9-47fb-87dd-98fe44767de9"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ff6e2f90-2e39-413f-9a2d-efa3983dedc7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2f8b325d-11b7-4687-bf9f-4fbdb240c6ca",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f8d3fa69-2658-452d-9f22-f56a5aef52e7"
-   },
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7db0d165-ff84-4035-b93c-18dfcb2efbfa",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5af7622f-0e91-4138-aefa-b96905244ca9"
-   },
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e4c6b3e2-a3d8-4fe5-a8fe-e64890546f37",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/648b3177-b546-45e7-a9e4-622593b32236"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/00ca0b95-4d08-4efc-ba1e-fcfcf268e609",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4824920d-80d8-48c5-9130-0d09cb810a29",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ff6e2f90-2e39-413f-9a2d-efa3983dedc7"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7d7dbd3e-542d-4f6e-91b6-6efb979eeac8",
-   "name": "Methodology",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5b4a9224-e488-4cef-a6d8-3b44c94d9fc2"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/70195bf1-9023-4995-8490-9891b52eda33",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6b6eba63-9c2b-42ce-b0f5-cae530ee2a60"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5b4a9224-e488-4cef-a6d8-3b44c94d9fc2",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bf7d3db6-41f6-4f6e-8aff-2ff50450c6d5",
+   "@id": "https://w3id.org/ro-id/enrichment/864032c2-388b-4e71-a9ef-c35a0a72afa5",
    "name": "Geographical Scope",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/63c20930-371a-41fd-b191-836c5588a374"
+    "@id": "https://w3id.org/ro-id/enrichment/d7692a2f-205e-4932-9d6f-d061a738c849"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/648b3177-b546-45e7-a9e4-622593b32236",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/afef86be-b32b-43ec-8d9e-f2efd7b7b916",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/91c56842-828f-43b8-b729-6de6f6f61ba9"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/88cd6bcf-1a92-4253-a588-b331bb6961f0",
+   "@id": "https://w3id.org/ro-id/enrichment/a31be1c7-79c6-4796-b04e-da8194d8ee7e",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0776ca5f-093e-47d6-b893-4b02d7310fc3"
+    "@id": "https://w3id.org/ro-id/enrichment/9e153a1e-5351-445d-bff0-71379ceb00b1"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Stakeholders"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5af7622f-0e91-4138-aefa-b96905244ca9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6b6eba63-9c2b-42ce-b0f5-cae530ee2a60",
+   "@id": "https://w3id.org/ro-id/enrichment/a0b1a92a-8c25-4de6-8ea2-5d96fe501ecf",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0776ca5f-093e-47d6-b893-4b02d7310fc3",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2a68ccfe-9463-49e4-b4bb-88c08f92a5f8",
+   "@id": "https://w3id.org/ro-id/enrichment/9b7ba239-d414-4c3f-b3de-2382cf1dbe2b",
    "name": "Climate-ADAPT Adaptation Sectors",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/00ca0b95-4d08-4efc-ba1e-fcfcf268e609"
+    "@id": "https://w3id.org/ro-id/enrichment/7b4aa0af-3bb9-4b05-96b1-7a83183a55ec"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4ae59312-4542-4e83-9553-93dd731f37f8",
+   "@id": "https://w3id.org/ro-id/enrichment/fcfb25af-860c-400b-9ceb-18f2fbd54e43",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0e775ac5-0899-4868-abc6-70d607cbfc30"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d322943f-abb9-47fb-87dd-98fe44767de9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/63c20930-371a-41fd-b191-836c5588a374",
+   "@id": "https://w3id.org/ro-id/enrichment/9e153a1e-5351-445d-bff0-71379ceb00b1",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f10fac31-ea6d-4b5c-b50b-9d60a1661e10",
+   "@id": "https://w3id.org/ro-id/enrichment/673940f8-4762-4570-9466-3c1ec718fecc",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0e775ac5-0899-4868-abc6-70d607cbfc30",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/56ca7525-712f-424b-bca2-5f026e511d91",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1dfdd0da-051a-4803-b9b1-5ee066c4db3d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4ae59312-4542-4e83-9553-93dd731f37f8"
+    "@id": "https://w3id.org/ro-id/enrichment/9355ccd1-dac4-408c-98d4-5dd07877202c"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6f7ff75d-9c34-4670-a5d7-48c6ac236b62",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/3b0eaf2c-7972-442c-9b7a-bcbd4be292a1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9092fee1-3038-400f-b483-fa9f2e0d7eca",
+   "name": "Policy Scale",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a0b1a92a-8c25-4de6-8ea2-5d96fe501ecf"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa72f882-824a-4c4f-ba84-2c78929af6fe",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/56ca7525-712f-424b-bca2-5f026e511d91"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d7692a2f-205e-4932-9d6f-d061a738c849",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bf60ada8-a681-433c-b581-b31576f174bf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a4610a26-84af-466e-b835-acf7a3d61671"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/42b390d6-0934-4cb8-b861-7a86af003f76",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/673940f8-4762-4570-9466-3c1ec718fecc"
+   },
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4610a26-84af-466e-b835-acf7a3d61671",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b0eaf2c-7972-442c-9b7a-bcbd4be292a1",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9355ccd1-dac4-408c-98d4-5dd07877202c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/91c56842-828f-43b8-b729-6de6f6f61ba9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b4aa0af-3bb9-4b05-96b1-7a83183a55ec",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

@@ -150,29 +150,21 @@
    ],
    "contentLocation": [
     {
-     "@id": "#393cb2d0-b082-4c15-875b-d37288736c7d",
-     "identifier": "393cb2d0-b082-4c15-875b-d37288736c7d",
+     "@id": "#753bc87f-6aa5-4803-9af5-db76edbafb36",
+     "identifier": "753bc87f-6aa5-4803-9af5-db76edbafb36",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#ef99a673-3f17-44db-9aa7-25fb3c39aa01"
+      "@id": "#a66b537e-0526-4c50-98b3-828e6cf2ff6b"
      },
      "name": "POLYGON ((-10.054689645767214 36.4707705559928, -10.054689645767214 42.33255948671685, -6.468750536441804 42.33255948671685, -6.468750536441804 36.4707705559928, -10.054689645767214 36.4707705559928))"
     }
    ],
-   "funder": [
-    {
-     "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
-    },
-    {
-     "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
-    }
-   ],
    "funding": [
     {
-     "@id": "https://ror.org/00k4n6c32::101188256"
+     "@id": "http://w3id.org/ro-id/rohub/model#funding/e0739244-137e-4b2d-b03d-ca35eb27ce92"
     },
     {
-     "@id": "https://ror.org/00k4n6c32::101188256"
+     "@id": "http://w3id.org/ro-id/rohub/model#funding/d32bfd81-8d86-4185-b410-3521fbf349b6"
     }
    ],
    "about": [
@@ -242,10 +234,10 @@
    ],
    "http://w3id.org/ro-id/rohub/model#community": [
     {
-     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     },
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
@@ -399,37 +391,36 @@
    ]
   },
   {
-   "@id": "#ef99a673-3f17-44db-9aa7-25fb3c39aa01",
+   "@id": "#a66b537e-0526-4c50-98b3-828e6cf2ff6b",
    "@type": "http://schema.org/GeoShape",
    "polygon": "-10.054689645767214 36.4707705559928, -10.054689645767214 42.33255948671685, -6.468750536441804 42.33255948671685, -6.468750536441804 36.4707705559928, -10.054689645767214 36.4707705559928",
    "name": "POLYGON ((-10.054689645767214 36.4707705559928, -10.054689645767214 42.33255948671685, -6.468750536441804 42.33255948671685, -6.468750536441804 36.4707705559928, -10.054689645767214 36.4707705559928))"
   },
   {
-   "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99",
-   "@type": "http://schema.org/Organization",
-   "bibo:doi": "00k4n6c32",
-   "name": "European Commission"
+   "@id": "http://w3id.org/ro-id/rohub/model#funding/e0739244-137e-4b2d-b03d-ca35eb27ce92",
+   "http://schema.org/funder": {
+    "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
+   },
+   "http://w3id.org/ro-id/rohub/model#Funder": {
+    "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
+   },
+   "@type": "http://schema.org/Grant",
+   "title": "FAIR to Adapt to Climate Change",
+   "identifier": "00k4n6c32::101188256",
+   "name": "FAIR to Adapt to Climate Change"
   },
   {
-   "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03",
-   "@type": "http://schema.org/Organization",
-   "name": "European Commission",
-   "bibo:doi": "00k4n6c32"
-  },
-  {
-   "@id": "https://ror.org/00k4n6c32::101188256",
-   "http://schema.org/funder": [
-    {
-     "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
-    },
-    {
-     "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
-    }
-   ],
+   "@id": "http://w3id.org/ro-id/rohub/model#funding/d32bfd81-8d86-4185-b410-3521fbf349b6",
+   "http://schema.org/funder": {
+    "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
+   },
    "identifier": "00k4n6c32::101188256",
    "@type": "http://schema.org/Grant",
    "name": "FAIR to Adapt to Climate Change",
-   "title": "FAIR to Adapt to Climate Change"
+   "title": "FAIR to Adapt to Climate Change",
+   "http://w3id.org/ro-id/rohub/model#Funder": {
+    "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
+   }
   },
   {
    "@id": "http://eurovoc.europa.eu/685",
@@ -608,10 +599,7 @@
    "sdDatePublished": "2025-06-26T14:25:46.333169+00:00",
    "dateCreated": "2025-06-26T14:25:46.333169+00:00",
    "dateModified": "2025-06-26T14:25:46.333169+00:00",
-   "contentUrl": "https://ulisboa-my.sharepoint.com/:x:/r/personal/tcapela_fc_ul_pt/Documents/1.ClimRisk_CE3C_PROJ_Ongoing/FAIR2ADAPT_2025_27/2.%20WP6/CS4-NatHub/F2A_WP6_CS4_Catalogue_v2.xlsx?d=wa3d0b77e344340f3acfb4f42af875fcd&csf=1&web=1&e=Ktoujh",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/a4fdb0d3-f59a-461c-b792-4555e5fa5807/download/",
    "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "description": "Catalogue of resources and services to be FAIRified and added to the Portuguese National Adaptation Hub"
   },
@@ -650,10 +638,7 @@
    "sdDatePublished": "2025-06-26T14:31:06.911903+00:00",
    "dateCreated": "2025-06-26T14:31:06.911903+00:00",
    "dateModified": "2025-06-26T14:31:06.911903+00:00",
-   "contentUrl": "https://ulisboa-my.sharepoint.com/:x:/r/personal/tcapela_fc_ul_pt/Documents/1.ClimRisk_CE3C_PROJ_Ongoing/FAIR2ADAPT_2025_27/2.%20WP6/CS4-NatHub/systematic%20review/Records%20to%20screen%20V2%2016.05.xlsx?d=w6654b3283d3d42f0b51e950e4de104dd&csf=1&web=1&e=BoRFdA",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/5a6c59aa-9e00-48f8-8db6-ccf147d3fbf2/download/",
    "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "description": "Data records from the systematic literature review for the Portuguese National Adaptation Hub. It contains a list of peer-reviewed publications and metadata for each."
   },
@@ -693,9 +678,6 @@
    "dateCreated": "2025-06-26T14:33:33.105255+00:00",
    "dateModified": "2025-06-26T14:33:33.105255+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/5912d39e-398a-4a58-b5d9-1feadeae9aa4/download/",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "contentSize": 398943,
    "encodingFormat": "image/png"
   },
@@ -734,7 +716,7 @@
    "sdDatePublished": "2025-06-27T10:48:52.890175+00:00",
    "dateCreated": "2025-06-27T10:48:52.890175+00:00",
    "dateModified": "2025-06-27T10:48:52.890175+00:00",
-   "contentUrl": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a",
+   "contentUrl": "https://api.rohub.org/api/resources/21cf9ca9-6ab0-44a9-bcfd-cd862b77c592/download/",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
    },
@@ -775,7 +757,7 @@
    "sdDatePublished": "2025-06-30T20:03:25.309293+00:00",
    "dateCreated": "2025-06-30T20:03:25.309293+00:00",
    "dateModified": "2025-06-30T20:03:25.309293+00:00",
-   "contentUrl": "https://w3id.org/np/RAKd4AuA3eWKX-NzEj5nVRJCYD088zZx0oxz92BrdZHSA",
+   "contentUrl": "https://api.rohub.org/api/resources/bf810039-2084-44ac-a78e-5b65f17dcb57/download/",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
    },
@@ -860,6 +842,18 @@
    "https://w3id.org/dingo#orcid": "0000-0002-8796-5993",
    "email": "tcapela@fc.ul.pt",
    "name": "Tiago Capela Lourenço"
+  },
+  {
+   "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03",
+   "@type": "http://schema.org/Organization",
+   "name": "European Commission",
+   "bibo:doi": "00k4n6c32"
+  },
+  {
+   "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99",
+   "@type": "http://schema.org/Organization",
+   "bibo:doi": "00k4n6c32",
+   "name": "European Commission"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/f8b0ef85-1297-4843-b9fb-a59c74f4b748",

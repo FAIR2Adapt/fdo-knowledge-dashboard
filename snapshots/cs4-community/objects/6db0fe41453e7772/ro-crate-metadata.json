@@ -102,11 +102,11 @@
    ],
    "datePublished": "2026-06-17T19:20:46.069415+00:00",
    "dateCreated": "2026-06-17T19:20:46.069415+00:00",
-   "dateModified": "2026-12-10 16:01:57.781550+00:00",
+   "dateModified": "2026-12-11 09:01:22.704292+00:00",
    "contributor": [],
    "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
    "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change.",
-   "contentSize": 12060,
+   "contentSize": 12076,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/6405c83b-7866-4d9e-b5bf-80bd94d20086/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086.",
@@ -124,41 +124,43 @@
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/product/1"
    },
-   "https://w3id.org/ro/terms/earth-science#template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
+    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/32754597-7afc-46ec-bc0e-696055736d0a"
+     "@id": "https://w3id.org/ro-id/enrichment/0aa85cb3-3674-4269-a14a-9cba39dce363"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3a2ea81a-f826-47c9-863f-b74a2f05757e"
+     "@id": "https://w3id.org/ro-id/enrichment/10f6f0e6-dcb3-41bb-9f57-609df2e3ee04"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/43b4c500-9588-48c8-bc7e-36911ef3c628"
+     "@id": "https://w3id.org/ro-id/enrichment/1a54241a-ffe1-44f5-b7f6-57e5407c8579"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5d802cb6-9bad-4f0b-86b0-9eb9aa8c3c45"
+     "@id": "https://w3id.org/ro-id/enrichment/2cbe09b7-6dde-4c1b-bfd4-4cd9f43f9b50"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/614e1de0-f5bf-4fa6-9180-452bfefb100e"
+     "@id": "https://w3id.org/ro-id/enrichment/3707ed2d-8147-45bd-984b-85850fc5920b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/706b8d3b-a1c9-4d0d-b148-10c5e522040e"
+     "@id": "https://w3id.org/ro-id/enrichment/49354ace-97eb-4671-bd33-1f2e4208e890"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7b8625c5-9487-47e4-81b8-214a31d2abed"
+     "@id": "https://w3id.org/ro-id/enrichment/89a3fa78-0dd8-46a1-8629-13ae529733f0"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/88add054-9899-4b4a-a8ab-a3b9f7b1bcce"
+     "@id": "https://w3id.org/ro-id/enrichment/9764ad0f-0934-4d32-b20a-0fe284e8287c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/90d3af14-c54d-48bd-a848-51e4a73a9467"
+     "@id": "https://w3id.org/ro-id/enrichment/a85b870a-a56b-43eb-bb62-f94bffb67f9c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b439947e-8a32-417b-8f19-53b62bb757f9"
+     "@id": "https://w3id.org/ro-id/enrichment/b06cb105-4179-479a-804a-22298de84a50"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f9a237b7-fe8d-40f4-b5c5-8734e4adde4e"
+     "@id": "https://w3id.org/ro-id/enrichment/da3be907-a381-49af-ae90-44215c350bf0"
     }
    ]
   },
@@ -206,10 +208,7 @@
    "sdDatePublished": "2026-06-17T19:20:49.870441+00:00",
    "dateCreated": "2026-06-17T19:20:49.870441+00:00",
    "dateModified": "2026-06-17T19:20:49.870441+00:00",
-   "contentUrl": "https://doi.org/ https://doi.org/10.3390/app11052427",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/f664b6a5-083b-4cea-8e89-bea92151bd5e/download/",
    "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change."
   },
   {
@@ -250,7 +249,10 @@
     }
    ],
    "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board"
+   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/5",
@@ -293,147 +295,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7b8625c5-9487-47e4-81b8-214a31d2abed",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/9764ad0f-0934-4d32-b20a-0fe284e8287c",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3d96a707-4ba4-49d1-b691-f3cf2ccf2d64"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/614e1de0-f5bf-4fa6-9180-452bfefb100e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/38cd19af-2d4b-470c-93d0-4062ec0127b4"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/88add054-9899-4b4a-a8ab-a3b9f7b1bcce",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4532b4ad-08ba-454f-8db9-2ed11ef27f4e"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/706b8d3b-a1c9-4d0d-b148-10c5e522040e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d60687fe-c973-4c8a-8758-2f87f42a2560"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f9a237b7-fe8d-40f4-b5c5-8734e4adde4e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/88d86d3a-ea00-4e6b-8720-246ce1752301"
-   },
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/88d86d3a-ea00-4e6b-8720-246ce1752301",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3d96a707-4ba4-49d1-b691-f3cf2ccf2d64",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/16358e98-5f4c-471c-a09d-24af1557707e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5d802cb6-9bad-4f0b-86b0-9eb9aa8c3c45",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/16358e98-5f4c-471c-a09d-24af1557707e"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/917fef6e-df53-4d29-bf62-7177da9dd81f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/21c8adae-8a89-40e0-932f-864befc33feb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/32754597-7afc-46ec-bc0e-696055736d0a",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/23e49543-45b3-4ab7-a4c2-3c6d17cc8af4"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4532b4ad-08ba-454f-8db9-2ed11ef27f4e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d60687fe-c973-4c8a-8758-2f87f42a2560",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/38cd19af-2d4b-470c-93d0-4062ec0127b4",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/23e49543-45b3-4ab7-a4c2-3c6d17cc8af4",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/25acadab-51e8-4c28-b703-35850028ac09",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b439947e-8a32-417b-8f19-53b62bb757f9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/917fef6e-df53-4d29-bf62-7177da9dd81f"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/90d3af14-c54d-48bd-a848-51e4a73a9467",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/25acadab-51e8-4c28-b703-35850028ac09"
+    "@id": "https://w3id.org/ro-id/enrichment/711a3fe4-a6d5-49ae-b9f9-56758d753ce9"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "IPCC"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/43b4c500-9588-48c8-bc7e-36911ef3c628",
+   "@id": "https://w3id.org/ro-id/enrichment/49354ace-97eb-4671-bd33-1f2e4208e890",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/21c8adae-8a89-40e0-932f-864befc33feb"
+    "@id": "https://w3id.org/ro-id/enrichment/346aa422-9480-402e-8b34-471d786bd964"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
+   "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8ee38604-634d-4bc4-8792-5a2647472996",
+   "@id": "https://w3id.org/ro-id/enrichment/10f6f0e6-dcb3-41bb-9f57-609df2e3ee04",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d453c2c5-62ae-4293-996b-bb232ba19c95"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1a54241a-ffe1-44f5-b7f6-57e5407c8579",
+   "name": "Key Type Measures",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/47790197-32eb-4f6e-a2af-b8672fe9a9cd"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a85b870a-a56b-43eb-bb62-f94bffb67f9c",
+   "name": "Climate Hazard",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/97d1de5f-ca77-41e0-8452-9604da39e63b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/89a3fa78-0dd8-46a1-8629-13ae529733f0",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d995462b-9d8d-4474-99b1-7989d537a024"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d995462b-9d8d-4474-99b1-7989d537a024",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3a2ea81a-f826-47c9-863f-b74a2f05757e",
+   "@id": "https://w3id.org/ro-id/enrichment/3707ed2d-8147-45bd-984b-85850fc5920b",
    "name": "Funding",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8ee38604-634d-4bc4-8792-5a2647472996"
+    "@id": "https://w3id.org/ro-id/enrichment/33e0bdd0-ae91-4069-ac2a-ae6e4bbe41bd"
    }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/df4b4ae4-db6d-4dac-820d-506cb2455e99",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0aa85cb3-3674-4269-a14a-9cba39dce363",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/df4b4ae4-db6d-4dac-820d-506cb2455e99"
+   },
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/346aa422-9480-402e-8b34-471d786bd964",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97d1de5f-ca77-41e0-8452-9604da39e63b",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b06cb105-4179-479a-804a-22298de84a50",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8e3a7578-ab65-4606-9713-b6a781dee807"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2cbe09b7-6dde-4c1b-bfd4-4cd9f43f9b50",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/dc52c062-b2c6-415f-afa7-81615d819103"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d453c2c5-62ae-4293-996b-bb232ba19c95",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/33e0bdd0-ae91-4069-ac2a-ae6e4bbe41bd",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/da3be907-a381-49af-ae90-44215c350bf0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ceb95ac3-a487-40b0-be58-acc0b0f3bba3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dc52c062-b2c6-415f-afa7-81615d819103",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/711a3fe4-a6d5-49ae-b9f9-56758d753ce9",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ceb95ac3-a487-40b0-be58-acc0b0f3bba3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47790197-32eb-4f6e-a2af-b8672fe9a9cd",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e3a7578-ab65-4606-9713-b6a781dee807",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

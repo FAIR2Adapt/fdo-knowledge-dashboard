@@ -106,11 +106,11 @@
    ],
    "datePublished": "2026-11-02T16:27:52.565050+00:00",
    "dateCreated": "2026-11-02T16:27:52.565050+00:00",
-   "dateModified": "2026-12-10 16:01:30.943000+00:00",
+   "dateModified": "2026-12-11 09:01:01.031248+00:00",
    "contributor": [],
    "name": "Impacts of policy on urban energy metabolism at tackling climate change: The case of Lisbon",
    "description": "Urbanisation and the associated growing climate change burdens pose risks to urban and global climate resilience. Urban greenhouse gas emissions fluctuate over time in response to energy demand, which is influenced by government programmes, economic activity, and demographics. In this research, we investigate the influence of policy on urban energy demand and its consequences on mitigating climate change impacts. Using a case study of Lisbon, Portugal from 2008 to 2016, we illustrate a combined use of an urban energy metabolism assessment coupled with a logarithmic mean Divisia index to isolate the changes in energy-related carbon emissions associated with policy changes. We then link these energy flows to life cycle emissions factors to build a multi-level assessment between local and non-local global warming potential. We find that in 2016 Lisbon’s energy flows generated more than 2 Mt of CO2-equivalent emissions over their life cycles, 48% of which were direct emissions within the city. This corresponds to a decrease of around 37% in greenhouse gas emissions from 2008. Additionally, we estimate the potential of Lisbon’s urban forests to sequester these emissions to understand the potential for climate change mitigation. Results show that Lisbon’s urban forest can meet less than 1% of the emissions throughout the assessment period. We discuss the changes, concluding that urban forests are insufficient in size to meet the sequestration demands of the urban energy metabolism, and therefore the focus must be more attuned to reducing fossil fuel use in the urban trade and transport activities.",
-   "contentSize": 13981,
+   "contentSize": 14053,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/08b4c906-02d4-4fb6-876a-7b18b1205d7b/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Impacts of policy on urban energy metabolism at tackling climate change: The case of Lisbon.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/08b4c906-02d4-4fb6-876a-7b18b1205d7b.",
@@ -131,37 +131,37 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1c4401a4-d6f2-40aa-9fd7-a63d5c34b28e"
+     "@id": "https://w3id.org/ro-id/enrichment/05c0a238-f000-4cf6-9afa-0eb6aad44616"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/23eb0257-2c86-47b2-a487-b47783c52540"
+     "@id": "https://w3id.org/ro-id/enrichment/29caa3e8-c9e5-429a-ac50-cfdbdab18702"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2bf7b916-06ea-4482-9977-9047234f557e"
+     "@id": "https://w3id.org/ro-id/enrichment/2ebfc80c-3786-4840-b3a2-37939a39f733"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/453edfd5-cd2d-4e0c-aded-819963a13259"
+     "@id": "https://w3id.org/ro-id/enrichment/58aab620-d534-41d1-8bf6-38f259619158"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/72a4f888-a01a-4a5b-9fc5-fb4f06d9f47f"
+     "@id": "https://w3id.org/ro-id/enrichment/6660b828-b14c-4ab8-90fb-e56f0b3f0a4f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/78a26b67-ed8e-4328-ad42-7010c18ad0af"
+     "@id": "https://w3id.org/ro-id/enrichment/804760d8-c75f-4fd7-af5a-03dd498a0409"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/86d2fddf-1dec-4abb-aac0-e1467e380ddb"
+     "@id": "https://w3id.org/ro-id/enrichment/b9e31635-7f82-4cb3-9816-97640ae96765"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ba014268-8c59-4f4f-80cc-526312448e43"
+     "@id": "https://w3id.org/ro-id/enrichment/c2a9f74c-e15b-49f7-92b2-2bb3861e08eb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c3a1b63f-f59c-4805-aaa1-6ef716170fb5"
+     "@id": "https://w3id.org/ro-id/enrichment/c5860182-305e-463c-a831-16074acb63dc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ce624ed2-88a8-4d63-a8b5-2e9addf8db83"
+     "@id": "https://w3id.org/ro-id/enrichment/ccf74ad1-0ee3-4ffa-b05d-6c9e179fa65f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ed1c3e13-4ed8-4f4e-9b49-639074a53e21"
+     "@id": "https://w3id.org/ro-id/enrichment/e68ce9bd-0b7e-4445-84cc-b9f89e244225"
     }
    ]
   },
@@ -201,10 +201,7 @@
    "sdDatePublished": "2026-11-02T16:27:56.999656+00:00",
    "dateCreated": "2026-11-02T16:27:56.999656+00:00",
    "dateModified": "2026-11-02T16:27:56.999656+00:00",
-   "contentUrl": "https://doi.org/10.1016/j.jclepro.2020.123510",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
+   "contentUrl": "https://api.rohub.org/api/resources/1a24684b-fde2-489e-a590-e6060ba05202/download/",
    "description": "Urbanisation and the associated growing climate change burdens pose risks to urban and global climate resilience. Urban greenhouse gas emissions fluctuate over time in response to energy demand, which is influenced by government programmes, economic activity, and demographics. In this research, we investigate the influence of policy on urban energy demand and its consequences on mitigating climate change impacts. Using a case study of Lisbon, Portugal from 2008 to 2016, we illustrate a combined use of an urban energy metabolism assessment coupled with a logarithmic mean Divisia index to isolate the changes in energy-related carbon emissions associated with policy changes. We then link these energy flows to life cycle emissions factors to build a multi-level assessment between local and non-local global warming potential. We find that in 2016 Lisbon’s energy flows generated more than 2 Mt of CO2-equivalent emissions over their life cycles, 48% of which were direct emissions within the city. This corresponds to a decrease of around 37% in greenhouse gas emissions from 2008. Additionally, we estimate the potential of Lisbon’s urban forests to sequester these emissions to understand the potential for climate change mitigation. Results show that Lisbon’s urban forest can meet less than 1% of the emissions throughout the assessment period. We discuss the changes, concluding that urban forests are insufficient in size to meet the sequestration demands of the urban energy metabolism, and therefore the focus must be more attuned to reducing fossil fuel use in the urban trade and transport activities."
   },
   {
@@ -261,10 +258,7 @@
    "sdDatePublished": "2026-11-02T16:27:59.162163+00:00",
    "dateCreated": "2026-11-02T16:27:59.162163+00:00",
    "dateModified": "2026-11-02T16:27:59.162163+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAznZW33xD_UVCud4xSX9PwXfPr5sueH_IxOlx2YA5f-M",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/a2557382-b162-455a-9a47-1aaa82f124ce/download/"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAX-Uk79FhCuwacoDVVIXXNCVO_yZJhcbP54E-ca0y4zA",
@@ -288,10 +282,7 @@
    "sdDatePublished": "2026-11-02T16:27:59.978175+00:00",
    "dateCreated": "2026-11-02T16:27:59.978175+00:00",
    "dateModified": "2026-11-02T16:27:59.978175+00:00",
-   "contentUrl": "https://w3id.org/sciencelive/np/RAX-Uk79FhCuwacoDVVIXXNCVO_yZJhcbP54E-ca0y4zA",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   }
+   "contentUrl": "https://api.rohub.org/api/resources/8fcba60b-6ece-4e1f-ad2d-245971371a52/download/"
   },
   {
    "@id": "https://w3id.org/ro-id/08b4c906-02d4-4fb6-876a-7b18b1205d7b/spatial/12",
@@ -342,6 +333,9 @@
     }
    ],
    "@type": "https://schema.org/Product",
+   "https://schema.org/license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   },
    "https://schema.org/keywords": "life cycle emissions factor, government policy instrument, net greenhouse gas emissions, policy intervention, metabolism GHG, Lmdi method, energy flow, GHGS of a city, time-series energy data, energy flow data, LMDI method, GHG removal, GHGS e, energy carrier, climate regulation, LMDI calculation, LMDI decomposition, electricity production, unit process kerosene, GHG emission factor, unit process liquefied petroleum gas, carbon footprint value, d carbon footprint, grid mixture, sum of the greenhouse gases, sequestration data, service station, natural gas"
   },
   {
@@ -433,147 +427,147 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/14f7cb3d-ead2-4911-a658-b0c56d568c8f",
+   "@id": "https://w3id.org/ro-id/enrichment/d4c5a3c1-d43f-462a-bf61-ed2f1848f160",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/453edfd5-cd2d-4e0c-aded-819963a13259",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5badeb83-0d7c-4869-a446-2ae51bfc997f"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d7ac6e1a-08e0-4ada-a650-5b2c8c913282",
+   "@id": "https://w3id.org/ro-id/enrichment/02cd50bf-3e7c-436f-873c-f332ce80b56b",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/86d2fddf-1dec-4abb-aac0-e1467e380ddb",
-   "name": "IPCC",
+   "@id": "https://w3id.org/ro-id/enrichment/2ebfc80c-3786-4840-b3a2-37939a39f733",
+   "name": "Geographical Scope",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d7ac6e1a-08e0-4ada-a650-5b2c8c913282"
+    "@id": "https://w3id.org/ro-id/enrichment/d4c5a3c1-d43f-462a-bf61-ed2f1848f160"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2bf7b916-06ea-4482-9977-9047234f557e",
-   "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/29caa3e8-c9e5-429a-ac50-cfdbdab18702",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d20104e0-c7a9-4ca2-9935-2863fa4a7c8d"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/36295a4a-aa17-4f4b-82be-5b3a24e6d6d9",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1c4401a4-d6f2-40aa-9fd7-a63d5c34b28e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/14f7cb3d-ead2-4911-a658-b0c56d568c8f"
+    "@id": "https://w3id.org/ro-id/enrichment/56f9de00-046c-4a49-93c8-039c1a3597f2"
    },
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/78a26b67-ed8e-4328-ad42-7010c18ad0af",
-   "name": "Climate-ADAPT Adaptation Sectors",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8cab4485-9661-4956-8e60-017428093018"
-   }
+   "name": "IPCC"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/23eb0257-2c86-47b2-a487-b47783c52540",
-   "name": "Funding",
+   "@id": "https://w3id.org/ro-id/enrichment/e68ce9bd-0b7e-4445-84cc-b9f89e244225",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/acd78907-3ccd-4492-8a9f-b77a9ed08c31"
+   },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f5491e39-fe86-4827-a27b-73e5a6bab22f"
-   }
+   "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d20104e0-c7a9-4ca2-9935-2863fa4a7c8d",
+   "@id": "https://w3id.org/ro-id/enrichment/b9e31635-7f82-4cb3-9816-97640ae96765",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ebd4d9ab-c3d4-45a7-9bc3-85965fd9a0e9"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/56f9de00-046c-4a49-93c8-039c1a3597f2",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8cab4485-9661-4956-8e60-017428093018",
+   "@id": "https://w3id.org/ro-id/enrichment/acd78907-3ccd-4492-8a9f-b77a9ed08c31",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6660b828-b14c-4ab8-90fb-e56f0b3f0a4f",
+   "name": "User Needs (RAST)",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5c305e55-592d-424a-ad7b-c35cc0d1ffca"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c2a9f74c-e15b-49f7-92b2-2bb3861e08eb",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f8bf9109-03c7-43e6-ae86-138908f54ed2"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccf74ad1-0ee3-4ffa-b05d-6c9e179fa65f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/485d5228-f8c6-4063-84fb-aba9c931527c"
+   },
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/58aab620-d534-41d1-8bf6-38f259619158",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/40595169-5755-4972-be0a-c9bd9d92ef9b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bd3d6e2a-8192-46c9-8114-4769174e20c7",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c5860182-305e-463c-a831-16074acb63dc",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bd3d6e2a-8192-46c9-8114-4769174e20c7"
+   },
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/40595169-5755-4972-be0a-c9bd9d92ef9b",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c3a1b63f-f59c-4805-aaa1-6ef716170fb5",
+   "@id": "https://w3id.org/ro-id/enrichment/485d5228-f8c6-4063-84fb-aba9c931527c",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/05c0a238-f000-4cf6-9afa-0eb6aad44616",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/36295a4a-aa17-4f4b-82be-5b3a24e6d6d9"
+    "@id": "https://w3id.org/ro-id/enrichment/02cd50bf-3e7c-436f-873c-f332ce80b56b"
    },
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Policy Scale"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/df1cebed-5e25-43ed-bac3-aac899f0777a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f5491e39-fe86-4827-a27b-73e5a6bab22f",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ce624ed2-88a8-4d63-a8b5-2e9addf8db83",
-   "name": "Key Type Measures",
+   "@id": "https://w3id.org/ro-id/enrichment/804760d8-c75f-4fd7-af5a-03dd498a0409",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/52a0d365-9531-44c8-bf48-2ea923dcfb18"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/72a4f888-a01a-4a5b-9fc5-fb4f06d9f47f",
-   "name": "Climate Hazard",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0e43b16a-8d21-49df-b5dc-71c1af19fcd9"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ed1c3e13-4ed8-4f4e-9b49-639074a53e21",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/df1cebed-5e25-43ed-bac3-aac899f0777a"
+    "@id": "https://w3id.org/ro-id/enrichment/26c113bd-ba66-4645-b5fb-2936058e28f8"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Methodology"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5badeb83-0d7c-4869-a446-2ae51bfc997f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f0ee1644-98c1-419b-ab2f-cfeb0de5ec3e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0e43b16a-8d21-49df-b5dc-71c1af19fcd9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/52a0d365-9531-44c8-bf48-2ea923dcfb18",
+   "@id": "https://w3id.org/ro-id/enrichment/ebd4d9ab-c3d4-45a7-9bc3-85965fd9a0e9",
    "name": "none",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ba014268-8c59-4f4f-80cc-526312448e43",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f0ee1644-98c1-419b-ab2f-cfeb0de5ec3e"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/26c113bd-ba66-4645-b5fb-2936058e28f8",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f8bf9109-03c7-43e6-ae86-138908f54ed2",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c305e55-592d-424a-ad7b-c35cc0d1ffca",
+   "name": "none",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",

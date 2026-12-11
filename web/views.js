@@ -568,15 +568,19 @@ function productHtml(d) {
 }
 
 // A DOI or a nanopublication identifier is a reference to another record, not a file of this one.
-const isReference = (f) => isDoi(f.url) || /^https:\/\/w3id\.org\/sciencelive\/np\//i.test(String(f.url || ""));
+// ROHub puts the identifier in the part's @id (path) and a download link in contentUrl (url); either may carry it.
+const isNanopubId = (u) => /^https:\/\/w3id\.org\/sciencelive\/np\//i.test(String(u || ""));
+const referenceIri = (f) => [f.path, f.url].find((u) => isDoi(u) || isNanopubId(u));
+const isReference = (f) => Boolean(referenceIri(f));
 const sameIri = (a, b) => String(a || "").replace(/\/+$/, "") === String(b || "").replace(/\/+$/, "");
-const referenceLi = (f, claimed) => `<li>${f.name ? `${esc(f.name)}<br>` : ""}${link(f.url)}${isDoi(f.url) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`;
+const referenceLi = (f, claimed) => { const iri = referenceIri(f);
+  return `<li>${f.name ? `${esc(f.name)}<br>` : ""}${link(iri)}${isDoi(iri) ? ` <span class="meta">DOI</span>` : ` <span class="meta">nanopublication</span>`}${claimed ? ` <span class="meta">(shown above as a claim)</span>` : ""}</li>`; };
 
 function productsHtml(rec) {
   const inProducts = new Set(rec.datasets.flatMap((d) => d.files.map((f) => f.path)));
   const other = rec.files.filter((f) => !inProducts.has(f.path));
   const references = other.filter(isReference), files = other.filter((f) => !isReference(f));
-  const claimed = (f) => rec.claims.some((c) => sameIri(c.asserted_in?.pid, f.url));
+  const claimed = (f) => rec.claims.some((c) => sameIri(c.asserted_in?.pid, f.url) || sameIri(c.asserted_in?.pid, f.path));
   if (!rec.datasets.length && !other.length) return "";
   return `${references.length ? `<section class="box references"><h2>References <span class="count">(${references.length})</span></h2><p class="note">Identifiers this resource links to; they open at their publisher, they are not files of this resource.</p><ul class="files">${references.map((f) => referenceLi(f, claimed(f))).join("")}</ul></section>` : ""}
     ${rec.datasets.length || files.length ? `<section class="box products"><h2>Available data products <span class="count">(${rec.datasets.length})</span></h2>

@@ -80,6 +80,27 @@ class BuildTest(unittest.TestCase):
                 self.assertIsNone(re.search(r'(href|src)="/[^/]', text), f"{name}: {file} has an absolute URL")   # any base path works (GitHub Pages)
             self.assertNotIn("@", json.dumps(json.load((out / "data" / "catalog.json").open(encoding="utf-8"))["rows"]), f"{name}: an e-mail address in the catalog rows")
 
+    def test_parts_linked_to_a_nanopublication_identifier_are_listed_as_claims(self):
+        # ROHub registers ScienceLive nanopublications as 'Publication' parts: the identifier is the part's @id, not its contentUrl
+        out, cat = self.builds["portugal"]
+        inferred = []
+        for row in cat["rows"]:
+            rec = json.loads((out / cat["records"].replace("{key}", row["key"])).read_text(encoding="utf-8"))
+            inferred += [c for c in rec["claims"] if c["kind"] == "linked_nanopublication"]
+        self.assertTrue(inferred, "no part linked to a nanopublication identifier became a claim")
+        for c in inferred:
+            self.assertRegex(c["asserted_in"]["pid"], r"^https://w3id\.org/sciencelive/np/")
+
+    def test_a_nanopublication_claim_names_its_identifier_not_a_download_link(self):
+        out, cat = self.builds["portugal"]
+        typed = []
+        for row in cat["rows"]:
+            rec = json.loads((out / cat["records"].replace("{key}", row["key"])).read_text(encoding="utf-8"))
+            typed += [c for c in rec["claims"] if c["kind"] == "nanopublication"]
+        self.assertTrue(typed, "no claim typed as a nanopublication")
+        for c in typed:
+            self.assertNotIn("/download/", c["asserted_in"]["pid"])
+
     def test_a_manifest_of_another_shape_is_named_and_its_outcomes_are_unknown(self):
         cfg = config.load(ROOT)
         folder = Path(self.tmp.name) / "old-manifest"

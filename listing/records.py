@@ -150,7 +150,8 @@ def _claims(claims, obj: dict, related: list) -> list:
                         "concepts": [concepts.get(c, c) for c in _list(e["fields"].get("concepts"))],
                         "asserted_in": {"pid": obj["pid"], "is_pid": True, "title": obj["name"], "key": key_of(obj["pid"]), "status": obj["fields"].get("status")}})
         elif e["type"] == "Nanopublication":                       # a nanopublication the object lists (map rohub-bibliography-ro)
-            url = e["fields"].get("url") or e["id"]
+            # the @id is the nanopublication's identifier; contentUrl may be a repository download link (ROHub since 2026-12-11)
+            url = e["id"] if is_pid(e["id"]) else e["fields"].get("url") or e["id"]
             out.append({"kind": "nanopublication", "text": e["fields"].get("text"), "concepts": [], "asserted_by": _asserted_by(e["fields"].get("author")),
                         "asserted_in": {"pid": url, "is_pid": is_pid(url), "title": None, "key": None, "status": None}})
     return out
@@ -166,10 +167,12 @@ def _linked_nanopublications(result, claims) -> list:
     selected = ((result.record.semantics or {}).get("profile") or {}).get("selected")
     if selected != "rohub-bibliography-ro" or not claims.is_usable or any(e["type"] == "Nanopublication" for e in claims.binding["entities"]):
         return []
+    # The part's @id is the nanopublication identifier; its contentUrl is a ROHub download link.
+    pid = lambda r: next((v for v in (r.get("id"), r.get("url")) if isinstance(v, str) and NANOPUB_PID.match(v)), None)
     return [{"kind": "linked_nanopublication", "inferred": True, "text": r.get("name"), "concepts": [], "asserted_by": [],
-             "asserted_in": {"pid": r["url"], "is_pid": True, "title": None, "key": None, "status": None},
+             "asserted_in": {"pid": pid(r), "is_pid": True, "title": None, "key": None, "status": None},
              "note": "type inferred from the identifier: registered in ROHub as a publication, linked to a nanopublication identifier"}
-            for r in result.binding["resources"] if r.get("url") and NANOPUB_PID.match(r["url"]) and r.get("name")]
+            for r in result.binding["resources"] if pid(r) and r.get("name")]
 
 
 def _datasets(binding: dict) -> list:

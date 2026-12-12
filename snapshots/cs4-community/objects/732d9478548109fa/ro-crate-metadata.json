@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -104,13 +104,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-11-03T12:59:20.917943+00:00",
-   "dateCreated": "2026-11-03T12:59:20.917943+00:00",
-   "dateModified": "2026-12-11 08:46:45.909943+00:00",
+   "datePublished": "2026-11-03 12:59:20.917943+00:00",
+   "dateCreated": "2026-11-03 12:59:20.917943+00:00",
+   "dateModified": "2026-11-08 14:29:16.759402+00:00",
    "contributor": [],
    "name": "The contribution of assets to adaptation to extreme temperatures among older adults",
    "description": "Background: Climate change and extreme temperatures pose increasing challenges to individuals and their health with older adults being one of the most vulnerable groups. The aim of this paper is to better understand the roles that tangible assets (e.g., physical or financial) and intangible assets (e.g., human or social) play in the way older adults adapt to extreme temperatures, the types of adaptive responses they implement, limits and constraints, as well opportunities for better adaptation. Rather than focusing exclusively on extremes of heat, or considering each type of asset in isolation, the important and novel contribution of this paper is to take an integrated and multi-seasonal qualitative and quantitative approach, that conjointly investigates all categories of assets in relation to the adaptations that independently-living older adults make to both extreme heat and extreme cold. Methods and findings: The paper examines the contribution of assets to adaptation to extreme temperatures among older adults living independently in their homes. An innovative mixed methods study with an inter-seasonal approach was implemented in Lisbon, Portugal with interviews and surveys during summer for extreme heat and winter for extreme cold. The ability of participants to adapt to extreme temperatures was found to be dependent on asset context and diversity, and the dynamics through which extreme temperatures enhanced or reduced the stock of assets available. As a result, participants engaged in activities of assets replacement, exchange or substitutions. Despite this, many participants recognised many constraints and limits to their ability to adapt and protect their health and well-being ranging from reduced income, high energy costs and lack of social networks. Opportunities for improving older adults’ adaptation were found to exist and strategies, action and investment have been identified by older adults which included life-long education, incentives to improve insulation and local activities. Conclusions: The paper suggests that the implementation of the proposed asset-based approach linking assets and adaptation to extreme temperatures, illustrates the key pathway that individuals, their families and carers, governments, policymakers, researchers and practitioners can follow to ensure effective adaptation and promote health and well-being. Supporting older adults’ adaptation to extreme temperatures is possible and can be complemented with efforts to reduce older adults’ vulnerability and building resilience to extreme temperatures. These findings pose concrete implications for policy and practice, including for example the need for implementation of measures and actions to reduce poverty, reduce energy costs, improve the quality of the housing stock and improve older adults’ social networks",
-   "contentSize": 14321,
+   "contentSize": 26108,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/80c55b6d-8950-47ac-b384-426f94123f2e/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"The contribution of assets to adaptation to extreme temperatures among older adults.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e.",
@@ -120,48 +120,184 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/02e05af4-ade6-49dd-8d5d-1a56e878c1bd"
+     "@id": "https://w3id.org/ro-id/enrichment/0064bafb-d69e-4601-adae-7f2094a66d03"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0860ac23-ad2e-4e7a-b6e9-705b06ca079e"
+     "@id": "https://w3id.org/ro-id/enrichment/03b6d1fd-7705-403d-9f78-d48b608d9255"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/187e35b3-e104-461d-abf1-92d333e67d79"
+     "@id": "https://w3id.org/ro-id/enrichment/0a1f2a8f-b580-4910-be03-f1d73c2a0e61"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/424cb43c-52a5-48c5-bbaf-86ca67f9eacc"
+     "@id": "https://w3id.org/ro-id/enrichment/0cfadb67-ed2e-486e-ad32-1468224358c8"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4ad5e325-f7d6-48ff-ae37-9ae483716c42"
+     "@id": "https://w3id.org/ro-id/enrichment/0f758d9c-5c13-413d-a3d4-10c30a340369"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/68710b7b-6e62-4a15-8ee8-9aad7ea3acbc"
+     "@id": "https://w3id.org/ro-id/enrichment/1086c473-a1ff-4adb-ae08-921b801ed2ae"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/768b7cc7-9cdf-4f16-b8db-62d511e87193"
+     "@id": "https://w3id.org/ro-id/enrichment/114557ce-4092-48d4-94d1-922eafb0122c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7fb6324e-f1f8-4712-b993-709b7ff1d889"
+     "@id": "https://w3id.org/ro-id/enrichment/12c4c282-8e1a-462f-8bc9-5fbe6bcb4ee6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/af135ef8-c841-4fb2-9c4f-cc30d050adcb"
+     "@id": "https://w3id.org/ro-id/enrichment/1cdffb79-6a8a-490f-b7e1-bd4c33e12f79"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bfcd3128-00f7-4a05-a700-e2e7488e9bb6"
+     "@id": "https://w3id.org/ro-id/enrichment/1f124bc7-f656-4dfb-9dae-eef97a605aca"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c7a1e979-6975-48db-89a7-8a38a1acd9da"
+     "@id": "https://w3id.org/ro-id/enrichment/235da96e-06ef-4533-af45-22057b4f838c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2885c9f0-6a86-44eb-8b25-7e260afff226"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2e5e6fac-1084-4fb6-8e0a-5366fe7cc734"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/32c77f2f-21a4-4041-9933-4340305b57dc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/34f7451d-93b1-45c0-b671-0a8204ab0416"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3d989acd-95da-4f8f-a262-397425367a1e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4085b2ae-c610-4197-bdc1-bd0e223f7980"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/47965488-269a-47f3-b764-92e93ca05dbb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/486e5a52-0817-427a-a344-facade745578"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4a212a22-da64-472e-8cf4-1f1de2edf620"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/50f4ab10-be46-4495-8086-6cf307f6dac3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/58189396-934e-43ac-b131-e5e7f7113376"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/61a3839d-9f65-4ccc-a130-5053fe32452c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/65a90594-746e-4f23-8a55-d0442dcb7f27"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/66f9ad26-3995-49e1-a166-0c29d1921038"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6ed96d97-6d93-44a1-8b49-c7bfb919b200"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7cbc5862-b8c6-4baa-8c3e-3752843f714d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/848f96dd-9015-4a39-801e-3b22c819b5f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8c27eb07-a0cc-4c01-b2aa-e52c3f3da07f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8c7d9fc5-b2af-4a73-99d0-2187c72f1ba5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e68c46e-c760-424a-ae5f-e30e841ca71a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/927ed8d5-40b7-405e-a26f-34357d287e8c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97d3f990-0743-40ec-9eb8-1643ba19e5b7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9b612983-5af6-46e3-adcd-669ccd2c1f50"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9bc957ad-83b5-47a1-b76c-a88194b6bdd5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c8df6f3-961a-4e12-9aa9-3828c4e57dce"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0d52a9c-cd3d-432a-ab48-913d06f53598"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a3551cad-1a56-4a46-ad19-2cc7b35d6b39"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5f18315-15fa-40fc-8434-6ca379b34319"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a890a9da-ad9d-4a8b-8d93-b7fff78ff332"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a8ebe772-7b36-4f4d-b4a1-db5401fe4c31"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a9bc8c75-094b-4910-bf6b-71b437aa6ad9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bb842af5-3228-46f0-a8c7-c6e9e0549b2e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bbd0baa4-0ae2-463f-8ab3-dc59ccda30cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bbd4fa18-ae12-4946-99fa-8b0a47b4886c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d1cccb77-a022-4e84-be94-9ee7c79f1f7e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d72b2f57-272f-4ca4-ae10-6c812d5da061"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d8d0e22e-2c28-4903-9c9f-9c3bd027e46a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/df9a0fbf-bc41-427c-9c8a-ae040310a0cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e10ed313-ab40-4d29-bd0a-53dbb20cc3a4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e3a4cab5-3537-4dbc-adae-23a9c10d27da"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ea460131-2978-49d1-8200-ae0e068f2449"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f4677570-ac57-4b10-9012-610a5608f5b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f6a1356b-d50c-407b-8f32-4b0b4866e33a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f8b4391c-ad85-4572-84a6-86eeda9cca37"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fb7cca3f-fd6a-4654-bad5-33ec8270d71e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fd0375d5-8a9f-47fc-aec0-a66cce68c5c9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ffbbc09d-57e2-4208-8ad6-1b42084f1904"
     }
    ]
   },
@@ -170,14 +306,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.1371/journal.pone.0208121",
@@ -194,27 +322,34 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/ana-raquel-nunes-yow2pjs2nzzc"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:59:28.537713+00:00",
-   "dateCreated": "2026-11-03T12:59:28.537713+00:00",
-   "dateModified": "2026-11-03T12:59:28.537713+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/722231b5-dbfd-4f3b-92b6-e3670e7fabc2/download/",
+   "sdDatePublished": "2026-11-03 12:59:28.537713+00:00",
+   "dateCreated": "2026-11-03 12:59:28.537713+00:00",
+   "dateModified": "2026-11-03 12:59:34.309164+00:00",
+   "contentUrl": "https://doi.org/10.1371/journal.pone.0208121",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "Background: Climate change and extreme temperatures pose increasing challenges to individuals and their health with older adults being one of the most vulnerable groups. The aim of this paper is to better understand the roles that tangible assets (e.g., physical or financial) and intangible assets (e.g., human or social) play in the way older adults adapt to extreme temperatures, the types of adaptive responses they implement, limits and constraints, as well opportunities for better adaptation. Rather than focusing exclusively on extremes of heat, or considering each type of asset in isolation, the important and novel contribution of this paper is to take an integrated and multi-seasonal qualitative and quantitative approach, that conjointly investigates all categories of assets in relation to the adaptations that independently-living older adults make to both extreme heat and extreme cold. Methods and findings: The paper examines the contribution of assets to adaptation to extreme temperatures among older adults living independently in their homes. An innovative mixed methods study with an inter-seasonal approach was implemented in Lisbon, Portugal with interviews and surveys during summer for extreme heat and winter for extreme cold. The ability of participants to adapt to extreme temperatures was found to be dependent on asset context and diversity, and the dynamics through which extreme temperatures enhanced or reduced the stock of assets available. As a result, participants engaged in activities of assets replacement, exchange or substitutions. Despite this, many participants recognised many constraints and limits to their ability to adapt and protect their health and well-being ranging from reduced income, high energy costs and lack of social networks. Opportunities for improving older adults’ adaptation were found to exist and strategies, action and investment have been identified by older adults which included life-long education, incentives to improve insulation and local activities. Conclusions: The paper suggests that the implementation of the proposed asset-based approach linking assets and adaptation to extreme temperatures, illustrates the key pathway that individuals, their families and carers, governments, policymakers, researchers and practitioners can follow to ensure effective adaptation and promote health and well-being. Supporting older adults’ adaptation to extreme temperatures is possible and can be complemented with efforts to reduce older adults’ vulnerability and building resilience to extreme temperatures. These findings pose concrete implications for policy and practice, including for example the need for implementation of measures and actions to reduce poverty, reduce energy costs, improve the quality of the housing stock and improve older adults’ social networks"
   },
   {
    "@id": "https://id.crossref.org/contributor/maw-pin-tan-yow2pjs2nzzc",
    "foaf:givenName": "Maw Pin",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Maw Pin Tan",
    "foaf:familyName": "Tan"
   },
   {
    "@id": "https://id.crossref.org/contributor/ana-raquel-nunes-yow2pjs2nzzc",
    "foaf:givenName": "Ana Raquel",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Ana Raquel Nunes",
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-3709-3760"
@@ -224,7 +359,9 @@
   {
    "@id": "https://id.crossref.org/issn/1932-6203",
    "bibo:issn": "1932-6203",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "http://prismstandard.org/namespaces/basic/2.1/issn": "1932-6203",
    "name": "PLOS ONE",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1932-6203"
@@ -248,10 +385,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:59:31.340526+00:00",
-   "dateCreated": "2026-11-03T12:59:31.340526+00:00",
-   "dateModified": "2026-11-03T12:59:31.340526+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/46cb63d4-bd51-4c73-8359-e9de837c4c55/download/"
+   "sdDatePublished": "2026-11-03 12:59:31.340526+00:00",
+   "dateCreated": "2026-11-03 12:59:31.340526+00:00",
+   "dateModified": "2026-11-03 12:59:31.780847+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RARfgYQ4hXJc41dAkYyR07bJ1Pk2u_b14JddhvX2-spT4",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RActe3ADMkk0ibiEOck7HVK9dy0YsIKOxIEDF7OdU4UsU",
@@ -272,48 +412,32 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:59:32.219556+00:00",
-   "dateCreated": "2026-11-03T12:59:32.219556+00:00",
-   "dateModified": "2026-11-03T12:59:32.219556+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/777e1e55-e1ee-414c-955b-ab68a3bd9df8/download/"
+   "sdDatePublished": "2026-11-03 12:59:32.219556+00:00",
+   "dateCreated": "2026-11-03 12:59:32.219556+00:00",
+   "dateModified": "2026-11-03 12:59:32.841534+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RActe3ADMkk0ibiEOck7HVK9dy0YsIKOxIEDF7OdU4UsU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/5",
    "https://schema.org/name": "Malaysia",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/1733045"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/product/1",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/8"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/6"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/7"
-    }
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/7"
+   },
+   "@type": [
+    "https://schema.org/Product"
    ],
-   "@type": "https://schema.org/Product",
    "https://schema.org/keywords": "health inequity, extreme temperature, adaptation strategy, energy cost, resources individual, asset context, energy consumption, ability of individual, asset portfolio, assets data collection, tangible assets, participants' asset, sampling procedure, assets to adaptation life, categorisation of asset, characteristics of assets"
   },
   {
@@ -321,13 +445,17 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6269131"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "England"
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/8",
    "https://schema.org/name": "United States of America",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6252001"
    }
@@ -337,12 +465,16 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2652221"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Coventry"
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/7",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    },
@@ -350,7 +482,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/6",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
    },
@@ -358,7 +492,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e/spatial/4",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "France",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3017382"
@@ -369,155 +505,613 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2077456"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Australia"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/960267f3-4ee4-405f-8ce9-fc4c896cf815",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/0f758d9c-5c13-413d-a3d4-10c30a340369",
+   "https://w3id.org/ro/terms/earth-science#score": "6.0",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "finance",
+   "https://w3id.org/ro/terms/earth-science#normScore": "52.63157894736842"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9ee57e64-48bc-4961-ad5e-e523d2a8de29",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7fb6324e-f1f8-4712-b993-709b7ff1d889",
+   "@id": "https://w3id.org/ro-id/enrichment/47965488-269a-47f3-b764-92e93ca05dbb",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/24428d4f-3655-4c56-879d-ab17be9fdfe1"
+    "@id": "https://w3id.org/ro-id/enrichment/63f00b21-25f7-4633-980a-c5d5a36d5861"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c7d9fc5-b2af-4a73-99d0-2187c72f1ba5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "14.615384615384615",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.7",
+   "name": "health"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f8b4391c-ad85-4572-84a6-86eeda9cca37",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "winter"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/927ed8d5-40b7-405e-a26f-34357d287e8c",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.76923076923077",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "ability",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1086c473-a1ff-4adb-ae08-921b801ed2ae",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.23138832997988",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.2",
+   "name": "contribution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a0d52a9c-cd3d-432a-ab48-913d06f53598",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.627766599597585",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.6",
+   "name": "adaptation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4adca3dd-61fc-42bf-86b0-554b2d576bf2",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9d3ac1ee-de2b-4111-8abb-b4d83b1517a2",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3d989acd-95da-4f8f-a262-397425367a1e",
+   "https://w3id.org/ro/terms/earth-science#normScore": "31.856540084388186",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "15.1",
+   "name": "The ability of participants to adapt to extreme temperatures was found to be dependent on asset context and diversity, and the dynamics through which extreme temperatures enhanced or reduced the stock of assets available."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/58189396-934e-43ac-b131-e5e7f7113376",
+   "name": "Medical and Health Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1cdffb79-6a8a-490f-b7e1-bd4c33e12f79",
+   "https://w3id.org/ro/terms/earth-science#score": "5.4",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "47.368421052631575",
+   "name": "the economy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/65a90594-746e-4f23-8a55-d0442dcb7f27",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Public Health and Health Services"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e10ed313-ab40-4d29-bd0a-53dbb20cc3a4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "welfare",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.847082494969819",
+   "https://w3id.org/ro/terms/earth-science#score": "7.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ea460131-2978-49d1-8200-ae0e068f2449",
+   "name": "ability",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.6",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.639839034205232"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/df9a0fbf-bc41-427c-9c8a-ae040310a0cc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "plus",
+   "https://w3id.org/ro/terms/earth-science#score": "7.2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.2434607645875255"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bbd4fa18-ae12-4946-99fa-8b0a47b4886c",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0218b19e-bac6-4d5e-9221-4dd871c86c58"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/86da7879-84a4-4bbd-8150-4fcf164f0189",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9bc957ad-83b5-47a1-b76c-a88194b6bdd5",
+   "name": "Examination",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Education/Teaching and learning/Examination"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d72b2f57-272f-4ca4-ae10-6c812d5da061",
+   "https://w3id.org/ro/terms/earth-science#score": "3.6",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.6217303822937628",
+   "name": "restraint"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bbd0baa4-0ae2-463f-8ab3-dc59ccda30cc",
+   "https://w3id.org/ro/terms/earth-science#score": "16.0",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.09657947686117",
+   "name": "fever"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0218b19e-bac6-4d5e-9221-4dd871c86c58",
+   "name": "Health",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/12c4c282-8e1a-462f-8bc9-5fbe6bcb4ee6",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/73121538-4192-4067-b786-e0d4e375ef6b"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ad0cfa28-a944-4ab2-8b53-3d4edb343d80",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/2885c9f0-6a86-44eb-8b25-7e260afff226",
+   "name": "Life sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/70b4cf17-3e4e-40ee-aca9-b17da818eea1",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b3c4ae2b-351a-4e5f-95ad-0c2b81b4a218",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/424cb43c-52a5-48c5-bbaf-86ca67f9eacc",
-   "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/d8d0e22e-2c28-4903-9c9f-9c3bd027e46a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/06237cf4-bc10-4865-8cf0-daae90be4fd1"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/24428d4f-3655-4c56-879d-ab17be9fdfe1",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f4af46d7-7e57-47de-892d-ed6633057ab8",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c4584440-5a03-4253-bb58-fe0a42a6395f",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bfcd3128-00f7-4a05-a700-e2e7488e9bb6",
-   "name": "Methodology",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c4584440-5a03-4253-bb58-fe0a42a6395f"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0860ac23-ad2e-4e7a-b6e9-705b06ca079e",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ad0cfa28-a944-4ab2-8b53-3d4edb343d80"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/68710b7b-6e62-4a15-8ee8-9aad7ea3acbc",
-   "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/866882f4-3234-4444-8568-75b42db32217"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/187e35b3-e104-461d-abf1-92d333e67d79",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9ee57e64-48bc-4961-ad5e-e523d2a8de29"
-   },
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/768b7cc7-9cdf-4f16-b8db-62d511e87193",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/960267f3-4ee4-405f-8ce9-fc4c896cf815"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/866882f4-3234-4444-8568-75b42db32217",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/af135ef8-c841-4fb2-9c4f-cc30d050adcb",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f4af46d7-7e57-47de-892d-ed6633057ab8"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c7a1e979-6975-48db-89a7-8a38a1acd9da",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/12808607-1db7-4bcd-8f44-efe8b56d7684"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4ad5e325-f7d6-48ff-ae37-9ae483716c42",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/70b4cf17-3e4e-40ee-aca9-b17da818eea1"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/02e05af4-ade6-49dd-8d5d-1a56e878c1bd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/b3c4ae2b-351a-4e5f-95ad-0c2b81b4a218"
+    "@id": "https://w3id.org/ro-id/enrichment/4adca3dd-61fc-42bf-86b0-554b2d576bf2"
    },
    "name": "Stakeholders"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/12808607-1db7-4bcd-8f44-efe8b56d7684",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/a5f18315-15fa-40fc-8434-6ca379b34319",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Adults",
+   "https://w3id.org/ro/terms/earth-science#path": "Society/Mankind/Adults"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/06237cf4-bc10-4865-8cf0-daae90be4fd1",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/7cbc5862-b8c6-4baa-8c3e-3752843f714d",
+   "name": "extreme temperature",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "21.119592875318066",
+   "https://w3id.org/ro/terms/earth-science#score": "8.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aec1c622-fac3-4156-b9f3-0077db97f2a9",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/534b3664-1f9c-4985-9c93-776ed24436ee"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e3a4cab5-3537-4dbc-adae-23a9c10d27da",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.2",
+   "name": "asset context",
+   "https://w3id.org/ro/terms/earth-science#normScore": "18.3206106870229"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fb7cca3f-fd6a-4654-bad5-33ec8270d71e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ac284ea3-0c9c-4a8c-8a2e-e7afc9668a49"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bb842af5-3228-46f0-a8c7-c6e9e0549b2e",
+   "name": "energy",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.639839034205232",
+   "https://w3id.org/ro/terms/earth-science#score": "6.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/235da96e-06ef-4533-af45-22057b4f838c",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.267175572519083",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.0",
+   "name": "ability of participant"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f4677570-ac57-4b10-9012-610a5608f5b9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "27.21518987341772",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "The aim of this paper is to better understand the roles that tangible assets (e.g., physical or financial) and intangible assets (e.g., human or social) play in the way older adults adapt to extreme temperatures, the types of adaptive responses they implement, limits and constraints, as well opportunities for better adaptation.",
+   "https://w3id.org/ro/terms/earth-science#score": "12.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4a212a22-da64-472e-8cf4-1f1de2edf620",
+   "https://w3id.org/ro/terms/earth-science#score": "11.4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "29.007633587786255",
+   "name": "energy cost"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6ed96d97-6d93-44a1-8b49-c7bfb919b200",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Economy, business and finance",
+   "name": "Economy, business and finance"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c8df6f3-961a-4e12-9aa9-3828c4e57dce",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "8.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.853118712273643",
+   "name": "cost"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a8ebe772-7b36-4f4d-b4a1-db5401fe4c31",
+   "name": "participant",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.627766599597585",
+   "https://w3id.org/ro/terms/earth-science#score": "4.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d1cccb77-a022-4e84-be94-9ee7c79f1f7e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4302fd9-3926-4f7a-a8bf-84436c407878",
+   "name": "Identification of adaptation options",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fd0375d5-8a9f-47fc-aec0-a66cce68c5c9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "40.928270042194086",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "19.4",
+   "name": "The contribution of assets to adaptation to extreme temperatures among older adults Background: Climate change and extreme temperatures pose increasing challenges to individuals and their health with older adults being one of the most vulnerable groups."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97d3f990-0743-40ec-9eb8-1643ba19e5b7",
+   "name": "assets replacement",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.28498727735369"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/63f00b21-25f7-4633-980a-c5d5a36d5861",
+   "name": "Knowledge and Behavioural Change",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/32c77f2f-21a4-4041-9933-4340305b57dc",
+   "https://w3id.org/ro/terms/earth-science#path": "Health",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Health"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50f4ab10-be46-4495-8086-6cf307f6dac3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.1",
+   "name": "energy",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.512820512820511"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/848f96dd-9015-4a39-801e-3b22c819b5f4",
+   "name": "Geographical Scope",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/86da7879-84a4-4bbd-8150-4fcf164f0189"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/114557ce-4092-48d4-94d1-922eafb0122c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/39569c47-3dc2-4b8a-bf66-55f4456d6471"
+   },
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1f124bc7-f656-4dfb-9dae-eef97a605aca",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/534b3664-1f9c-4985-9c93-776ed24436ee",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Climate change impacts, risks and adaptation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0064bafb-d69e-4601-adae-7f2094a66d03",
+   "name": "User Needs (RAST)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c4302fd9-3926-4f7a-a8bf-84436c407878"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66f9ad26-3995-49e1-a166-0c29d1921038",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "social network",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.225352112676057"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/34f7451d-93b1-45c0-b671-0a8204ab0416",
+   "name": "Lisbon",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3551cad-1a56-4a46-ad19-2cc7b35d6b39",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9d3ac1ee-de2b-4111-8abb-b4d83b1517a2"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4085b2ae-c610-4197-bdc1-bd0e223f7980",
+   "name": "Environmental Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0a1f2a8f-b580-4910-be03-f1d73c2a0e61",
+   "name": "cost",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "14.615384615384615"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a9bc8c75-094b-4910-bf6b-71b437aa6ad9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e5e6fac-1084-4fb6-8e0a-5366fe7cc734",
+   "https://w3id.org/ro/terms/earth-science#score": "9.2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.25553319919517",
+   "name": "health"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ac284ea3-0c9c-4a8c-8a2e-e7afc9668a49",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "none"
   },
   {
+   "@id": "https://w3id.org/ro-id/enrichment/688d7c66-9b2b-4a19-84d3-1127af0239a9",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0cfadb67-ed2e-486e-ad32-1468224358c8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.025641025641026",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.3",
+   "name": "asset"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/486e5a52-0817-427a-a344-facade745578",
+   "name": "during summer",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f6a1356b-d50c-407b-8f32-4b0b4866e33a",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.564102564102566",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "name": "well-being"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ffbbc09d-57e2-4208-8ad6-1b42084f1904",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Life sciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/03b6d1fd-7705-403d-9f78-d48b608d9255",
+   "name": "Behavioral sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61a3839d-9f65-4ccc-a130-5053fe32452c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "resilience",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.23138832997988",
+   "https://w3id.org/ro/terms/earth-science#score": "5.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a890a9da-ad9d-4a8b-8d93-b7fff78ff332",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.527162977867204",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "climate change",
+   "https://w3id.org/ro/terms/earth-science#score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e68c46e-c760-424a-ae5f-e30e841ca71a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "temperature",
+   "https://w3id.org/ro/terms/earth-science#score": "10.1",
+   "https://w3id.org/ro/terms/earth-science#normScore": "25.897435897435898"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/39569c47-3dc2-4b8a-bf66-55f4456d6471",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "No policy or regulation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9b612983-5af6-46e3-adcd-669ccd2c1f50",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "opportunity",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.331991951710262"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c27eb07-a0cc-4c01-b2aa-e52c3f3da07f",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/688d7c66-9b2b-4a19-84d3-1127af0239a9"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Methodology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/73121538-4192-4067-b786-e0d4e375ef6b",
+   "name": "Extreme heat",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Esteban Gonzalez"
   }
  ]

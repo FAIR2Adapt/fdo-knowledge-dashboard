@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,302 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/folders/b6e379c3-c50f-498b-8149-ea0440dc0718",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/10.1016/j.ecolind.2023.111206",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:39:53.062019+00:00",
-   "dateCreated": "2026-06-17T19:39:53.062019+00:00",
-   "dateModified": "2026-12-11 08:47:34.064598+00:00",
-   "contributor": [],
-   "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments",
-   "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent.",
-   "contentSize": 13594,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/89619e92-1dc7-4047-a810-12fda7545252/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/89619e92-1dc7-4047-a810-12fda7545252/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:39:53.062019+00:00",
+   "dateModified": "2026-06-29 09:11:06.616429+00:00",
+   "datePublished": "2026-06-17 19:39:53.062019+00:00",
+   "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/folders/b6e379c3-c50f-498b-8149-ea0440dc0718"
+    },
+    {
+     "@id": "https://doi.org/10.1016/j.ecolind.2023.111206"
     }
    ],
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   "identifier": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
    },
+   "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/04b812d5-c839-45a1-a123-d156d5148d4a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0e90dbe7-e5c0-4d7c-9d67-c6f211922b0a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1ba91bdf-0af6-4930-912c-d657d2953f6b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1d4707b7-262c-4fd5-8c2b-724b492fcf3b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/20491e81-8432-4a73-bce7-f75e68c211b3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/27066f70-3576-44e0-a0db-2f741436aca4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/27c1f458-a481-4b06-8de1-05ae8a81fa3a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2e9d3197-0d84-43b9-84e6-4e1c852d981c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3215e5c9-0fc5-4e8b-8c72-c5ef2d7db4f7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/36b518ea-22cd-4623-8b53-3d3d6514df29"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/38bf42ff-760f-4d3c-a3ef-7093e82b28ed"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/40585687-3393-4194-91ce-80fbc6b73647"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/41aab603-bf6e-45c6-97c3-4429cde20237"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/46e83970-0b47-4b9f-bd76-586f77e35b4a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4b8811c8-b85f-4a9d-8042-b461fca85fb4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4d5a52a5-5540-4575-b358-95d15ff00b1e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4dad083b-4acd-4947-845f-4448ed71fc96"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/51f609a0-3932-46cf-997f-38f890baa8a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/570e5b3f-d566-447a-ac44-0a231d151c95"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/59e2bc57-0632-4513-82fa-16c99f0e3928"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6288adc0-7437-43a3-ac15-c1d011cffcac"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/646bf613-89a3-4ffa-a820-5b63da2e5fa5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6683fc4d-2289-4cfe-9627-cce66b4084a3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/67fbfb72-d90e-4496-b041-401cc4f2eb5d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/72b296b5-3013-4467-9da0-368aa1825c40"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/73478394-6df7-463e-bb3a-3b1619ef81ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8175d1f7-1b81-49f6-8a8f-8a8ff52a9b26"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/84e6db43-c473-45e0-bda2-69f1825d7d22"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/855aa8ea-baad-44a8-b9aa-4bfc91b4a493"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/85f8a548-5175-40ef-b02f-09bf589bf734"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/86a64c9d-b6b8-4a96-833f-69378ebbb2ab"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8d307b58-1f0a-494d-8ffe-282fb47cac27"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8d7fbe97-d3d7-43bd-84a3-910774e9d4da"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e8527f5-d3a1-4d71-9228-2598633fc01f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9558b2c3-cbc1-48c9-811c-3b9da004a6c1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9653b350-63ef-4916-8381-09cff2641253"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0a4ebc9-ad0e-482f-a92e-ae79493da2f6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0da5c0a-8c48-4a71-b01e-ed53d6bfb11b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a59a29e0-fd48-40f4-ad34-a2fe82c86eaa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a79906c4-3323-4906-aa68-51c84a47a523"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ab0f15af-9f5c-42de-849e-aa868c4c33af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/af55a417-1ac2-4283-aaf0-9d1a0e27a8d5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b40b925b-21e4-4e09-bf99-7aba5b68901c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b5810386-ec2f-43b0-ba42-f47dc090496d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b994882b-994b-4c67-abf6-745bc53b06cd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bb3517e9-4d17-4439-92b5-961ea0d18c0f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c3559b3b-325f-496c-92e8-edf34a05a279"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6323f04-2f38-47a2-a1da-f9c3570f8b1f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c882e620-69dd-4977-97f1-1d3122c439ec"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d81cde19-fa18-45b3-8a78-884fea8dc7cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d8f7788e-e2dd-42a3-8523-95b3d75b8a84"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dbae8831-9877-47f2-af84-0e0cb756f6c7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e0af7a6f-2049-46a4-bb1a-b6745ca3b8ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ec6a1844-7fd1-4047-96c3-dc0e0d761184"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ec6ec05d-6350-471c-847e-522f9c6895c8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f30e037e-eaa2-46cc-8721-87e8c9cc1a05"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f75eba9c-a545-4255-9b95-f7fc58d33de9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fdda63b2-71a6-4c01-a28f-e207969f5ec4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c4079b3c-7e6f-449f-a9d6-e8cd37968d82"
+    }
+   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/product/1"
    },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/09017e23-8516-4715-a6b3-f232c58eb5b5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/0b0ba9d7-98aa-4eb2-826b-384163fe4a1e"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/240bb559-a8e9-47e7-88a4-9c09726fcd28"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/36778730-cc8f-4f51-94ba-9649c2a8426c"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/431597e7-ee1e-4d30-b346-fbb368160bc6"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/6c3bce48-fcf1-4b65-af7c-06dae9df3daa"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/6dfd69ce-67a5-4785-9272-c4e4b4daea29"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/844914a9-5d61-47f3-9a3c-93e1e4a9b1e9"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/9492a280-ee7a-44e2-a50b-53fdf1a9e81c"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/c7ab797a-cf7d-4248-88d0-99fa5080c5f6"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/e8395268-33f9-472f-8079-6120d300d420"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/10.1016/j.ecolind.2023.111206",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr"
+   },
+   "contentUrl": "https://doi.org/10.1016/j.ecolind.2023.111206",
+   "contributor": [],
+   "creator": {
+    "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr"
+   },
+   "dateCreated": "2026-06-17 19:39:55.971438+00:00",
+   "dateModified": "2026-06-17 19:40:00.036038+00:00",
+   "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments",
+   "sdDatePublished": "2026-06-17 19:39:55.971438+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr",
+   "@type": "foaf:Person",
+   "name": "AndrÃ© Fonseca",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0001-6792-8047"
+   },
+   "foaf:familyName": "Fonseca",
+   "foaf:givenName": "AndrÃ©"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/joao-santos-14s2g94fcw0yr",
+   "@type": "foaf:Person",
+   "name": "JoÃ£o Santos",
+   "foaf:familyName": "Santos",
+   "foaf:givenName": "JoÃ£o"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/luis-padua-14s2g94fcw0yr",
+   "@type": "foaf:Person",
+   "name": "LuÃ­s PÃ¡dua",
+   "foaf:familyName": "PÃ¡dua",
+   "foaf:givenName": "LuÃ­s"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/mario-santos-14s2g94fcw0yr",
+   "@type": "foaf:Person",
+   "name": "MÃ¡rio Santos",
+   "foaf:familyName": "Santos",
+   "foaf:givenName": "MÃ¡rio"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/1470-160X",
+   "@type": "bibo:Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "1470-160X",
+   "bibo:issn": "1470-160X",
+   "name": "Ecological Indicators",
+   "owl:sameAs": "urn:issn:1470-160X"
   },
   {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/folders/b6e379c3-c50f-498b-8149-ea0440dc0718",
@@ -187,95 +357,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/10.1016/j.ecolind.2023.111206",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments",
-   "creator": [
-    {
-     "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T19:39:55.971438+00:00",
-   "dateCreated": "2026-06-17T19:39:55.971438+00:00",
-   "dateModified": "2026-06-17T19:39:55.971438+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/b28d2242-bddd-4279-9e2a-6521b8a8adf4/download/",
-   "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent."
-  },
-  {
-   "@id": "https://id.crossref.org/issn/1470-160X",
-   "http://prismstandard.org/namespaces/basic/2.1/issn": "1470-160X",
-   "@type": "http://purl.org/ontology/bibo/Journal",
-   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1470-160X",
-   "name": "Ecological Indicators",
-   "bibo:issn": "1470-160X"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/mario-santos-14s2g94fcw0yr",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "foaf:givenName": "MÃ¡rio",
-   "name": "MÃ¡rio Santos",
-   "foaf:familyName": "Santos"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr",
-   "name": "AndrÃ© Fonseca",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "foaf:givenName": "AndrÃ©",
-   "foaf:familyName": "Fonseca",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0001-6792-8047"
-   }
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/luis-padua-14s2g94fcw0yr",
-   "foaf:familyName": "PÃ¡dua",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "LuÃ­s PÃ¡dua",
-   "foaf:givenName": "LuÃ­s"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/joao-santos-14s2g94fcw0yr",
-   "foaf:familyName": "Santos",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "JoÃ£o Santos",
-   "foaf:givenName": "JoÃ£o"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/2",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3469034"
-   },
-   "https://schema.org/name": "Brazil"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/4",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6255148"
-   },
-   "https://schema.org/name": "Europe"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/12",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/5341704"
-   },
-   "https://schema.org/name": "Davis"
-  },
-  {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "mountain peatland, peatland dynamics, peatlands result, bias-correction method, peatlands' climate, relict ecosystem probability, peatland indicator species, NicheMapR package, climate dataset, r package NicheMapR, Erica tetralix, downscaling experiment, Nardus stricta, bias-corrected data series, ac- count, thermicity index, bioclimatic indices, temperature index, ombrothermic index, index value, bioclimatic index",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/3"
@@ -316,28 +400,79 @@
     {
      "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/11"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   },
-   "https://schema.org/keywords": "mountain peatland, peatland dynamics, peatlands result, bias-correction method, peatlands' climate, relict ecosystem probability, peatland indicator species, NicheMapR package, climate dataset, r package NicheMapR, Erica tetralix, downscaling experiment, Nardus stricta, bias-corrected data series, ac- count, thermicity index, bioclimatic indices, temperature index, ombrothermic index, index value, bioclimatic index"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/7",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8010650"
-   },
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/1",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Vila Real"
+   "https://schema.org/name": "Bonn",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2946447"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/10",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Atlantic Ocean",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/11",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Hollister",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5357499"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/12",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Davis",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/5341704"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/13",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Departamento de Pando",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3908600"
-   },
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/2",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Departamento de Pando"
+   "https://schema.org/name": "Brazil",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3469034"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Douro",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2740095"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/6",
@@ -348,208 +483,496 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/5",
-   "https://schema.org/name": "Douro",
+   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/7",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vila Real",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2740095"
+    "@id": "https://www.geonames.org/8010650"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/8",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/10",
-   "https://schema.org/name": "Atlantic Ocean",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3373405"
    }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/3",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Mediterranean Sea"
   },
   {
    "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/9",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Texas",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/4736286"
-   },
-   "https://schema.org/name": "Texas"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/11",
-   "https://schema.org/name": "Hollister",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/5357499"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/spatial/1",
-   "https://schema.org/name": "Bonn",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2946447"
+   "@id": "https://w3id.org/ro-id/enrichment/04b812d5-c839-45a1-a123-d156d5148d4a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/53ed626e-a1b1-4e7b-979d-d7396b8b4fd0"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e8395268-33f9-472f-8079-6120d300d420",
-   "name": "Climate Hazard",
+   "@id": "https://w3id.org/ro-id/enrichment/0ae65815-1b1e-48c1-9d25-ddbd5b43b642",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2c591719-e81d-4ab2-8188-8aad965ba1ba"
-   }
+   "name": "Academia/ Research Institutions"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/431597e7-ee1e-4d30-b346-fbb368160bc6",
+   "@id": "https://w3id.org/ro-id/enrichment/0e90dbe7-e5c0-4d7c-9d67-c6f211922b0a",
+   "@type": "Domain",
+   "name": "biology",
+   "normScore": "15.471698113207545",
+   "score": "4.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1ba91bdf-0af6-4930-912c-d657d2953f6b",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1d4707b7-262c-4fd5-8c2b-724b492fcf3b",
+   "@type": "IPTC",
+   "name": "Wetlands",
+   "path": "Environment/Natural resources/Water/Wetlands"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/20491e81-8432-4a73-bce7-f75e68c211b3",
+   "@type": "Phrase",
+   "name": "assessments Mediterranean",
+   "normScore": "6.617647058823529",
+   "score": "2.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/27066f70-3576-44e0-a0db-2f741436aca4",
+   "@type": "NASA",
+   "name": "Environment pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/27c1f458-a481-4b06-8de1-05ae8a81fa3a",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/72ea5a52-1d67-484f-b5b6-22e3361a6f4d"
-   },
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/36778730-cc8f-4f51-94ba-9649c2a8426c",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4d93672c-120b-4fe4-9f6d-d0cd5490e094"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/48603418-be12-4b53-87cf-a65ed814e178",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9492a280-ee7a-44e2-a50b-53fdf1a9e81c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/61f8411f-764f-46ad-a46c-9cf32d6d4c77"
-   },
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1437c1a2-01b3-46e4-b533-d01c99f9f443",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6dfd69ce-67a5-4785-9272-c4e4b4daea29",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/05800bdc-f062-4b9b-a6bd-ace4a8f23e4e"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/72ea5a52-1d67-484f-b5b6-22e3361a6f4d",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ac8ae45d-6c7c-443f-89c3-a7418aa8704f",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/240bb559-a8e9-47e7-88a4-9c09726fcd28",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f35ba07d-06ae-4098-b5e7-9c6fdea57e2c"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c7ab797a-cf7d-4248-88d0-99fa5080c5f6",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ac8ae45d-6c7c-443f-89c3-a7418aa8704f"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6c3bce48-fcf1-4b65-af7c-06dae9df3daa",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/fac34898-c4b7-430e-8e1e-e692565faad9"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/09017e23-8516-4715-a6b3-f232c58eb5b5",
    "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ba05c6f9-d346-49e9-916d-d53fe3f2ed3e"
+    "@id": "https://w3id.org/ro-id/enrichment/6adb0822-489a-4948-89b5-3fb646787f27"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4d93672c-120b-4fe4-9f6d-d0cd5490e094",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/2e9d3197-0d84-43b9-84e6-4e1c852d981c",
+   "@type": "Concept",
+   "name": "scenario",
+   "normScore": "5.9284116331096195",
+   "score": "5.3"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/844914a9-5d61-47f3-9a3c-93e1e4a9b1e9",
-   "name": "Methodology",
+   "@id": "https://w3id.org/ro-id/enrichment/30a4a852-491f-4bb4-9301-cb5e64af7a97",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Nature-based Solutions and Ecosystem-based Approach"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3215e5c9-0fc5-4e8b-8c72-c5ef2d7db4f7",
+   "@type": "Lemma",
+   "name": "decrease",
+   "normScore": "9.664694280078898",
+   "score": "4.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/33cbf272-5fbd-4f9a-bcec-83d7232286d4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Identification of risks"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/36b518ea-22cd-4623-8b53-3d3d6514df29",
+   "@type": "Place",
+   "name": "North Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/38bf42ff-760f-4d3c-a3ef-7093e82b28ed",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/48603418-be12-4b53-87cf-a65ed814e178"
+    "@id": "https://w3id.org/ro-id/enrichment/8232ab2a-9580-4404-aa55-5fb764abd1f8"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/05800bdc-f062-4b9b-a6bd-ace4a8f23e4e",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/40585687-3393-4194-91ce-80fbc6b73647",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/33cbf272-5fbd-4f9a-bcec-83d7232286d4"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0b0ba9d7-98aa-4eb2-826b-384163fe4a1e",
+   "@id": "https://w3id.org/ro-id/enrichment/41aab603-bf6e-45c6-97c3-4429cde20237",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4acc866b-feb7-4db3-94dc-922ab71c35eb"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/46e83970-0b47-4b9f-bd76-586f77e35b4a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8d14eb77-6920-47b0-b5ae-a1111635ba2d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4acc866b-feb7-4db3-94dc-922ab71c35eb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Mediterranean"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4b8811c8-b85f-4a9d-8042-b461fca85fb4",
+   "@type": "Concept",
+   "name": "precipitation",
+   "normScore": "6.375838926174496",
+   "score": "5.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4d5a52a5-5540-4575-b358-95d15ff00b1e",
+   "@type": "IPTC",
+   "name": "Climate change",
+   "path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4dad083b-4acd-4947-845f-4448ed71fc96",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/51f609a0-3932-46cf-997f-38f890baa8a0",
+   "@type": "NASA",
+   "name": "Life sciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/53ed626e-a1b1-4e7b-979d-d7396b8b4fd0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Biodiversity"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/570e5b3f-d566-447a-ac44-0a231d151c95",
+   "@type": "Phrase",
+   "name": "relict ecosystem probability",
+   "normScore": "28.921568627450977",
+   "score": "11.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/59e2bc57-0632-4513-82fa-16c99f0e3928",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6288adc0-7437-43a3-ac15-c1d011cffcac",
+   "@type": "FieldOfResearch",
+   "name": "Biological Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/646bf613-89a3-4ffa-a820-5b63da2e5fa5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1437c1a2-01b3-46e4-b533-d01c99f9f443"
+    "@id": "https://w3id.org/ro-id/enrichment/30a4a852-491f-4bb4-9301-cb5e64af7a97"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/61f8411f-764f-46ad-a46c-9cf32d6d4c77",
+   "@id": "https://w3id.org/ro-id/enrichment/6683fc4d-2289-4cfe-9627-cce66b4084a3",
+   "@type": "FieldOfResearch",
+   "name": "Other Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/67fbfb72-d90e-4496-b041-401cc4f2eb5d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/0ae65815-1b1e-48c1-9d25-ddbd5b43b642"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6adb0822-489a-4948-89b5-3fb646787f27",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Biodiversity: state of habitats and species"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/72b296b5-3013-4467-9da0-368aa1825c40",
+   "@type": "IPTC",
+   "name": "Ecosystem",
+   "path": "Environment/Nature/Ecosystem"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/73478394-6df7-463e-bb3a-3b1619ef81ae",
+   "@type": "Concept",
+   "name": "Mediterranean Sea",
+   "normScore": "8.389261744966442",
+   "score": "7.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8175d1f7-1b81-49f6-8a8f-8a8ff52a9b26",
+   "@type": "Lemma",
+   "name": "Mediterranean Sea",
+   "normScore": "11.83431952662722",
+   "score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8232ab2a-9580-4404-aa55-5fb764abd1f8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/83a32e6c-469e-4ba5-92f4-3b00b082d775",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ba05c6f9-d346-49e9-916d-d53fe3f2ed3e",
+   "@id": "https://w3id.org/ro-id/enrichment/84e6db43-c473-45e0-bda2-69f1825d7d22",
+   "@type": "Concept",
+   "name": "peatland",
+   "normScore": "20.46979865771812",
+   "score": "18.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/855aa8ea-baad-44a8-b9aa-4bfc91b4a493",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/87c5d49a-f9ec-4d36-83ee-556488299aa3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/85f8a548-5175-40ef-b02f-09bf589bf734",
+   "@type": "Sentence",
+   "name": "Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas.",
+   "normScore": "32.703213610586005",
+   "score": "17.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/86a64c9d-b6b8-4a96-833f-69378ebbb2ab",
+   "@type": "Concept",
+   "name": "relict",
+   "normScore": "3.803131991051454",
+   "score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87c5d49a-f9ec-4d36-83ee-556488299aa3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Not reported/ Unknown"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8d14eb77-6920-47b0-b5ae-a1111635ba2d",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2c591719-e81d-4ab2-8188-8aad965ba1ba",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/8d307b58-1f0a-494d-8ffe-282fb47cac27",
+   "@type": "Phrase",
+   "name": "mountain peatland",
+   "normScore": "48.28431372549019",
+   "score": "19.7"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f35ba07d-06ae-4098-b5e7-9c6fdea57e2c",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/8d7fbe97-d3d7-43bd-84a3-910774e9d4da",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fac34898-c4b7-430e-8e1e-e692565faad9",
+   "@id": "https://w3id.org/ro-id/enrichment/8e8527f5-d3a1-4d71-9228-2598633fc01f",
+   "@type": "Lemma",
+   "name": "ecosystem",
+   "normScore": "17.75147928994083",
+   "score": "9.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9558b2c3-cbc1-48c9-811c-3b9da004a6c1",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "19.245283018867923",
+   "score": "5.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9653b350-63ef-4916-8381-09cff2641253",
+   "@type": "Domain",
+   "name": "ecology",
+   "normScore": "65.28301886792453",
+   "score": "17.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a0a4ebc9-ad0e-482f-a92e-ae79493da2f6",
+   "@type": "FieldOfResearch",
+   "name": "Ecological Applications"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a0da5c0a-8c48-4a71-b01e-ed53d6bfb11b",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3c438fe-255c-4f78-8a9b-e89284662d03",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Structural/physical: Ecosystem-based"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a59a29e0-fd48-40f4-ad34-a2fe82c86eaa",
+   "@type": "Concept",
+   "name": "suitability",
+   "normScore": "9.060402684563758",
+   "score": "8.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a79906c4-3323-4906-aa68-51c84a47a523",
+   "@type": "Phrase",
+   "name": "endangered ecosystem",
+   "normScore": "8.333333333333332",
+   "score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ab0f15af-9f5c-42de-849e-aa868c4c33af",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a3c438fe-255c-4f78-8a9b-e89284662d03"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/af55a417-1ac2-4283-aaf0-9d1a0e27a8d5",
+   "@type": "Lemma",
+   "name": "precipitation",
+   "normScore": "8.678500986193296",
+   "score": "4.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b40b925b-21e4-4e09-bf99-7aba5b68901c",
+   "@type": "Sentence",
+   "name": "Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence.",
+   "normScore": "27.788279773156898",
+   "score": "14.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b5810386-ec2f-43b0-ba42-f47dc090496d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/83a32e6c-469e-4ba5-92f4-3b00b082d775"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b994882b-994b-4c67-abf6-745bc53b06cd",
+   "@type": "Concept",
+   "name": "surge",
+   "normScore": "4.586129753914988",
+   "score": "4.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bb3517e9-4d17-4439-92b5-961ea0d18c0f",
+   "@type": "Lemma",
+   "name": "climate change",
+   "normScore": "10.650887573964498",
+   "score": "5.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c3559b3b-325f-496c-92e8-edf34a05a279",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4079b3c-7e6f-449f-a9d6-e8cd37968d82",
+   "@type": "FieldOfResearch",
+   "name": "Ecology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6323f04-2f38-47a2-a1da-f9c3570f8b1f",
+   "@type": "Concept",
+   "name": "climate change",
+   "normScore": "7.606263982102908",
+   "score": "6.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c882e620-69dd-4977-97f1-1d3122c439ec",
+   "@type": "Concept",
+   "name": "reduction",
+   "normScore": "6.823266219239374",
+   "score": "6.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d81cde19-fa18-45b3-8a78-884fea8dc7cc",
+   "@type": "Place",
+   "name": "Mediterranean Sea",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/363196"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q4918"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d8f7788e-e2dd-42a3-8523-95b3d75b8a84",
+   "@type": "Concept",
+   "name": "climate",
+   "normScore": "10.06711409395973",
+   "score": "9.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dbae8831-9877-47f2-af84-0e0cb756f6c7",
+   "@type": "Sentence",
+   "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species.",
+   "normScore": "39.50850661625709",
+   "score": "20.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e0af7a6f-2049-46a4-bb1a-b6745ca3b8ae",
+   "@type": "Concept",
+   "name": "probability",
+   "normScore": "4.138702460850111",
+   "score": "3.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ec6a1844-7fd1-4047-96c3-dc0e0d761184",
+   "@type": "Lemma",
+   "name": "suitability",
+   "normScore": "12.42603550295858",
+   "score": "6.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ec6ec05d-6350-471c-847e-522f9c6895c8",
+   "@type": "Lemma",
+   "name": "peatland",
+   "normScore": "28.99408284023669",
+   "score": "14.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f30e037e-eaa2-46cc-8721-87e8c9cc1a05",
+   "@type": "Concept",
+   "name": "ecosystem",
+   "normScore": "12.751677852348992",
+   "score": "11.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f75eba9c-a545-4255-9b95-f7fc58d33de9",
+   "@type": "NASA",
+   "name": "Life sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fdda63b2-71a6-4c01-a28f-e207969f5ec4",
+   "@type": "Phrase",
+   "name": "suitability assessment",
+   "normScore": "7.84313725490196",
+   "score": "3.2"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": "foaf:Agent",
    "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

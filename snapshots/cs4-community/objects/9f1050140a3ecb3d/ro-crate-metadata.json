@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,293 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/folders/b28a1076-e6b2-4ce4-9962-cb7b5ce8237b",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/https://doi.org/10.1016/j.envsci.2022.02.007",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:36:38.999726+00:00",
-   "dateCreated": "2026-06-17T19:36:38.999726+00:00",
-   "dateModified": "2026-12-11 00:57:42.016953+00:00",
-   "contributor": [],
-   "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change",
-   "description": "Climate change is affecting cities worldwide. Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success. The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change. Nature-based solutions (NBS) are increasingly proposed to adapt to and mitigate the adverse effects of climate change. This study aims to assess the coherence of the policies emerging from stakeholders’ perceptions of urban climate challenges and their preferred NBS to tackle them. Indeed, it considers whether departing from different urban climate challenges, stakeholders’ choices present a coherent articulation between priority interventions, proposed solutions and expected benefits. Using a survey applied to two Portuguese cities and the chi-squared automatic interaction detector (CHAID) algorithm, we analyse the answers provided by stakeholders. The stakeholders’ perceptions and preferences were not significantly influenced by their hierarchical position in their institutions, their city’s location and socioeconomic setting. Heatwaves and temperature rise together with drought and water scarcity are identified as future urban challenges in Portugal. Priority interventions, as well as preferred NBS and their expected benefits, are addressed. The results show that stakeholders may make decisions that form a coherent policy, in which acknowledgment of climate change’s effects interconnects with related priority interventions, suitable NBS and their benefits.",
-   "contentSize": 13277,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/daae7d63-de33-42b5-a02f-938f768324bd/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/daae7d63-de33-42b5-a02f-938f768324bd/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:36:38.999726+00:00",
+   "dateModified": "2026-06-29 09:10:56.188308+00:00",
+   "datePublished": "2026-06-17 19:36:38.999726+00:00",
+   "description": "Climate change is affecting cities worldwide. Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success. The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change. Nature-based solutions (NBS) are increasingly proposed to adapt to and mitigate the adverse effects of climate change. This study aims to assess the coherence of the policies emerging from stakeholders’ perceptions of urban climate challenges and their preferred NBS to tackle them. Indeed, it considers whether departing from different urban climate challenges, stakeholders’ choices present a coherent articulation between priority interventions, proposed solutions and expected benefits. Using a survey applied to two Portuguese cities and the chi-squared automatic interaction detector (CHAID) algorithm, we analyse the answers provided by stakeholders. The stakeholders’ perceptions and preferences were not significantly influenced by their hierarchical position in their institutions, their city’s location and socioeconomic setting. Heatwaves and temperature rise together with drought and water scarcity are identified as future urban challenges in Portugal. Priority interventions, as well as preferred NBS and their expected benefits, are addressed. The results show that stakeholders may make decisions that form a coherent policy, in which acknowledgment of climate change’s effects interconnects with related priority interventions, suitable NBS and their benefits.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/folders/b28a1076-e6b2-4ce4-9962-cb7b5ce8237b"
+    },
+    {
+     "@id": "https://doi.org/https://doi.org/10.1016/j.envsci.2022.02.007"
     }
    ],
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   "identifier": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
    },
+   "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0a2551b8-c7e9-4288-b587-58f9317e1754"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0bf300a6-85d4-48f5-aee3-19847ac065af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0dd02225-f9ac-4fd0-b0f1-0ab5025f6843"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/15824932-f85f-4687-9193-ff634f06775d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/15b159c3-2cbc-4c38-887f-073ec1e304a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1601e2ab-3b11-4f22-ac05-bcba68272a9f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1ab27829-c7f0-488a-887a-31ca07011c9e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/258e5e5f-897d-417c-aa06-b3b3998cefea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/27f4d94a-e69b-4fb8-8c6f-7dc9aa3b803d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/32b7f491-f0e3-4a2c-96a2-ed2a607ab6df"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/34aa7955-8785-4df0-8805-06dcc6188fad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/370ab60e-af62-478c-aef5-ba120f5e2581"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/371030d2-d7da-42b7-9628-9d5a1488edeb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/414f72de-5205-4f5b-a6d9-04ab4bb31484"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/454095f4-9dc4-451c-b641-e96dd63ed67e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/49f31810-509b-45da-b89b-16c9c72c1f55"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4c10d848-2360-4c68-b8c2-6bd9c6d15abe"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/57474f8b-7521-45b7-9de8-6c2b34ac6fc8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5db7099e-ba27-480f-a7ef-f8199bd0bf03"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/62d6bdb8-c342-4d91-98ae-ee14ef0c6ae3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6678fe21-4c87-48f7-a3b6-de5a4ad591ad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/68c5a57d-8d87-4549-9afd-7db6d9082bc2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6a1a984b-e528-43ac-999f-5e9830166e5b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7019a3b0-9905-49db-80f7-6b8825d642d2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/70dd5d91-8d3d-4a13-8ca6-12eb34313ffc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/73f5e6f0-6f02-4777-a01f-baa46157a1df"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/75e97c60-beec-4f40-ae8e-a87b44cd41be"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7ad2c0f4-876f-4225-8846-35d96fc11cdc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7cf80afc-83a3-4e32-82e4-64e53a1a5818"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7f7947b4-774a-4ca4-991d-97d43864971d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/801a4071-6b0b-485e-9ac4-36541148ae37"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8032ff09-3737-4633-acf5-90d4ac4f37bb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e9fe56e-403b-4eef-9cce-5c850dba3dc2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/911443be-7f49-40ff-918c-6a607793e8e3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/92544265-c230-4f09-a2b0-9d1454cbd2fb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/99c6e894-2340-4797-bfd5-35c4e4f33155"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9ae8a923-8b73-4e33-948a-706716442f38"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9e731f43-565a-4212-9449-b07d50b2cbb8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a8cb760c-c527-4c12-8ee8-05154196d05d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/adcce8c2-4020-4263-b00f-a9b3b7d53485"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bb1d3339-c974-4b11-beee-a9068eb44400"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/becfaf83-a8ab-4b6b-8c37-68ec2907801c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c0afd585-1394-4a0c-9cff-6135531f6bbe"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ccbf4bad-71f7-48f8-a47a-a6586c166dcf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cd63ee72-daf9-463b-b00b-55709ee990cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d785ad31-ccf5-4ae1-845b-103e96aea9e0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d8966bb7-3614-4be2-bf28-0a15b2128460"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eada4b50-849c-4431-aad2-6a93d45957c5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ec9a56f1-d11f-429a-a748-27926b5bbb26"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f6239449-5e29-4df2-ab11-508cf23bbd05"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f73de3e9-eb56-4a4d-a8a5-270439f8e208"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f8481f74-dd5a-44a5-8742-5705801aace8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f8a615af-96ea-44fa-8960-8c22e496855f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fd988558-c0be-4e87-bd03-157824bb58c2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fdb9afa6-fd4f-49fa-a01c-5d23a779ce72"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ff8f82f0-7499-45b4-8ef2-7de56b9b9b15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4dea0d77-4d77-442a-94cd-16619db00470"
+    }
+   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/product/1"
    },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/19d0704f-c09f-45cb-9472-145110e60bb4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/3d92f769-c05c-410b-96ab-103e58ce8404"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/5b403af4-6ce1-4d87-a883-d69c464f35a2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/69fdd110-9b1d-4cce-9098-e253e0a804e8"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/737b22d1-d0ba-4f1f-9be1-3eed0b872eca"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/86b7280c-0e38-4788-acd6-359ff5fbee7c"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/911bb26a-ee14-43af-a566-9c7a3f5b39b2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/995b60d6-e59d-4874-ab93-15c9be1ad719"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/bf97e0ee-24f6-42e2-ba34-0a5a6c3c2557"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/dd34a6d1-a4ef-44a5-8cfe-184d96f400a3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/e03410ef-44da-4269-8fab-289143730cae"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/https://doi.org/10.1016/j.envsci.2022.02.007",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe"
+   },
+   "contentUrl": "https://doi.org/https://doi.org/10.1016/j.envsci.2022.02.007",
+   "contributor": [],
+   "creator": {
+    "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe"
+   },
+   "dateCreated": "2026-06-17 19:36:41.715660+00:00",
+   "dateModified": "2026-06-17 19:36:45.479052+00:00",
+   "description": "Climate change is affecting cities worldwide. Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success. The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change. Nature-based solutions (NBS) are increasingly proposed to adapt to and mitigate the adverse effects of climate change. This study aims to assess the coherence of the policies emerging from stakeholders’ perceptions of urban climate challenges and their preferred NBS to tackle them. Indeed, it considers whether departing from different urban climate challenges, stakeholders’ choices present a coherent articulation between priority interventions, proposed solutions and expected benefits. Using a survey applied to two Portuguese cities and the chi-squared automatic interaction detector (CHAID) algorithm, we analyse the answers provided by stakeholders. The stakeholders’ perceptions and preferences were not significantly influenced by their hierarchical position in their institutions, their city’s location and socioeconomic setting. Heatwaves and temperature rise together with drought and water scarcity are identified as future urban challenges in Portugal. Priority interventions, as well as preferred NBS and their expected benefits, are addressed. The results show that stakeholders may make decisions that form a coherent policy, in which acknowledgment of climate change’s effects interconnects with related priority interventions, suitable NBS and their benefits.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change",
+   "sdDatePublished": "2026-06-17 19:36:41.715660+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe",
+   "@type": "foaf:Person",
+   "name": "Ana Paula Barreira",
+   "foaf:familyName": "Barreira",
+   "foaf:givenName": "Ana Paula"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/patricia-pinto-2jpqp5tbuefbe",
+   "@type": "foaf:Person",
+   "name": "PatrÃ­cia Pinto",
+   "foaf:familyName": "Pinto",
+   "foaf:givenName": "PatrÃ­cia"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/thomas-panagopoulos-2jpqp5tbuefbe",
+   "@type": "foaf:Person",
+   "name": "Thomas Panagopoulos",
+   "foaf:familyName": "Panagopoulos",
+   "foaf:givenName": "Thomas"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/vera-ferreira-2jpqp5tbuefbe",
+   "@type": "foaf:Person",
+   "name": "Vera Ferreira",
+   "foaf:familyName": "Ferreira",
+   "foaf:givenName": "Vera"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/1462-9011",
+   "@type": "bibo:Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "1462-9011",
+   "bibo:issn": "1462-9011",
+   "name": "Environmental Science &amp; Policy",
+   "owl:sameAs": "urn:issn:1462-9011"
   },
   {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/folders/b28a1076-e6b2-4ce4-9962-cb7b5ce8237b",
@@ -187,85 +348,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/https://doi.org/10.1016/j.envsci.2022.02.007",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change",
-   "creator": [
-    {
-     "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T19:36:41.715660+00:00",
-   "dateCreated": "2026-06-17T19:36:41.715660+00:00",
-   "dateModified": "2026-06-17T19:36:41.715660+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/d9b9a9b1-379f-4dcd-ab64-100b0b6551b2/download/",
-   "description": "Climate change is affecting cities worldwide. Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success. The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change. Nature-based solutions (NBS) are increasingly proposed to adapt to and mitigate the adverse effects of climate change. This study aims to assess the coherence of the policies emerging from stakeholders’ perceptions of urban climate challenges and their preferred NBS to tackle them. Indeed, it considers whether departing from different urban climate challenges, stakeholders’ choices present a coherent articulation between priority interventions, proposed solutions and expected benefits. Using a survey applied to two Portuguese cities and the chi-squared automatic interaction detector (CHAID) algorithm, we analyse the answers provided by stakeholders. The stakeholders’ perceptions and preferences were not significantly influenced by their hierarchical position in their institutions, their city’s location and socioeconomic setting. Heatwaves and temperature rise together with drought and water scarcity are identified as future urban challenges in Portugal. Priority interventions, as well as preferred NBS and their expected benefits, are addressed. The results show that stakeholders may make decisions that form a coherent policy, in which acknowledgment of climate change’s effects interconnects with related priority interventions, suitable NBS and their benefits."
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/thomas-panagopoulos-2jpqp5tbuefbe",
-   "foaf:familyName": "Panagopoulos",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "Thomas Panagopoulos",
-   "foaf:givenName": "Thomas"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe",
-   "foaf:familyName": "Barreira",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "Ana Paula Barreira",
-   "foaf:givenName": "Ana Paula"
-  },
-  {
-   "@id": "https://id.crossref.org/issn/1462-9011",
-   "name": "Environmental Science &amp; Policy",
-   "@type": "http://purl.org/ontology/bibo/Journal",
-   "http://prismstandard.org/namespaces/basic/2.1/issn": "1462-9011",
-   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1462-9011",
-   "bibo:issn": "1462-9011"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/vera-ferreira-2jpqp5tbuefbe",
-   "foaf:givenName": "Vera",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "Vera Ferreira",
-   "foaf:familyName": "Ferreira"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/patricia-pinto-2jpqp5tbuefbe",
-   "name": "PatrÃ­cia Pinto",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "foaf:givenName": "PatrÃ­cia",
-   "foaf:familyName": "Pinto"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/2",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2268339"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Faro"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/3",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6086958"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Nelson"
-  },
-  {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/product/1",
    "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "policy priority, Policy journal homepage, stakeholders' choice, resistance mechanisms, priority intervention, policy definition, awareness of climate change, stakeholders' perception, implementation of NBS, Policy implementation, per- ceptions, benefits of NBS, stakeholders' selection, stakeholders' preference, stakeholder category, Elvas municipality, mentation activity, NBS project, stakeholder identification, CHAID method, discriminant variable, CHAID algorithm, chi-square independence test, stakeholders' characteristic, stakeholders' identification, descriptive statistics",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/8"
@@ -294,32 +379,68 @@
     {
      "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/5"
     }
-   ],
-   "https://schema.org/keywords": "policy priority, Policy journal homepage, stakeholders' choice, resistance mechanisms, priority intervention, policy definition, awareness of climate change, stakeholders' perception, implementation of NBS, Policy implementation, per- ceptions, benefits of NBS, stakeholders' selection, stakeholders' preference, stakeholder category, Elvas municipality, mentation activity, NBS project, stakeholder identification, CHAID method, discriminant variable, CHAID algorithm, chi-square independence test, stakeholders' characteristic, stakeholders' identification, descriptive statistics",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   }
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/1",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
-   },
-   "https://schema.org/name": "Portugal"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Faro",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2268339"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Nelson",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6086958"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Hami",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/1529484"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Italy",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3175395"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Wien",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2761333;2761367;2761369"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Rotterdam",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2747891"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Rotterdam"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/8",
-   "https://schema.org/name": "Spain",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Spain",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2510769"
    }
@@ -327,182 +448,467 @@
   {
    "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/9",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "New York",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/5128581"
-   },
-   "https://schema.org/name": "New York"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/5",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3175395"
-   },
-   "https://schema.org/name": "Italy"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/4",
-   "https://schema.org/name": "Hami",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/1529484"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd/spatial/6",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2761333;2761367;2761369"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Wien"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2c512c01-835c-4936-ac19-6a101a4fe512",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bf97e0ee-24f6-42e2-ba34-0a5a6c3c2557",
+   "@id": "https://w3id.org/ro-id/enrichment/0a2551b8-c7e9-4288-b587-58f9317e1754",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9820a581-7162-4329-9648-87ec4e5fe5b0"
+    "@id": "https://w3id.org/ro-id/enrichment/d1c3ce43-6059-4dee-9a1f-c674f7ddd920"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e03410ef-44da-4269-8fab-289143730cae",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/70fb9da5-656c-47ae-9755-e19f4a3eeaf5"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/0bf300a6-85d4-48f5-aee3-19847ac065af",
+   "@type": "FieldOfResearch",
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0dd02225-f9ac-4fd0-b0f1-0ab5025f6843",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0f6b320b-7b76-4c92-996f-ce72770e432d",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
+   "name": "Nature-based Solutions and Ecosystem-based Approach"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4cce05c3-7956-4d98-8ce7-c28c110d8a66",
+   "@id": "https://w3id.org/ro-id/enrichment/134b4268-9d70-43ab-bd6b-12e7846a5793",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Institutional: Government policies and programs"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/703954d6-9369-484a-9606-3943fef72876",
+   "@id": "https://w3id.org/ro-id/enrichment/14d25651-55d6-4c67-8dea-a1565803406e",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Local policy"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/70fb9da5-656c-47ae-9755-e19f4a3eeaf5",
+   "@id": "https://w3id.org/ro-id/enrichment/15824932-f85f-4687-9193-ff634f06775d",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/737b22d1-d0ba-4f1f-9be1-3eed0b872eca",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c108ad57-b762-4e09-85e3-ebe7781513af"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/19d0704f-c09f-45cb-9472-145110e60bb4",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a0a3af03-7b6f-4123-816b-91b146056533"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/995b60d6-e59d-4874-ab93-15c9be1ad719",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2c512c01-835c-4936-ac19-6a101a4fe512"
-   },
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c108ad57-b762-4e09-85e3-ebe7781513af",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/69fdd110-9b1d-4cce-9098-e253e0a804e8",
    "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/400ed9ec-c8d9-4383-8ed1-becd8596837a"
+    "@id": "https://w3id.org/ro-id/enrichment/134b4268-9d70-43ab-bd6b-12e7846a5793"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/86b7280c-0e38-4788-acd6-359ff5fbee7c",
+   "@id": "https://w3id.org/ro-id/enrichment/15b159c3-2cbc-4c38-887f-073ec1e304a0",
+   "@type": "Phrase",
+   "name": "bottom-up policy",
+   "normScore": "7.858546168958742",
+   "score": "4.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1601e2ab-3b11-4f22-ac05-bcba68272a9f",
+   "@type": "Concept",
+   "name": "hot weather",
+   "normScore": "5.9668508287292825",
+   "score": "5.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1ab27829-c7f0-488a-887a-31ca07011c9e",
+   "@type": "Lemma",
+   "name": "climate change",
+   "normScore": "23.320158102766793",
+   "score": "11.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/20798a36-7788-45d7-9a4a-35baa877270a",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology",
+   "name": "Climate change impacts, risks and adaptation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/258e5e5f-897d-417c-aa06-b3b3998cefea",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25e6dfe8-2768-499f-80ae-211241fc0c57",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Surveys and Questionnaires"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/27f4d94a-e69b-4fb8-8c6f-7dc9aa3b803d",
+   "@type": "FieldOfResearch",
+   "name": "Ecological Applications"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/32b7f491-f0e3-4a2c-96a2-ed2a607ab6df",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4cce05c3-7956-4d98-8ce7-c28c110d8a66"
+    "@id": "https://w3id.org/ro-id/enrichment/0f6b320b-7b76-4c92-996f-ce72770e432d"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/17100ad7-325b-441b-a73a-ea2f2f3ce793",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9820a581-7162-4329-9648-87ec4e5fe5b0",
+   "@id": "https://w3id.org/ro-id/enrichment/340eedd9-1823-42d2-b611-e9a73f3fbd24",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Not reported/ Unknown"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3d92f769-c05c-410b-96ab-103e58ce8404",
+   "@id": "https://w3id.org/ro-id/enrichment/34aa7955-8785-4df0-8805-06dcc6188fad",
+   "@type": "NASA",
+   "name": "Environment pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/370ab60e-af62-478c-aef5-ba120f5e2581",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/340eedd9-1823-42d2-b611-e9a73f3fbd24"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/371030d2-d7da-42b7-9628-9d5a1488edeb",
+   "@type": "Phrase",
+   "name": "priority intervention",
+   "normScore": "24.754420432220037",
+   "score": "12.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/414f72de-5205-4f5b-a6d9-04ab4bb31484",
+   "@type": "IPTC",
+   "name": "Shareholder",
+   "path": "Economy, business and finance/Business information/Business finance/Shareholder"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/454095f4-9dc4-451c-b641-e96dd63ed67e",
+   "@type": "Phrase",
+   "name": "climate change's effect",
+   "normScore": "9.823182711198427",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47002b94-ba0e-44b4-a13b-cdd9183af2b6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Government/ Public Sector"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/49f31810-509b-45da-b89b-16c9c72c1f55",
+   "@type": "Sentence",
+   "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change Climate change is affecting cities worldwide.",
+   "normScore": "58.10055865921788",
+   "score": "31.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4c10d848-2360-4c68-b8c2-6bd9c6d15abe",
+   "@type": "Lemma",
+   "name": "policy",
+   "normScore": "14.624505928853752",
+   "score": "7.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4dea0d77-4d77-442a-94cd-16619db00470",
+   "@type": "Lemma",
+   "name": "priority",
+   "normScore": "20.355731225296438",
+   "score": "10.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/57474f8b-7521-45b7-9de8-6c2b34ac6fc8",
+   "@type": "Concept",
+   "name": "attitude",
+   "normScore": "4.972375690607736",
+   "score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5db7099e-ba27-480f-a7ef-f8199bd0bf03",
+   "@type": "Concept",
+   "name": "policy",
+   "normScore": "11.04972375690608",
+   "score": "10.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/62d6bdb8-c342-4d91-98ae-ee14ef0c6ae3",
+   "@type": "Lemma",
+   "name": "nb",
+   "normScore": "13.241106719367586",
+   "score": "6.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6678fe21-4c87-48f7-a3b6-de5a4ad591ad",
+   "@type": "Concept",
+   "name": "intervention",
+   "normScore": "7.845303867403316",
+   "score": "7.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/68c5a57d-8d87-4549-9afd-7db6d9082bc2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/47002b94-ba0e-44b4-a13b-cdd9183af2b6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6a1a984b-e528-43ac-999f-5e9830166e5b",
+   "@type": "Concept",
+   "name": "temperature",
+   "normScore": "3.4254143646408846",
+   "score": "3.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6b8c8fd9-36f5-4a67-a5ca-484970eaef90",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7019a3b0-9905-49db-80f7-6b8825d642d2",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/70dd5d91-8d3d-4a13-8ca6-12eb34313ffc",
+   "@type": "IPTC",
+   "name": "Climate change",
+   "path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/73f5e6f0-6f02-4777-a01f-baa46157a1df",
+   "@type": "Domain",
+   "name": "ecology",
+   "normScore": "55.769230769230774",
+   "score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/75e97c60-beec-4f40-ae8e-a87b44cd41be",
+   "@type": "Concept",
+   "name": "priority",
+   "normScore": "12.928176795580113",
+   "score": "11.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7ad2c0f4-876f-4225-8846-35d96fc11cdc",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7cf80afc-83a3-4e32-82e4-64e53a1a5818",
+   "@type": "Sentence",
+   "name": "Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success.",
+   "normScore": "25.325884543761642",
+   "score": "13.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7f7947b4-774a-4ca4-991d-97d43864971d",
+   "@type": "Sentence",
+   "name": "The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change.",
+   "normScore": "16.573556797020487",
+   "score": "8.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/801a4071-6b0b-485e-9ac4-36541148ae37",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate Hazard",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/703954d6-9369-484a-9606-3943fef72876"
+    "@id": "https://w3id.org/ro-id/enrichment/6b8c8fd9-36f5-4a67-a5ca-484970eaef90"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a0a3af03-7b6f-4123-816b-91b146056533",
+   "@id": "https://w3id.org/ro-id/enrichment/8032ff09-3737-4633-acf5-90d4ac4f37bb",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7c786431-30f5-489d-bda8-2eaa58a3c783",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/400ed9ec-c8d9-4383-8ed1-becd8596837a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/dd34a6d1-a4ef-44a5-8cfe-184d96f400a3",
+   "name": "User Needs (RAST)",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/17100ad7-325b-441b-a73a-ea2f2f3ce793"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
+    "@id": "https://w3id.org/ro-id/enrichment/8d66cbc3-ec1e-40d9-81ff-65ef3edb90ea"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5b403af4-6ce1-4d87-a883-d69c464f35a2",
+   "@id": "https://w3id.org/ro-id/enrichment/8d66cbc3-ec1e-40d9-81ff-65ef3edb90ea",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Identification of adaptation options"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e9fe56e-403b-4eef-9cce-5c850dba3dc2",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/911443be-7f49-40ff-918c-6a607793e8e3",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "44.23076923076923",
+   "score": "4.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/92544265-c230-4f09-a2b0-9d1454cbd2fb",
+   "@type": "Concept",
+   "name": "benefit",
+   "normScore": "3.3149171270718236",
+   "score": "3.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/99c6e894-2340-4797-bfd5-35c4e4f33155",
+   "@type": "Concept",
+   "name": "city",
+   "normScore": "6.187845303867404",
+   "score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9ae8a923-8b73-4e33-948a-706716442f38",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7c786431-30f5-489d-bda8-2eaa58a3c783"
+    "@id": "https://w3id.org/ro-id/enrichment/14d25651-55d6-4c67-8dea-a1565803406e"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/911bb26a-ee14-43af-a566-9c7a3f5b39b2",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1026674f-3c3d-462b-9a98-340ae003aab1"
+   "@id": "https://w3id.org/ro-id/enrichment/9e731f43-565a-4212-9449-b07d50b2cbb8",
+   "@type": "Place",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1026674f-3c3d-462b-9a98-340ae003aab1",
+   "@id": "https://w3id.org/ro-id/enrichment/a8cb760c-c527-4c12-8ee8-05154196d05d",
+   "@type": "Phrase",
+   "name": "policy priority",
+   "normScore": "23.182711198428287",
+   "score": "11.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/adcce8c2-4020-4263-b00f-a9b3b7d53485",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bb1d3339-c974-4b11-beee-a9068eb44400",
+   "@type": "Concept",
+   "name": "solution",
+   "normScore": "5.303867403314918",
+   "score": "4.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/becfaf83-a8ab-4b6b-8c37-68ec2907801c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/20798a36-7788-45d7-9a4a-35baa877270a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c0afd585-1394-4a0c-9cff-6135531f6bbe",
+   "@type": "Concept",
+   "name": "stakeholder",
+   "normScore": "10.497237569060776",
+   "score": "9.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccbf4bad-71f7-48f8-a47a-a6586c166dcf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/25e6dfe8-2768-499f-80ae-211241fc0c57"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd63ee72-daf9-463b-b00b-55709ee990cc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e26ed016-b738-47f0-8d53-9da70a669b27"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d1c3ce43-6059-4dee-9a1f-c674f7ddd920",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Urban"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d785ad31-ccf5-4ae1-845b-103e96aea9e0",
+   "@type": "Lemma",
+   "name": "intervention",
+   "normScore": "12.252964426877469",
+   "score": "6.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d8966bb7-3614-4be2-bf28-0a15b2128460",
+   "@type": "FieldOfResearch",
+   "name": "Studies in Human Society"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e26ed016-b738-47f0-8d53-9da70a669b27",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eada4b50-849c-4431-aad2-6a93d45957c5",
+   "@type": "Lemma",
+   "name": "stakeholder",
+   "normScore": "16.205533596837938",
+   "score": "8.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ec9a56f1-d11f-429a-a748-27926b5bbb26",
+   "@type": "Concept",
+   "name": "effects of climate change",
+   "normScore": "3.4254143646408846",
+   "score": "3.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f6239449-5e29-4df2-ab11-508cf23bbd05",
+   "@type": "FieldOfResearch",
+   "name": "Physical Geography and Environmental Geoscience"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f73de3e9-eb56-4a4d-a8a5-270439f8e208",
+   "@type": "Concept",
+   "name": "challenge",
+   "normScore": "4.751381215469614",
+   "score": "4.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f8481f74-dd5a-44a5-8742-5705801aace8",
+   "@type": "Concept",
+   "name": "climate change",
+   "normScore": "14.806629834254146",
+   "score": "13.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f8a615af-96ea-44fa-8960-8c22e496855f",
+   "@type": "Phrase",
+   "name": "climate change climate change",
+   "normScore": "34.381139489194496",
+   "score": "17.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fd988558-c0be-4e87-bd03-157824bb58c2",
+   "@type": "Concept",
+   "name": "perception",
+   "normScore": "5.52486187845304",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fdb9afa6-fd4f-49fa-a01c-5d23a779ce72",
+   "@type": "FieldOfResearch",
+   "name": "Policy and Administration"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ff8f82f0-7499-45b4-8ef2-7de56b9b9b15",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": "foaf:Agent",
    "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

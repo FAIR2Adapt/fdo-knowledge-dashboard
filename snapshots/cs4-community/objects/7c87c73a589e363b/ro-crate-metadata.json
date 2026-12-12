@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,130 +51,816 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/folders/60e8ebbc-27f2-45d2-bed0-912f18170184",
-     "@type": "Dataset"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T18:38:21.733855+00:00",
-   "dateCreated": "2026-06-17T18:38:21.733855+00:00",
-   "dateModified": "2026-12-11 00:47:31.072491+00:00",
-   "contributor": [],
-   "name": "Mediterranean habitat loss under future climate conditions: Assessing impacts on the Natura 2000 protected area network",
-   "description": "The Mediterranean basin is a global hotspot of biological diversity and the most rich biodiversity region in Europe. Nevertheless, climate-driven habitat loss is one of the most serious concerns for biodiversity conservation in this region. We assess Mediterranean habitat loss and conversion into arid habitat under scenarios of climate change and evaluate protected areas, including Natura 2000 sites, which will be affected by these changes. We mapped shifts of Mediterranean and arid domains using four bias-corrected simulations from Regional Climate Models for two emission scenarios over this century, disaggregated to a 1 km grid size. Our results indicate that by the end of the century the Euro-Mediterranean domain is projected to shift into other climatic domains by an area equivalent to 53–121% of its current size. However it is projected to lose 11–25% of its current extent, which represents an area close to the size of Greece and Portugal combined. The loss is entirely due to shifts of the arid domain. Additionally, our results indicate that the extent of the arid domain is projected to increase by 228–450% of its current size in the European region. The shrinking of the current Euro-Mediterranean domain is projected to affect 15–23% of the Mediterranean Natura 2000 sites, and the loss in these sites is projected at 13–30% of its current area. Loss is projected to occur in central and southern areas of the Iberian Peninsula, southern Italy and the island of Sicily, south-eastern Greece, Cyprus, Malta and central Turkey. Computed changes in projected climatic parameters indicate that current areas of the Euro-Mediterranean domain will be hotter and drier. Temperature increase and precipitation decrease are projected to be more marked in the summer half of the year. As early as in the 2020s annual temperature is projected to increase by 0.9–1.4 °C with respect to the present reference climate, reaching an increase of 2.2–3.6 °C by the end of the century. By this period, summer precipitation is projected to decrease by 24–46% and annual precipitation by 14–23%. We provide insight into several aspects of adaptation and management of Mediterranean protected areas. A proactive approach taking into consideration landscape connectivity and the concomitant threats triggered by climate change is a priority. Proactive adaptation and management promoting investments in Green Infrastructure and a denser network of interconnected protected areas are necessary instruments for preserving Mediterranean biodiversity from the threats of habitat loss.",
-   "contentSize": 13151,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/f30b045d-708a-4aa7-b4aa-4c273fbcede3/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"Mediterranean habitat loss under future climate conditions: Assessing impacts on the Natura 2000 protected area network.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/f30b045d-708a-4aa7-b4aa-4c273fbcede3/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 18:38:21.733855+00:00",
+   "dateModified": "2026-06-18 15:00:43.395729+00:00",
+   "datePublished": "2026-06-17 18:38:21.733855+00:00",
+   "description": "The Mediterranean basin is a global hotspot of biological diversity and the most rich biodiversity region in Europe. Nevertheless, climate-driven habitat loss is one of the most serious concerns for biodiversity conservation in this region. We assess Mediterranean habitat loss and conversion into arid habitat under scenarios of climate change and evaluate protected areas, including Natura 2000 sites, which will be affected by these changes. We mapped shifts of Mediterranean and arid domains using four bias-corrected simulations from Regional Climate Models for two emission scenarios over this century, disaggregated to a 1 km grid size. Our results indicate that by the end of the century the Euro-Mediterranean domain is projected to shift into other climatic domains by an area equivalent to 53–121% of its current size. However it is projected to lose 11–25% of its current extent, which represents an area close to the size of Greece and Portugal combined. The loss is entirely due to shifts of the arid domain. Additionally, our results indicate that the extent of the arid domain is projected to increase by 228–450% of its current size in the European region. The shrinking of the current Euro-Mediterranean domain is projected to affect 15–23% of the Mediterranean Natura 2000 sites, and the loss in these sites is projected at 13–30% of its current area. Loss is projected to occur in central and southern areas of the Iberian Peninsula, southern Italy and the island of Sicily, south-eastern Greece, Cyprus, Malta and central Turkey. Computed changes in projected climatic parameters indicate that current areas of the Euro-Mediterranean domain will be hotter and drier. Temperature increase and precipitation decrease are projected to be more marked in the summer half of the year. As early as in the 2020s annual temperature is projected to increase by 0.9–1.4 °C with respect to the present reference climate, reaching an increase of 2.2–3.6 °C by the end of the century. By this period, summer precipitation is projected to decrease by 24–46% and annual precipitation by 14–23%. We provide insight into several aspects of adaptation and management of Mediterranean protected areas. A proactive approach taking into consideration landscape connectivity and the concomitant threats triggered by climate change is a priority. Proactive adaptation and management promoting investments in Green Infrastructure and a denser network of interconnected protected areas are necessary instruments for preserving Mediterranean biodiversity from the threats of habitat loss.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": {
+    "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/folders/60e8ebbc-27f2-45d2-bed0-912f18170184"
+   },
+   "identifier": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Mediterranean habitat loss under future climate conditions: Assessing impacts on the Natura 2000 protected area network",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/enrichment/0384065d-8af3-484b-9b6e-1971e0b09537"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/03cb19f1-4e33-4308-93f4-36f48eb1acb4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0cecc68d-e223-46c5-a222-35a08dcc2bdb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0dd017e6-d155-4e2c-9f5f-746b6efada77"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0fa2e6bf-a7d2-4530-bb69-f68929121359"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/10099701-4109-413c-8143-d66ec64dc217"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/175853a9-5e5e-4276-a06f-9897700d3bbc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/209ae441-f58b-42d5-865d-a72c58800522"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/25e92ee7-d67d-45b6-b4f5-2efe48a5f3b5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2d289149-2205-4462-8e1f-3a55b6808b69"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/39a70649-6993-4d87-931b-3c86ebe491f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3c858d5b-2bda-4fae-8fab-518d6af71d2b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3d6881c9-e429-4a4f-aa18-a5a3037ca6b2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/482310aa-ea00-4869-bebf-135a571affab"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4f05fb77-a660-4c03-88b6-7bb90534d019"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5477c472-1806-4fee-bf49-af320896451b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/55515f2f-04da-4dca-811f-1f0b9bb2faba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/56c9f1c8-4691-4a72-83c1-8c56dd938d8c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/60438502-49bf-42a8-87f0-df81b5d19756"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/640d046e-8e11-496a-a74c-f2326379ef22"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/65b9f1f7-dba5-4754-9441-926ca895b211"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/661e0652-7dcc-499d-b058-e7251b68eea1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6adac7ce-e842-4557-8aff-f16ee4290bb7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6d79cb0f-5f3d-459d-a5f4-7f21e41c14ad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/772e26aa-bb08-4456-a96f-65910148b67d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/77be0754-7451-4d98-92ea-2df86ddd0437"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7c30a05b-c9d5-4400-a768-0ae82efd7cf5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7d7ce0b1-4f18-4b9b-81be-fb8bcb7b42e3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/807b7a9e-abf2-46e2-8782-7bac328a1e5e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8246eed2-1c7c-4a16-bd62-5559c809f6f7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/83bb71c7-543f-4599-abbd-9249acb6c025"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/886826bb-628e-4527-89f5-3f316b044359"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8bbb46bb-7a0d-4885-8427-c550f5d21c5a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8c1652fa-192e-4c2c-ade4-cd68a9fb7971"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8de8b224-28ae-4d7e-892f-d30ab552e630"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8f7bc1cb-bc9e-47f3-a662-9e488584ad96"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/92fbe617-d15a-4656-a59f-26228f5529bd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9349d108-4bee-4e5f-a309-084c55b01298"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/93704894-84a5-492a-86b3-06875a2b675a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/93f85679-4dc3-4ac7-991c-25718785e688"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9bde103b-1cdc-4a2d-974a-eb5331081806"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a4893659-7602-4c5b-93ce-9db4986171d1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a49ef19c-04f9-4b1b-a276-839182c0cf70"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a72670d7-0b90-4e10-8578-591e696b9660"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b703c544-7fe0-4541-994e-ad5724dc8dc1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b8897ef5-2153-4d36-9ab5-4edd5ff7580a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bc2151e5-9e14-43bb-a9a2-87d53994643e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c170cccf-de2b-4275-93fe-de1c08f8b368"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6d6e902-a55e-4468-8130-8e293731d649"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c801c3da-3168-45b2-afdd-78d0fecaa6da"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c9960497-0259-4690-adf6-8f5e034248f8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ca2ebf75-77ec-4b59-be45-2d06bf4f0ac4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/caf9b652-6352-4322-910f-12d79ed0486c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d38d5db7-c353-4933-a362-705caab50450"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d9cf23c1-553d-41af-ac21-7f347418a233"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/de55d129-ac71-436f-91c7-a862c5e12368"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e0f95e23-b227-4432-b031-ffb3b7a6eadf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e14616d6-b11b-47ed-98c5-ff446a3981ad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e1a6f81e-7239-4280-9dbd-89f974f4dff7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e647f1bc-3532-4772-b826-31c0e46d3f3d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e7f553f8-cd13-4f2d-8c6a-311e1305b9b3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e81c8914-a745-48a4-b40c-4c7015022ac2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e868f5c6-e35d-44de-8892-f8023d41646b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ec57ddd2-2120-45af-aa6e-cd6f8565ad72"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/edffebab-e626-4a93-aa4e-56e6cda3194b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ee69dea8-cd4e-439d-858f-68926ade8195"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f1620bcf-31c3-4756-b047-1f2b2dbec2cd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f1a0c4e4-32e5-452c-a95b-852ab65f754b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fc5109e8-9046-4841-b3f2-ff18f4b72ab8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fe6ff929-33b5-42a0-b4b7-ec8097d62554"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fe7cebf1-12d4-42b9-8a80-43aa073f1969"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8d6e130a-81e3-4b13-b765-0fde1459ad48"
     }
    ],
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
-   },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/product/1"
    },
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/232eb089-4195-419d-8821-715156b0d13e"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/49ba008e-9360-47d2-bbcd-e502e0a86a46"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/7a644e15-d2c0-4c02-a2e6-b02b169d5e17"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/8c3b4359-b981-4714-82ad-796f2c47d248"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/91d0f2b1-7525-43f5-be04-98a6c6dcc7cd"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/97ef411f-5afd-45c0-8714-09fa8d7f4b55"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/ad14bab9-6b9a-449a-8827-4d77fdddd268"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/b3d82928-c3e7-44cb-acc5-3c1abdeba86f"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/b9019904-5fa9-4b98-a233-3e94e178e36a"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/ce2ffddf-c52e-4c2a-a5e4-d3a3c7a38489"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/e3e7921f-f737-448c-ac1a-2a36bb6e754a"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"Mediterranean habitat loss under future climate conditions: Assessing impacts on the Natura 2000 protected area network.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://w3id.org/ro-id/enrichment/0384065d-8af3-484b-9b6e-1971e0b09537",
+   "@type": "FieldOfResearch",
+   "name": "Ecology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/03cb19f1-4e33-4308-93f4-36f48eb1acb4",
+   "@type": "TimeReference",
+   "name": "summer"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/089f64ff-9577-4f9b-9266-11108c6aaff1",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "European/ Subnational policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/09431782-153e-40ec-af20-8393cf753d67",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Scenario Analysis"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0cecc68d-e223-46c5-a222-35a08dcc2bdb",
+   "@type": "IPTC",
+   "name": "Climate change",
+   "path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0dd017e6-d155-4e2c-9f5f-746b6efada77",
+   "@type": "Place",
+   "name": "Iberia",
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q12837"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0fa2e6bf-a7d2-4530-bb69-f68929121359",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/089f64ff-9577-4f9b-9266-11108c6aaff1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/10099701-4109-413c-8143-d66ec64dc217",
+   "@type": "Place",
+   "name": "Central Turkey"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/175853a9-5e5e-4276-a06f-9897700d3bbc",
+   "@type": "FieldOfResearch",
+   "name": "Biological Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/209ae441-f58b-42d5-865d-a72c58800522",
+   "@type": "Concept",
+   "name": "biodiversity",
+   "normScore": "10.186757215619693",
+   "score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25e92ee7-d67d-45b6-b4f5-2efe48a5f3b5",
+   "@type": "Sentence",
+   "name": "Nevertheless, climate-driven habitat loss is one of the most serious concerns for biodiversity conservation in this region.",
+   "normScore": "24.379232505643344",
+   "score": "10.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d289149-2205-4462-8e1f-3a55b6808b69",
+   "@type": "Lemma",
+   "name": "precipitation",
+   "normScore": "14.38679245283019",
+   "score": "6.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/39a70649-6993-4d87-931b-3c86ebe491f4",
+   "@type": "Place",
+   "name": "South Italy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3c858d5b-2bda-4fae-8fab-518d6af71d2b",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3d6881c9-e429-4a4f-aa18-a5a3037ca6b2",
+   "@type": "Lemma",
+   "name": "climate change",
+   "normScore": "13.679245283018869",
+   "score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/482310aa-ea00-4869-bebf-135a571affab",
+   "@type": "Place",
+   "name": "Green Infrastructure"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4f05fb77-a660-4c03-88b6-7bb90534d019",
+   "@type": "Phrase",
+   "name": "interconnected protected areas",
+   "normScore": "17.846153846153847",
+   "score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50610066-f557-46ea-885a-34459b296062",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Identification of risks"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/544c464b-7879-4b5d-a7fd-37d99a8ccb88",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academic/ Institutional"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5477c472-1806-4fee-bf49-af320896451b",
+   "@type": "Sentence",
+   "name": "Mediterranean habitat loss under future climate conditions: Assessing impacts on the Natura 2000 protected area network The Mediterranean basin is a global hotspot of biological diversity and the most rich biodiversity region in Europe.",
+   "normScore": "41.309255079006775",
+   "score": "18.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/55515f2f-04da-4dca-811f-1f0b9bb2faba",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/85af6567-a0d2-4b7c-b9d6-b1b0efb4d0f9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/56c9f1c8-4691-4a72-83c1-8c56dd938d8c",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5861f184-ea1c-4218-a45b-9462aa9cc85e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Droughts"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/60438502-49bf-42a8-87f0-df81b5d19756",
+   "@type": "Lemma",
+   "name": "habitat loss",
+   "normScore": "13.679245283018869",
+   "score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/640d046e-8e11-496a-a74c-f2326379ef22",
+   "@type": "Place",
+   "name": "Europe",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/6255148"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q46"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/65b9f1f7-dba5-4754-9441-926ca895b211",
+   "@type": "Concept",
+   "name": "shrinking",
+   "normScore": "6.451612903225806",
+   "score": "3.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/661e0652-7dcc-499d-b058-e7251b68eea1",
+   "@type": "Place",
+   "name": "Sicily"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6adac7ce-e842-4557-8aff-f16ee4290bb7",
+   "@type": "IPTC",
+   "name": "Conservation",
+   "path": "Environment/Conservation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6d79cb0f-5f3d-459d-a5f4-7f21e41c14ad",
+   "@type": "Concept",
+   "name": "climate",
+   "normScore": "10.186757215619693",
+   "score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/772e26aa-bb08-4456-a96f-65910148b67d",
+   "@type": "Place",
+   "name": "Malta",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2562770"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q233"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/77be0754-7451-4d98-92ea-2df86ddd0437",
+   "@type": "FieldOfResearch",
+   "name": "Physical Geography and Environmental Geoscience"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7c30a05b-c9d5-4400-a768-0ae82efd7cf5",
+   "@type": "Concept",
+   "name": "site",
+   "normScore": "5.942275042444821",
+   "score": "3.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7d7ce0b1-4f18-4b9b-81be-fb8bcb7b42e3",
+   "@type": "FieldOfResearch",
+   "name": "Ecological Applications"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/807b7a9e-abf2-46e2-8782-7bac328a1e5e",
+   "@type": "TimeReference",
+   "name": "2000"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8246eed2-1c7c-4a16-bd62-5559c809f6f7",
+   "@type": "Concept",
+   "name": "reduction",
+   "normScore": "7.97962648556876",
+   "score": "4.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/83bb71c7-543f-4599-abbd-9249acb6c025",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/85af6567-a0d2-4b7c-b9d6-b1b0efb4d0f9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Biodiversity"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/886826bb-628e-4527-89f5-3f316b044359",
+   "@type": "Place",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8bbb46bb-7a0d-4885-8427-c550f5d21c5a",
+   "@type": "IPTC",
+   "name": "Animal",
+   "path": "Human interest/Animal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c1652fa-192e-4c2c-ade4-cd68a9fb7971",
+   "@type": "Concept",
+   "name": "management",
+   "normScore": "5.263157894736842",
+   "score": "3.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8d6e130a-81e3-4b13-b765-0fde1459ad48",
+   "@type": "NASA",
+   "name": "Environment pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8de8b224-28ae-4d7e-892f-d30ab552e630",
+   "@type": "Concept",
+   "name": "protected area",
+   "normScore": "16.6383701188455",
+   "score": "9.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f7bc1cb-bc9e-47f3-a662-9e488584ad96",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f773b88c-d62d-48bf-9387-0477afb5e9e6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/92fbe617-d15a-4656-a59f-26228f5529bd",
+   "@type": "NASA",
+   "name": "Life sciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9349d108-4bee-4e5f-a309-084c55b01298",
+   "@type": "Place",
+   "name": "Mediterranean Natura"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/93704894-84a5-492a-86b3-06875a2b675a",
+   "@type": "TimeReference",
+   "name": "in the summer half of the year"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/93f85679-4dc3-4ac7-991c-25718785e688",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9724da9c-be52-4be4-86b8-96f534c22fad",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Mediterranean"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9bde103b-1cdc-4a2d-974a-eb5331081806",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/50610066-f557-46ea-885a-34459b296062"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4893659-7602-4c5b-93ce-9db4986171d1",
+   "@type": "NASA",
+   "name": "Life sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a49ef19c-04f9-4b1b-a276-839182c0cf70",
+   "@type": "Place",
+   "name": "Greece",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/390903"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q41"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a72670d7-0b90-4e10-8578-591e696b9660",
+   "@type": "Lemma",
+   "name": "protected area",
+   "normScore": "17.92452830188679",
+   "score": "7.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a9a64f21-3414-4bd2-8d67-db46f71c8462",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Nature-based Solutions and Ecosystem-based Approach"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b703c544-7fe0-4541-994e-ad5724dc8dc1",
+   "@type": "Concept",
+   "name": "scenario",
+   "normScore": "5.942275042444821",
+   "score": "3.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b8897ef5-2153-4d36-9ab5-4edd5ff7580a",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "61.589403973509945",
+   "score": "9.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bc2151e5-9e14-43bb-a9a2-87d53994643e",
+   "@type": "Concept",
+   "name": "insight",
+   "normScore": "5.772495755517826",
+   "score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c170cccf-de2b-4275-93fe-de1c08f8b368",
+   "@type": "Lemma",
+   "name": "Mediterranean",
+   "normScore": "11.556603773584907",
+   "score": "4.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6d6e902-a55e-4468-8130-8e293731d649",
+   "@type": "Lemma",
+   "name": "Mediterranean Natura",
+   "normScore": "17.452830188679247",
+   "score": "7.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c801c3da-3168-45b2-afdd-78d0fecaa6da",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d668b66e-9863-4aa5-a9a8-91e935173e1a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c9960497-0259-4690-adf6-8f5e034248f8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5861f184-ea1c-4218-a45b-9462aa9cc85e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ca2ebf75-77ec-4b59-be45-2d06bf4f0ac4",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/caf9b652-6352-4322-910f-12d79ed0486c",
+   "@type": "Phrase",
+   "name": "Euro-Mediterranean domain",
+   "normScore": "16.0",
+   "score": "5.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d38d5db7-c353-4933-a362-705caab50450",
+   "@type": "Phrase",
+   "name": "Mediterranean habitat loss",
+   "normScore": "18.153846153846153",
+   "score": "5.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d668b66e-9863-4aa5-a9a8-91e935173e1a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Biodiversity: state of habitats and species"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d86bd6fb-ac63-461a-b379-672a007a8215",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d9cf23c1-553d-41af-ac21-7f347418a233",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a9a64f21-3414-4bd2-8d67-db46f71c8462"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/de55d129-ac71-436f-91c7-a862c5e12368",
+   "@type": "Concept",
+   "name": "climate change",
+   "normScore": "12.393887945670627",
+   "score": "7.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e0f95e23-b227-4432-b031-ffb3b7a6eadf",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/544c464b-7879-4b5d-a7fd-37d99a8ccb88"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e14616d6-b11b-47ed-98c5-ff446a3981ad",
+   "@type": "Phrase",
+   "name": "climate-driven habitat loss",
+   "normScore": "13.53846153846154",
+   "score": "4.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e1a6f81e-7239-4280-9dbd-89f974f4dff7",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e647f1bc-3532-4772-b826-31c0e46d3f3d",
+   "@type": "Domain",
+   "name": "biology",
+   "normScore": "17.218543046357617",
+   "score": "2.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7f553f8-cd13-4f2d-8c6a-311e1305b9b3",
+   "@type": "Lemma",
+   "name": "biodiversity",
+   "normScore": "11.320754716981133",
+   "score": "4.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e81c8914-a745-48a4-b40c-4c7015022ac2",
+   "@type": "Concept",
+   "name": "precipitation",
+   "normScore": "13.2427843803056",
+   "score": "7.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e868f5c6-e35d-44de-8892-f8023d41646b",
+   "@type": "Domain",
+   "name": "ecology",
+   "normScore": "21.192052980132452",
+   "score": "3.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ec57ddd2-2120-45af-aa6e-cd6f8565ad72",
+   "@type": "Place",
+   "name": "Cyprus",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/146669"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q229"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/edffebab-e626-4a93-aa4e-56e6cda3194b",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ee69dea8-cd4e-439d-858f-68926ade8195",
+   "@type": "Place",
+   "name": "Southeast Greece"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f1620bcf-31c3-4756-b047-1f2b2dbec2cd",
+   "@type": "Sentence",
+   "name": "We assess Mediterranean habitat loss and conversion into arid habitat under scenarios of climate change and evaluate protected areas, including Natura 2000 sites, which will be affected by these changes.",
+   "normScore": "34.31151241534989",
+   "score": "15.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f1a0c4e4-32e5-452c-a95b-852ab65f754b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/09431782-153e-40ec-af20-8393cf753d67"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f773b88c-d62d-48bf-9387-0477afb5e9e6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academia/ Research Institutions"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fc5109e8-9046-4841-b3f2-ff18f4b72ab8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d86bd6fb-ac63-461a-b379-672a007a8215"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe6ff929-33b5-42a0-b4b7-ec8097d62554",
+   "@type": "Phrase",
+   "name": "precipitation decrease",
+   "normScore": "34.46153846153846",
+   "score": "11.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe7cebf1-12d4-42b9-8a80-43aa073f1969",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9724da9c-be52-4be4-86b8-96f534c22fad"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/folders/60e8ebbc-27f2-45d2-bed0-912f18170184",
@@ -183,23 +871,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/11",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3194884"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Montenegro"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/5",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2264397"
-   },
-   "https://schema.org/name": "Portugal"
-  },
-  {
    "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "Mediterranean basin, eu- ropean Mediterranean climate, arid climate domain, Mediterranean biome, Mediterranean domain, Habitats Directive, Mediterranean habitat loss, Eu target, biodiversity policy, reference simulation, Euro-Mediterranean climate domain, precipitation ratio, MCD loss, bias correction, WorldClim data, bias-corrected simulation, spline method, ensemble maps of MCD, MCD area, medium emission scenario, areas of MCD, area of the MCD, Iberian Peninsula",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/9"
@@ -255,91 +929,62 @@
     {
      "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/17"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   },
-   "https://schema.org/keywords": "Mediterranean basin, eu- ropean Mediterranean climate, arid climate domain, Mediterranean biome, Mediterranean domain, Habitats Directive, Mediterranean habitat loss, Eu target, biodiversity policy, reference simulation, Euro-Mediterranean climate domain, precipitation ratio, MCD loss, bias correction, WorldClim data, bias-corrected simulation, spline method, ensemble maps of MCD, MCD area, medium emission scenario, areas of MCD, area of the MCD, Iberian Peninsula"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/17",
-   "https://schema.org/name": "France",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3017382"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/4",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2562770"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Malta"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/9",
-   "https://schema.org/name": "Albania",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/783754"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/3",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3175395"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Italy"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/14",
-   "https://schema.org/name": "Macedonia",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/718075"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/8",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2335953"
-   },
-   "https://schema.org/name": "Jos"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/10",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3202326"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Croatia"
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/1",
-   "https://schema.org/name": "Cyprus",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Cyprus",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/146669"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/13",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6290252"
-   },
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/10",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Serbia"
+   "https://schema.org/name": "Croatia",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3202326"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/2",
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/11",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Greece",
+   "https://schema.org/name": "Montenegro",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/390903"
+    "@id": "https://www.geonames.org/3194884"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/12",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Bosnia-Herzegovina",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3277605"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/13",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Serbia",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6290252"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/14",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Macedonia",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/718075"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/15",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Turkey",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/298795"
    }
   },
   {
@@ -351,36 +996,12 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/12",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3277605"
-   },
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/17",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Bosnia-Herzegovina"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/7",
-   "https://schema.org/name": "Europe",
-   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "France",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6255148"
+    "@id": "https://www.geonames.org/3017382"
    }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/6",
-   "https://schema.org/name": "Mediterranean Sea",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/15",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/298795"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Turkey"
   },
   {
    "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/18",
@@ -391,152 +1012,83 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1f34e402-b376-44c0-b32a-776b2b1aa009",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ad14bab9-6b9a-449a-8827-4d77fdddd268",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1945b51b-2448-46c0-9dc2-149ad975108f"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Greece",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/390903"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/97ef411f-5afd-45c0-8714-09fa8d7f4b55",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/748d97f3-fa8b-4c6f-94a5-b6e6109441ea"
-   },
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8c3b4359-b981-4714-82ad-796f2c47d248",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1f34e402-b376-44c0-b32a-776b2b1aa009"
-   },
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b3d82928-c3e7-44cb-acc5-3c1abdeba86f",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/cd6892c9-3520-490a-8afd-9605beba498c"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/49ba008e-9360-47d2-bbcd-e502e0a86a46",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6a737387-1148-4ed9-8140-ca681fc92cb6"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Italy",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3175395"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/b9019904-5fa9-4b98-a233-3e94e178e36a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a812759e-8a53-4ef1-9b19-d2d780c0ec62"
-   },
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6a737387-1148-4ed9-8140-ca681fc92cb6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ab89eaee-2ea8-41a5-bf0a-69af5c3d4b79",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ce2ffddf-c52e-4c2a-a5e4-d3a3c7a38489",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ab89eaee-2ea8-41a5-bf0a-69af5c3d4b79"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Malta",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2562770"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1945b51b-2448-46c0-9dc2-149ad975108f",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e3e7921f-f737-448c-ac1a-2a36bb6e754a",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8e97c242-539c-4895-8ae6-701401a541cd"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7a644e15-d2c0-4c02-a2e6-b02b169d5e17",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f74ffa91-7d0f-4128-ad70-a57f9ecccb89"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8e97c242-539c-4895-8ae6-701401a541cd",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a812759e-8a53-4ef1-9b19-d2d780c0ec62",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/748d97f3-fa8b-4c6f-94a5-b6e6109441ea",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2fa9a029-2315-40c9-b88e-5a8ed96f1ba6",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/91d0f2b1-7525-43f5-be04-98a6c6dcc7cd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ef8de0b4-f17d-47fb-8cc4-c4ad7ec36340"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/cd6892c9-3520-490a-8afd-9605beba498c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ef8de0b4-f17d-47fb-8cc4-c4ad7ec36340",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/232eb089-4195-419d-8821-715156b0d13e",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2fa9a029-2315-40c9-b88e-5a8ed96f1ba6"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f74ffa91-7d0f-4128-ad70-a57f9ecccb89",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/8",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Jos",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2335953"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3/spatial/9",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Albania",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/783754"
+   }
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "name": "Esteban Gonzalez",
-   "@type": "http://xmlns.com/foaf/0.1/Agent"
+   "@type": "foaf:Agent",
+   "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

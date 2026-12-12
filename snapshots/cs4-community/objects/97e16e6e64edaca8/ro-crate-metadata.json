@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -105,22 +105,27 @@
      "@id": "https://orcid.org/0000-0002-8796-5993"
     }
    ],
-   "datePublished": "2025-10-13T11:12:49.327063+00:00",
-   "dateCreated": "2025-10-13T11:12:49.327063+00:00",
-   "dateModified": "2026-10-12 15:16:07.005123+00:00",
+   "datePublished": "2025-10-13 11:12:49.327063+00:00",
+   "dateCreated": "2025-10-13 11:12:49.327063+00:00",
+   "dateModified": "2026-10-12 08:32:15.417829+00:00",
    "contributor": [],
    "name": "Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal",
    "description": "Presentation at the CE3C Annual Meeting, Azores - Portugal\n\n*10-12 October 2025*\n\nThe first Portuguese National Strategy for Adaptation to Climate Change was adopted in 2010, aiming to adjust climate and other sectoral policies, and to increase the countries’ resilience to observed and projected climate change impacts. Since then, many resources (e.g. policy documents, scientific articles, data sets) relevant for national adaptation have been published, yet often remain unknown to, or inaccessible, for the multiple stakeholders that comprise the climate adaptation community (CCA) in Portugal. The application of FAIR (findability, accessibility, interoperability and reusability) principles to these resources has the potential to improve their discoverability, accessibility, and usability and ultimately promote a more effective climate adaptation planning in Portugal. \n\nThis study explores the state of the art of scientific research on climate change adaptation in Portugal since 2010, to assess strengths and limitations of knowledge, identifying key priority areas for future research and the “FAIRification” of these resources. As the frequency and intensity of extreme heat events in Portugal increases, this study focused on heat-related hazards, and associated impacts. A systematic search was performed across Scopus and ISI Web of Science to identify relevant peer-reviewed articles between January 2010 and May 2025. The resulting publications were analysed by geographical scope, adaptation sectorial focus, knowledge sector, climate hazard and CCA needs. Alignment of the current scientific outputs with FAIR principles was also analysed. \n\nA total of 217 articles were reviewed. Research was mostly performed at the city or national level (37% each) and the majority of adaptation actions were done under the agricultural or urban sectors (19% and 26%, respectively). Research was multidisciplinary, covering different knowledge sectors, from health impacts to biodiversity, buildings and construction, and often included several knowledge sectors in the same article. All articles presented accessible metadata but only one made its scripts and data available for further replication.  \n\nResults show that scientific research on heat-related climate change adaptation in Portugal is diverse and covers many knowledge areas, but the availability of its data needs improvement. Further work will include policy FAIR assessment of policy documents and datasets. This work was developed under the Horizon Europe project FAIR2ADAPT.",
-   "contentSize": 1355908,
+   "contentSize": 1385171,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/416a0645-07b8-4c30-99be-a80481dab614/crate/download/",
    "citeAs": "Gomes Marques, Ines, Francisca Simões, and Tiago Capela Lourenço. \"Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal.\" ROHub. Oct 13 ,2025. https://w3id.org/ro-id/416a0645-07b8-4c30-99be-a80481dab614.",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
    },
-   "publisher": {
-    "@id": "https://www.ce3c.pt/"
-   },
+   "publisher": [
+    {
+     "@id": "https://www.ce3c.pt/"
+    },
+    {
+     "@id": "https://www.ce3c.pt/"
+    }
+   ],
    "http://purl.org/pav/importedBy": {
     "@id": "mailto:a.strusinska@student.uw.edu.pl"
    },
@@ -151,15 +156,20 @@
    ],
    "keywords": [
     "climate change",
-    "FAIR",
     "heat"
    ],
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0904963b-6a34-4265-a3fd-5cac906b9254"
+     "@id": "https://w3id.org/ro-id/enrichment/025251c5-ea04-4042-af22-8797ff56edcc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/09cb836a-81c7-41a5-958a-867795aaff2d"
+     "@id": "https://w3id.org/ro-id/enrichment/03387e01-866c-4fc7-85b4-98e5bd19a056"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0905bb34-9285-4019-b52e-965701842fcb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0aade231-d30a-4287-8f2c-32688fe2e206"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/0ad5b37d-6963-49e5-8d0c-b05e65c334f2"
@@ -168,58 +178,58 @@
      "@id": "https://w3id.org/ro-id/enrichment/0ed8eb05-a02e-47e2-bd16-e4ed73793e7b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/128a375c-9f16-495e-a90d-d8d0eeac161c"
+     "@id": "https://w3id.org/ro-id/enrichment/12032189-b3bf-4d58-8793-1fc827163368"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/129adc33-39b4-41ad-b757-f3983ce06c18"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/14496fb2-980a-4ac9-af24-0c89626dcfad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/15fb7851-7c17-4e57-a7ef-1ea06f06d929"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/185aa68e-aa21-4b70-b333-200d048a3c80"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/1b0b9a00-8ab7-4e21-99f0-57b908d2d89f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1d836380-161f-43bf-ac84-c9da6d865559"
+     "@id": "https://w3id.org/ro-id/enrichment/22000a25-2ebb-446e-a33f-d52fffe85bf3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2aa8944a-c522-4ec9-8ed0-303e79b604ff"
+     "@id": "https://w3id.org/ro-id/enrichment/23f6050e-143c-42b4-8c55-b6f4f4f106bf"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2c04fdd1-9bca-402e-839f-54047bc462a4"
+     "@id": "https://w3id.org/ro-id/enrichment/256386a8-2021-46c6-a67b-88097c02a116"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2d3868e0-18d3-46e3-85cf-1a6770206dc3"
+     "@id": "https://w3id.org/ro-id/enrichment/31069d90-a626-46f2-ae78-8c99c5545064"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/2e0dbe41-3845-4bb5-9a2e-59360fe58a59"
+     "@id": "https://w3id.org/ro-id/enrichment/3428b343-b9d8-4ea5-a90a-a6dd00b335be"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/336682ab-22ae-4833-80e9-2099a113ecfa"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/345b3c07-5c86-4b82-9425-0eb81f96c64a"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/34d37320-7007-4da4-8a8f-4e1378f78173"
+     "@id": "https://w3id.org/ro-id/enrichment/3537f21d-f33c-488e-81a3-8b9bfa7a9791"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/397c9c71-e9ca-4b96-958b-0c7ed1560e33"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/39fb6cf6-1928-46fb-9409-5d7fc3ba1f32"
+     "@id": "https://w3id.org/ro-id/enrichment/3acd94e1-3281-4d50-9249-94ffd923039b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3aa0d365-8da3-4dd8-b15a-431f58576f53"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/3ab88d26-e13f-4ab2-813e-a47f096e718a"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/3cbb5ab3-7269-4e54-a7ab-7ac8151c4acb"
+     "@id": "https://w3id.org/ro-id/enrichment/3f0a7519-d694-4318-9321-f1c901d466a2"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/3f18643d-5667-4d08-8ec9-e42d0f3a142a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3f52b941-1cca-437e-a60a-6c70c5d86cbd"
+     "@id": "https://w3id.org/ro-id/enrichment/40f91b8f-275d-4159-9aad-a44fe6a4fab2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/40f91b8f-275d-4159-9aad-a44fe6a4fab2"
+     "@id": "https://w3id.org/ro-id/enrichment/410dc66a-43e1-4401-b35f-d443cca55201"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/44360bcd-f8d7-4d49-9527-caac51213453"
@@ -228,67 +238,73 @@
      "@id": "https://w3id.org/ro-id/enrichment/472114be-c20e-4149-8a62-53fabd8a4fad"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/492ae3ed-c9a7-4f1c-85f6-3257db578817"
+     "@id": "https://w3id.org/ro-id/enrichment/48e8576f-c11e-4853-afa9-263c3edd0483"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4ad425d5-3455-44fe-97c3-3ab25250191f"
+     "@id": "https://w3id.org/ro-id/enrichment/4931a3ed-4903-4f29-bb32-b6760ad2beff"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/4b70fbba-bdf1-4fad-a8dc-2b0a34c82d20"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4b79f9be-b525-4898-ad8d-47c59f4aaa4c"
-    },
-    {
      "@id": "https://w3id.org/ro-id/enrichment/4b7ccb51-b5df-4ff3-a5f1-54b9241f8fa1"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4b84bf4f-bbb7-449a-b896-01515d43473f"
+     "@id": "https://w3id.org/ro-id/enrichment/4d10d4e7-9498-4204-a18f-63ef6858b7c3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4ba39237-c8eb-451b-a56c-18cdb6123c14"
+     "@id": "https://w3id.org/ro-id/enrichment/50e7bb49-1d2a-4745-ac21-94f5c82717b6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5682edc7-da30-4aa9-8471-dbe720271793"
+     "@id": "https://w3id.org/ro-id/enrichment/538294d8-d23b-4f29-bb23-997d57826f6c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/55227a4d-f958-4f99-a98f-5872ed5525fa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5541032a-6132-41d2-b4cc-ed1be3160632"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/57b5110d-28f2-443f-af90-27f1ffea7746"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5907cb44-fc13-4134-9745-69a4bc3bba30"
-    },
-    {
      "@id": "https://w3id.org/ro-id/enrichment/59bcf91c-06eb-4ab4-b5bc-fb9f866664e4"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5b237827-fd45-445c-aaf8-f3a7a9b394a7"
+     "@id": "https://w3id.org/ro-id/enrichment/5bd6cd51-479c-4b42-a629-f9c281467ad6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c17af9d-6a1e-4417-9b69-588a9767eefe"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/5ca8e738-44aa-4a25-9287-442331f7545b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/5d0fe8a1-2f2c-40db-8053-c0a00ad2b16d"
+     "@id": "https://w3id.org/ro-id/enrichment/61c52b22-1467-4daa-91c1-b3757514d5e4"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/61e2e966-4cef-48b4-a973-21ac5eafd42a"
+     "@id": "https://w3id.org/ro-id/enrichment/65c8bf98-894a-4cf6-a456-b434b2ee69da"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/63246d29-d483-45e8-bc3c-96257be4dcc4"
+     "@id": "https://w3id.org/ro-id/enrichment/65cdeafc-4ecd-4433-b7de-6eac9410a38c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/713b49b2-1018-4549-b741-a7b165d87438"
+     "@id": "https://w3id.org/ro-id/enrichment/716cd98c-13bd-491f-a3c4-3e89ad91a10b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/78cf0797-16d1-40ad-855b-21b9e946f5cd"
+     "@id": "https://w3id.org/ro-id/enrichment/76af5964-7059-4477-86d4-b9ab6ee74909"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/79d7b08a-4abf-4bb9-9a7f-b2907e03973c"
+     "@id": "https://w3id.org/ro-id/enrichment/7a1e51e1-7005-4679-bb14-1c7f48bc469e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7bfa9c65-2a80-4ae7-b1c5-c8f344224626"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7ea86eb7-5956-4bcc-8bbc-37dc3580dfc8"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/7eda3bde-e339-4cd9-b18f-aa837a887dbd"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/8353c9d3-6c72-416f-ae49-6feeea014110"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/83d60c81-ded0-4445-9754-07b882fefd43"
@@ -300,10 +316,16 @@
      "@id": "https://w3id.org/ro-id/enrichment/8fb17b57-055e-4b4a-9381-6d72c2a9753b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9278355c-ad37-4ab4-84fc-1650b520793a"
+     "@id": "https://w3id.org/ro-id/enrichment/8fb88dff-a769-4cb1-afb3-5a2dd1bf7a0d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/935930d9-de8a-4723-aec8-825acc7d47a7"
+     "@id": "https://w3id.org/ro-id/enrichment/92080eb5-ea11-416f-ac8b-3d8765c8704e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9303311b-8c3c-4547-92af-09a4ec505e01"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9432ced2-e4fd-4616-9997-669b6b99c46b"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/9471c888-8d66-40b1-beee-757fc379a59c"
@@ -312,7 +334,7 @@
      "@id": "https://w3id.org/ro-id/enrichment/94992007-c815-4383-bd28-d787ebe8f92e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/954be7c4-494f-4fc6-87a6-0cff939753ca"
+     "@id": "https://w3id.org/ro-id/enrichment/95ac428c-872d-465b-be73-d02edf7f5b45"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/960a1f7f-e57c-4aac-b6d3-a3d4f3de4523"
@@ -321,31 +343,25 @@
      "@id": "https://w3id.org/ro-id/enrichment/96c4cb2e-b94a-43c0-b8c8-ffd7a9205165"
     },
     {
+     "@id": "https://w3id.org/ro-id/enrichment/975a623f-b3bb-4a7d-b891-b959ac368d5d"
+    },
+    {
      "@id": "https://w3id.org/ro-id/enrichment/97a7ae5b-2788-4ed1-b583-dbf324ccc714"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/99323a17-2a1e-4f21-abd3-8b2538b41c26"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/9b9308ca-f22b-4884-b6f7-c4e483249029"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/9dc7a8e9-f984-4e7b-bd67-0a9a557965a2"
+     "@id": "https://w3id.org/ro-id/enrichment/97c18d51-f14b-4bca-9fa4-61c41490306a"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/9e2b6b4a-2d8a-4a55-828b-73e128fb6b60"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9fdb7d59-9aea-4f20-9365-5ed23a6ac058"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/9febda7f-ddca-43b1-ae24-cb45b2ba9017"
+     "@id": "https://w3id.org/ro-id/enrichment/9ffddca3-e39e-4ce1-9786-3b918a7df0a8"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/a1664996-61d2-4b7f-a835-945be8ad7271"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a5caa378-537f-4c37-8923-95d90e1072cf"
+     "@id": "https://w3id.org/ro-id/enrichment/a5b5cb79-ca25-45d9-a6c8-9bbcb64769a2"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/aa191916-32fc-4dfc-a971-5ae92ae7f1b8"
@@ -354,7 +370,10 @@
      "@id": "https://w3id.org/ro-id/enrichment/ac853559-cf50-43dd-a02a-6e7281540c9b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/adc7b8f3-4352-4585-a4dc-24f2bfb30015"
+     "@id": "https://w3id.org/ro-id/enrichment/ad8b1d5a-db0d-415b-9624-d443c4af712f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/aeccc8d3-e16f-4a26-af29-cd4cde69a573"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/b0085fb9-f3f4-415b-a1a8-ca7a06b26ff7"
@@ -363,31 +382,31 @@
      "@id": "https://w3id.org/ro-id/enrichment/b1a3a5dd-a9b6-414a-8642-4fafa932e38f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b57475f0-4056-4fcf-84e9-7a68c621ca96"
+     "@id": "https://w3id.org/ro-id/enrichment/b41e6693-0fc9-4317-aa06-9f3e31b02061"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/b845ca45-1f83-4d83-b55d-c96b93d5c55f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ba7a51d3-7fc3-4da5-9593-44c30f65191a"
+     "@id": "https://w3id.org/ro-id/enrichment/b93bacc9-a3ee-411b-9b03-8729faf71833"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ba9e76c8-dc49-493e-8a39-84cf21329e03"
+     "@id": "https://w3id.org/ro-id/enrichment/bbd450e7-da07-43b7-8665-74726ba2b900"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bffa58e8-49da-49de-a437-c092feb6c2d5"
+     "@id": "https://w3id.org/ro-id/enrichment/c0d2f7a7-2a78-4d1d-a3c1-7d54495c3c5b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c046de57-044e-47cf-ac9b-8744671900ad"
+     "@id": "https://w3id.org/ro-id/enrichment/c415dfd3-df6d-4745-bf38-56bc6dd1390e"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/c4269c42-e511-4657-9871-dad99a8e4bde"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c667e896-d540-4636-9d37-7e0f9b1c03fb"
+     "@id": "https://w3id.org/ro-id/enrichment/c57e9899-ea76-4ffe-b399-d317e3da82e8"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/cac1729f-58bb-49e6-810d-e51f8287da3c"
+     "@id": "https://w3id.org/ro-id/enrichment/c7d8cd45-af9e-49ca-a5a5-6e94a380d489"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/cd5e1ab3-ca8d-4682-9efa-f7b18552c1a9"
@@ -396,13 +415,16 @@
      "@id": "https://w3id.org/ro-id/enrichment/cda6ef4d-5c12-4972-94d0-172b0e793b47"
     },
     {
+     "@id": "https://w3id.org/ro-id/enrichment/cfe0aaf9-6adf-46cc-8dde-3665f1023609"
+    },
+    {
      "@id": "https://w3id.org/ro-id/enrichment/d0d50a30-b5ff-44dd-b354-aa794cb88e27"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d1db11f1-e2ee-41af-a7e6-58275e77256b"
+     "@id": "https://w3id.org/ro-id/enrichment/d0e51d25-5edc-4522-986b-0a78bbe880cf"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d537787d-184f-4926-9ced-3aa12653620b"
+     "@id": "https://w3id.org/ro-id/enrichment/d1db11f1-e2ee-41af-a7e6-58275e77256b"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/d5aa71bc-dc8e-4a98-a7bc-05e2c0faeaee"
@@ -411,7 +433,10 @@
      "@id": "https://w3id.org/ro-id/enrichment/d61d8f22-2735-4738-9090-8bf9809db993"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d6e9860f-4e6c-4bac-8676-bf16fa129f4d"
+     "@id": "https://w3id.org/ro-id/enrichment/d725e738-7c6a-4da5-8ff8-a449025eb4a5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d872c7c1-ab95-4a93-b924-55f1b43ae36a"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/d93d5672-24b6-4b54-86f0-c8d4eb99199a"
@@ -429,51 +454,35 @@
      "@id": "https://w3id.org/ro-id/enrichment/e836a1b5-3bec-47fc-a29e-3ccacd992359"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e884486c-c0ce-4ebe-a1f3-067bffffda58"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/e94a1cef-2889-40e3-bbbe-94b31ea50436"
-    },
-    {
      "@id": "https://w3id.org/ro-id/enrichment/ebf32b01-2db2-4829-99e8-2bea46068989"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/eef1df47-4318-4750-ad69-ca39051ee74b"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/f1d6ba7c-d405-4ddc-9d82-653004c44fa3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/f25bb4d0-3a54-4583-beb3-dddfa409e317"
     },
     {
      "@id": "https://w3id.org/ro-id/enrichment/f2ddad72-0ce3-4e06-8bae-4dacf7a42de7"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f2eb3a7d-e2d9-45fd-9f65-dabed02109ff"
-    },
-    {
      "@id": "https://w3id.org/ro-id/enrichment/f320713d-1826-458c-82d9-332f048edae2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f5e801fd-e2fa-4dcc-82ba-0f332b078eeb"
+     "@id": "https://w3id.org/ro-id/enrichment/f3441a13-e6b1-43a5-9eb6-57641c94b83c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fbe40156-a0eb-4adc-bbd4-9d4715aba720"
+     "@id": "https://w3id.org/ro-id/enrichment/f40548c6-14b7-41b3-9203-a43d140f6d02"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fc34c45b-166d-4f79-a38a-9748a10b1a30"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/feacede5-b42d-4aa7-839d-4e51ec426b9e"
+     "@id": "https://w3id.org/ro-id/enrichment/fc90beb0-f1e7-4566-97e4-8d306db8de5c"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL"
   },
   {
+   "@id": "https://www.ce3c.pt/",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ]
+  },
+  {
    "@id": "http://eurovoc.europa.eu/3949",
    "@type": [
-    "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
    "name": "Applied sciences",
@@ -482,7 +491,6 @@
   {
    "@id": "http://eurovoc.europa.eu/4921",
    "@type": [
-    "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
    "name": "Biology",
@@ -491,7 +499,6 @@
   {
    "@id": "http://eurovoc.europa.eu/6384",
    "@type": [
-    "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
    "name": "Climatology",
@@ -500,7 +507,6 @@
   {
    "@id": "http://eurovoc.europa.eu/c_a935cf3f",
    "@type": [
-    "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
    "name": "Earth observation",
@@ -509,7 +515,6 @@
   {
    "@id": "http://eurovoc.europa.eu/7218",
    "@type": [
-    "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
    "name": "Geographical information system",
@@ -548,18 +553,12 @@
    "author": [
     {
      "@id": "https://orcid.org/0000-0002-2104-3187"
-    },
-    {
-     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
-    },
-    {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2025-10-13T11:48:29.771773+00:00",
-   "dateCreated": "2025-10-13T11:48:29.771773+00:00",
-   "dateModified": "2025-10-13T11:48:29.771773+00:00",
+   "sdDatePublished": "2025-10-13 11:48:29.771773+00:00",
+   "dateCreated": "2025-10-13 11:48:29.771773+00:00",
+   "dateModified": "2025-11-13 12:51:59.085534+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/046b8c59-bbbf-4a38-ae80-1135d5e267f4/download/",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
@@ -585,18 +584,12 @@
    "author": [
     {
      "@id": "https://orcid.org/0000-0002-2104-3187"
-    },
-    {
-     "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
-    },
-    {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2025-10-13T11:18:02.624724+00:00",
-   "dateCreated": "2025-10-13T11:18:02.624724+00:00",
-   "dateModified": "2025-10-13T11:18:02.624724+00:00",
+   "sdDatePublished": "2025-10-13 11:18:02.624724+00:00",
+   "dateCreated": "2025-10-13 11:18:02.624724+00:00",
+   "dateModified": "2025-11-13 12:51:58.864576+00:00",
    "contentUrl": "https://api.rohub.org/api/resources/d48caeb1-82d1-4a1a-b25c-2a660fbb70c9/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
@@ -607,14 +600,18 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/ac853559-cf50-43dd-a02a-6e7281540c9b",
    "name": "knowledge sector",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "21.643835616438356",
    "https://w3id.org/ro/terms/earth-science#score": "7.9"
   },
   {
    "@id": "0000-0002-8796-5993",
    "name": "Tiago Capela Lourenço",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "affiliation": "ClimRisk, CE3C, Faculty of Sciences, U Lisbon",
    "https://w3id.org/dingo#orcid": "0000-0002-8796-5993",
    "email": "tcapela@fc.ul.pt"
@@ -622,7 +619,9 @@
   {
    "@id": "0000-0002-2104-3187",
    "email": "igmarques@fc.ul.pt",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Ines Gomes Marques",
    "affiliation": "Centre for Ecology, Evolution and Environmental Changes, University of Lisbon",
    "https://w3id.org/dingo#orcid": "0000-0002-2104-3187"
@@ -630,13 +629,17 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/d5aa71bc-dc8e-4a98-a7bc-05e2c0faeaee",
    "https://w3id.org/ro/terms/earth-science#score": "8.3",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "name": "climate adaptation community",
    "https://w3id.org/ro/terms/earth-science#normScore": "22.739726027397264"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/5ca8e738-44aa-4a25-9287-442331f7545b",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "14.640522875816993",
    "name": "Portugal",
    "https://w3id.org/ro/terms/earth-science#score": "11.2"
@@ -644,19 +647,25 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/cd5e1ab3-ca8d-4682-9efa-f7b18552c1a9",
    "https://w3id.org/ro/terms/earth-science#path": "Science and technology",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
    "name": "Science and technology"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/a1664996-61d2-4b7f-a835-945be8ad7271",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "4.967320261437909",
    "https://w3id.org/ro/terms/earth-science#score": "3.8",
    "name": "assessment"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/61e2e966-4cef-48b4-a973-21ac5eafd42a",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "4.4",
    "https://w3id.org/ro/terms/earth-science#normScore": "11.924119241192415",
    "name": "scientific research"
@@ -664,26 +673,34 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/ebf32b01-2db2-4829-99e8-2bea46068989",
    "https://w3id.org/ro/terms/earth-science#score": "3.9",
-   "@type": "https://w3id.org/contentdesc#Domain",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
    "name": "database",
    "https://w3id.org/ro/terms/earth-science#normScore": "27.27272727272727"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/d0d50a30-b5ff-44dd-b354-aa794cb88e27",
    "https://w3id.org/ro/terms/earth-science#score": "0.8513408899307251",
-   "@type": "https://w3id.org/ro/terms/earth-science#NASA",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "100.0",
    "name": "geosciences"
   },
   {
    "@id": "mailto:francisca.simoes@edu.ulisboa.pt",
    "email": "francisca.simoes@edu.ulisboa.pt",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Francisca Simões"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/94992007-c815-4383-bd28-d787ebe8f92e",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "5.4",
    "name": "application of fair",
    "https://w3id.org/ro/terms/earth-science#normScore": "14.794520547945206"
@@ -691,13 +708,17 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/c4269c42-e511-4657-9871-dad99a8e4bde",
    "name": "heat",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "3.7",
    "https://w3id.org/ro/terms/earth-science#normScore": "4.836601307189542"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/f320713d-1826-458c-82d9-332f048edae2",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
    "name": "Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal.",
    "https://w3id.org/ro/terms/earth-science#score": "15.0",
    "https://w3id.org/ro/terms/earth-science#normScore": "38.56041131105398"
@@ -705,20 +726,26 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/97a7ae5b-2788-4ed1-b583-dbf324ccc714",
    "https://w3id.org/ro/terms/earth-science#score": "2.9",
-   "@type": "https://w3id.org/contentdesc#Domain",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
    "name": "computer science",
    "https://w3id.org/ro/terms/earth-science#normScore": "20.27972027972028"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/4b7ccb51-b5df-4ff3-a5f1-54b9241f8fa1",
    "name": "heat event",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "12.602739726027396",
    "https://w3id.org/ro/terms/earth-science#score": "4.6"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/4b70fbba-bdf1-4fad-a8dc-2b0a34c82d20",
-   "@type": "https://w3id.org/contentdesc#Place",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
    "name": "Portugal",
    "https://w3id.org/ro/terms/earth-science#wikidata": {
     "@id": "https://www.wikidata.org/wiki/Q45"
@@ -726,7 +753,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/397c9c71-e9ca-4b96-958b-0c7ed1560e33",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "20.05420054200542",
    "https://w3id.org/ro/terms/earth-science#score": "7.4",
    "name": "Portugal"
@@ -734,19 +763,25 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/44360bcd-f8d7-4d49-9527-caac51213453",
    "name": "Climate change",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
    "https://w3id.org/ro/terms/earth-science#path": "Environment/Climate change"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/1b0b9a00-8ab7-4e21-99f0-57b908d2d89f",
    "https://w3id.org/ro/terms/earth-science#path": "Science and technology/Technology and engineering/IT-computer sciences",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
    "name": "IT-computer sciences"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/e1eb6806-e792-4edd-9b26-55f83084001d",
    "https://w3id.org/ro/terms/earth-science#normScore": "15.989159891598916",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "name": "dataset",
    "https://w3id.org/ro/terms/earth-science#score": "5.9"
   },
@@ -762,41 +797,53 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/cda6ef4d-5c12-4972-94d0-172b0e793b47",
    "https://w3id.org/ro/terms/earth-science#score": "4.3",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "name": "climate change adaptation in Portugal",
    "https://w3id.org/ro/terms/earth-science#normScore": "11.780821917808218"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/8866075c-ffd2-4d4a-82e3-d132bc184207",
    "name": "earth sciences",
-   "@type": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "0.9895771741867065",
    "https://w3id.org/ro/terms/earth-science#normScore": "100.0"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/8fb17b57-055e-4b4a-9381-6d72c2a9753b",
    "https://w3id.org/ro/terms/earth-science#score": "4.9",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "name": "article",
    "https://w3id.org/ro/terms/earth-science#normScore": "13.279132791327916"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/9471c888-8d66-40b1-beee-757fc379a59c",
    "name": "sector",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "5.4",
    "https://w3id.org/ro/terms/earth-science#normScore": "7.0588235294117645"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/aa191916-32fc-4dfc-a971-5ae92ae7f1b8",
    "https://w3id.org/ro/terms/earth-science#normScore": "8.235294117647058",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "6.3",
    "name": "climate"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/83d60c81-ded0-4445-9754-07b882fefd43",
-   "@type": "https://w3id.org/contentdesc#Organization",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ],
    "name": "Information Sciences Institute",
    "https://w3id.org/ro/terms/earth-science#wikidata": {
     "@id": "https://www.wikidata.org/wiki/Q6030821"
@@ -805,13 +852,17 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/b845ca45-1f83-4d83-b55d-c96b93d5c55f",
    "https://w3id.org/ro/terms/earth-science#normScore": "11.895424836601308",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "9.1",
    "name": "data"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/40f91b8f-275d-4159-9aad-a44fe6a4fab2",
-   "@type": "https://w3id.org/contentdesc#Domain",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
    "name": "meteorology",
    "https://w3id.org/ro/terms/earth-science#normScore": "20.979020979020977",
    "https://w3id.org/ro/terms/earth-science#score": "3.0"
@@ -819,69 +870,91 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/59bcf91c-06eb-4ab4-b5bc-fb9f866664e4",
    "https://w3id.org/ro/terms/earth-science#path": "Weather",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
    "name": "Weather"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/0ad5b37d-6963-49e5-8d0c-b05e65c334f2",
    "https://w3id.org/ro/terms/earth-science#score": "4.4",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "11.924119241192415",
    "name": "metadata"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/f2ddad72-0ce3-4e06-8bae-4dacf7a42de7",
    "name": "atmospheric sciences",
-   "@type": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "0.9895771741867065",
    "https://w3id.org/ro/terms/earth-science#normScore": "100.0"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/616cb128-e9c1-4bcb-9adb-145077fb1399",
    "name": "from 15 years",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/57b5110d-28f2-443f-af90-27f1ffea7746",
    "https://w3id.org/ro/terms/earth-science#normScore": "31.362467866323907",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "12.2",
    "name": "Since then, many resources (e.g. policy documents, scientific articles, data sets) relevant for national adaptation have been published, yet often remain unknown to, or inaccessible, for the multiple stakeholders that comprise the climate adaptation community (CCA) in Portugal."
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/d61d8f22-2735-4738-9090-8bf9809db993",
    "https://w3id.org/ro/terms/earth-science#score": "6.6",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "8.627450980392156",
    "name": "scientific research"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/960a1f7f-e57c-4aac-b6d3-a3d4f3de4523",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
    "name": "10-Oct-12-2025"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/dc441f58-cbdf-4132-b92c-27f48f01acaf",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
    "name": "since 2010"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/9e2b6b4a-2d8a-4a55-828b-73e128fb6b60",
    "https://w3id.org/ro/terms/earth-science#normScore": "30.07712082262211",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
    "name": "Results show that scientific research on heat-related climate change adaptation in Portugal is diverse and covers many knowledge areas, but the availability of its data needs improvement.",
    "https://w3id.org/ro/terms/earth-science#score": "11.7"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/dbe88f46-b993-4554-bb35-ff8976f6e208",
    "https://w3id.org/ro/terms/earth-science#score": "10.5",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "name": "dataset",
    "https://w3id.org/ro/terms/earth-science#normScore": "13.72549019607843"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/3f18643d-5667-4d08-8ec9-e42d0f3a142a",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "name": "data",
    "https://w3id.org/ro/terms/earth-science#normScore": "16.260162601626018",
    "https://w3id.org/ro/terms/earth-science#score": "6.0"
@@ -889,20 +962,26 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/d1db11f1-e2ee-41af-a7e6-58275e77256b",
    "name": "metadata",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "6.7",
    "https://w3id.org/ro/terms/earth-science#normScore": "8.758169934640524"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/b0085fb9-f3f4-415b-a1a8-ca7a06b26ff7",
    "https://w3id.org/ro/terms/earth-science#score": "9.2",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "name": "availability",
    "https://w3id.org/ro/terms/earth-science#normScore": "12.026143790849671"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/96c4cb2e-b94a-43c0-b8c8-ffd7a9205165",
-   "@type": "https://w3id.org/ro/terms/earth-science#NASA",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "0.8513408899307251",
    "name": "meteorology and climatology",
    "https://w3id.org/ro/terms/earth-science#normScore": "100.0"
@@ -916,14 +995,18 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/0ed8eb05-a02e-47e2-bd16-e4ed73793e7b",
    "https://w3id.org/ro/terms/earth-science#normScore": "10.569105691056912",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "3.9",
    "name": "availability"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/e836a1b5-3bec-47fc-a29e-3ccacd992359",
    "name": "heat extreme",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
    "https://w3id.org/ro/terms/earth-science#score": "6.0",
    "https://w3id.org/ro/terms/earth-science#normScore": "16.438356164383563"
   },
@@ -936,493 +1019,644 @@
   {
    "@id": "https://w3id.org/ro-id/enrichment/7eda3bde-e339-4cd9-b18f-aa837a887dbd",
    "name": "between Jan-2010 and May-2025",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/472114be-c20e-4149-8a62-53fabd8a4fad",
    "https://w3id.org/ro/terms/earth-science#score": "4.0",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "name": "stakeholder",
    "https://w3id.org/ro/terms/earth-science#normScore": "5.228758169934641"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/d93d5672-24b6-4b54-86f0-c8d4eb99199a",
    "https://w3id.org/ro/terms/earth-science#score": "4.5",
-   "@type": "https://w3id.org/contentdesc#Domain",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
    "name": "ecology",
    "https://w3id.org/ro/terms/earth-science#normScore": "31.468531468531467"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/b1a3a5dd-a9b6-414a-8642-4fafa932e38f",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
    "name": "in 2010"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/336682ab-22ae-4833-80e9-2099a113ecfa",
-   "name": "ecology",
-   "@type": "https://w3id.org/contentdesc#Domain",
-   "https://w3id.org/ro/terms/earth-science#normScore": "33.333333333333336",
-   "https://w3id.org/ro/terms/earth-science#score": "4.4"
+   "@id": "https://w3id.org/ro-id/enrichment/410dc66a-43e1-4401-b35f-d443cca55201",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.849162011173181",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "article",
+   "https://w3id.org/ro/terms/earth-science#score": "4.6"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/935930d9-de8a-4723-aec8-825acc7d47a7",
-   "https://w3id.org/ro/terms/earth-science#score": "4.5",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "name": "resilience",
-   "https://w3id.org/ro/terms/earth-science#normScore": "5.928853754940711"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d537787d-184f-4926-9ced-3aa12653620b",
-   "https://w3id.org/ro/terms/earth-science#path": "Environment/Climate change",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
-   "name": "Climate change"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/eef1df47-4318-4750-ad69-ca39051ee74b",
-   "https://w3id.org/ro/terms/earth-science#score": "6.8",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "https://w3id.org/ro/terms/earth-science#normScore": "18.994413407821227",
-   "name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/492ae3ed-c9a7-4f1c-85f6-3257db578817",
-   "name": "data",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "https://w3id.org/ro/terms/earth-science#normScore": "11.330698287220025",
-   "https://w3id.org/ro/terms/earth-science#score": "8.6"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5d0fe8a1-2f2c-40db-8053-c0a00ad2b16d",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/cc748d91-80f2-4ff9-8c69-503d7861ec29"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/feacede5-b42d-4aa7-839d-4e51ec426b9e",
-   "https://w3id.org/ro/terms/earth-science#score": "10.4",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "https://w3id.org/ro/terms/earth-science#normScore": "13.70223978919631",
-   "name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3cbb5ab3-7269-4e54-a7ab-7ac8151c4acb",
-   "name": "dataset",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "https://w3id.org/ro/terms/earth-science#score": "5.8",
-   "https://w3id.org/ro/terms/earth-science#normScore": "16.201117318435752"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ba9e76c8-dc49-493e-8a39-84cf21329e03",
-   "name": "dataset",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "https://w3id.org/ro/terms/earth-science#normScore": "15.810276679841897",
-   "https://w3id.org/ro/terms/earth-science#score": "12.0"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2c04fdd1-9bca-402e-839f-54047bc462a4",
-   "name": "Earth Sciences",
-   "@type": "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2aa8944a-c522-4ec9-8ed0-303e79b604ff",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bcc5b2bb-f40c-4e1e-8208-97a7028f17d5"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bcc5b2bb-f40c-4e1e-8208-97a7028f17d5",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4b79f9be-b525-4898-ad8d-47c59f4aaa4c",
-   "@type": "https://w3id.org/ro/terms/earth-science#SUBTOPIC",
-   "name": "Environmental Science and Management"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3151102a-958f-4de9-861f-0b55d0bec07c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b57475f0-4056-4fcf-84e9-7a68c621ca96",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0bf767e4-0e8e-4b46-9b15-51bc78d7587f"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bffa58e8-49da-49de-a437-c092feb6c2d5",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
-   "https://w3id.org/ro/terms/earth-science#path": "Science and technology/Technology and engineering/IT-computer sciences",
-   "name": "IT-computer sciences"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3aa0d365-8da3-4dd8-b15a-431f58576f53",
-   "https://w3id.org/ro/terms/earth-science#normScore": "6.455862977602108",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "name": "sector",
-   "https://w3id.org/ro/terms/earth-science#score": "4.9"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/34d37320-7007-4da4-8a8f-4e1378f78173",
-   "https://w3id.org/ro/terms/earth-science#normScore": "34.234234234234236",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
-   "name": "climate adaptation community",
-   "https://w3id.org/ro/terms/earth-science#score": "11.4"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/954be7c4-494f-4fc6-87a6-0cff939753ca",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "https://w3id.org/ro/terms/earth-science#normScore": "11.330698287220025",
-   "name": "availability",
-   "https://w3id.org/ro/terms/earth-science#score": "8.6"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/39fb6cf6-1928-46fb-9409-5d7fc3ba1f32",
-   "@type": "https://w3id.org/ro/terms/earth-science#SUBTOPIC",
-   "name": "Atmospheric Sciences"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4b84bf4f-bbb7-449a-b896-01515d43473f",
-   "https://w3id.org/ro/terms/earth-science#score": "2.9",
-   "@type": "https://w3id.org/contentdesc#Domain",
-   "https://w3id.org/ro/terms/earth-science#normScore": "21.96969696969697",
-   "name": "meteorology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3f52b941-1cca-437e-a60a-6c70c5d86cbd",
-   "@type": "https://w3id.org/contentdesc#Domain",
-   "https://w3id.org/ro/terms/earth-science#normScore": "15.15151515151515",
-   "name": "computer science",
-   "https://w3id.org/ro/terms/earth-science#score": "2.0"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4ba39237-c8eb-451b-a56c-18cdb6123c14",
-   "name": "Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal Presentation at the CE3C Annual Meeting, Azores - Portugal\n\n*10-12 October 2025*",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
-   "https://w3id.org/ro/terms/earth-science#normScore": "47.139588100686495",
-   "https://w3id.org/ro/terms/earth-science#score": "20.6"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9fdb7d59-9aea-4f20-9365-5ed23a6ac058",
-   "name": "resource",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "https://w3id.org/ro/terms/earth-science#normScore": "5.270092226613965",
-   "https://w3id.org/ro/terms/earth-science#score": "4.0"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fbe40156-a0eb-4adc-bbd4-9d4715aba720",
-   "https://w3id.org/ro/terms/earth-science#normScore": "5.138339920948616",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "name": "assessment",
-   "https://w3id.org/ro/terms/earth-science#score": "3.9"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/cac1729f-58bb-49e6-810d-e51f8287da3c",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3151102a-958f-4de9-861f-0b55d0bec07c"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ba7a51d3-7fc3-4da5-9593-44c30f65191a",
-   "name": "Weather",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
-   "https://w3id.org/ro/terms/earth-science#path": "Weather"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f5e801fd-e2fa-4dcc-82ba-0f332b078eeb",
-   "https://w3id.org/ro/terms/earth-science#normScore": "18.91891891891892",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
-   "https://w3id.org/ro/terms/earth-science#score": "6.3",
-   "name": "climate hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1d836380-161f-43bf-ac84-c9da6d865559",
-   "name": "Geosciences",
-   "@type": "https://w3id.org/ro/terms/earth-science#NASA"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c667e896-d540-4636-9d37-7e0f9b1c03fb",
-   "https://w3id.org/ro/terms/earth-science#score": "5.2",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
-   "name": "application of fair",
-   "https://w3id.org/ro/terms/earth-science#normScore": "15.615615615615617"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f2eb3a7d-e2d9-45fd-9f65-dabed02109ff",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f7f3b2c0-726c-40fb-aea1-7c9d27564489"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/a5caa378-537f-4c37-8923-95d90e1072cf",
-   "https://w3id.org/ro/terms/earth-science#normScore": "8.563899868247693",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "name": "scientific research",
-   "https://w3id.org/ro/terms/earth-science#score": "6.5"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/79d7b08a-4abf-4bb9-9a7f-b2907e03973c",
-   "https://w3id.org/ro/terms/earth-science#score": "4.2",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "name": "scientific research",
-   "https://w3id.org/ro/terms/earth-science#normScore": "11.731843575418994"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9dc7a8e9-f984-4e7b-bd67-0a9a557965a2",
-   "@type": "https://w3id.org/contentdesc#Place",
+   "@id": "https://w3id.org/ro-id/enrichment/cfe0aaf9-6adf-46cc-8dde-3665f1023609",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
    "name": "Azores"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c046de57-044e-47cf-ac9b-8744671900ad",
-   "https://w3id.org/ro/terms/earth-science#score": "10.8",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
-   "name": "The application of FAIR (findability, accessibility, interoperability and reusability) principles to these resources has the potential to improve their discoverability, accessibility, and usability and ultimately promote a more effective climate adaptation planning in Portugal.",
-   "https://w3id.org/ro/terms/earth-science#normScore": "24.713958810068647"
+   "@id": "https://w3id.org/ro-id/enrichment/f3441a13-e6b1-43a5-9eb6-57641c94b83c",
+   "name": "resilience",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.928853754940711"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/63246d29-d483-45e8-bc3c-96257be4dcc4",
-   "https://w3id.org/ro/terms/earth-science#normScore": "6.192358366271409",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
-   "name": "stakeholder",
-   "https://w3id.org/ro/terms/earth-science#score": "4.7"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4ad425d5-3455-44fe-97c3-3ab25250191f",
-   "https://w3id.org/ro/terms/earth-science#normScore": "29.545454545454543",
-   "@type": "https://w3id.org/contentdesc#Domain",
+   "@id": "https://w3id.org/ro-id/enrichment/f40548c6-14b7-41b3-9203-a43d140f6d02",
    "https://w3id.org/ro/terms/earth-science#score": "3.9",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "29.545454545454543",
    "name": "database"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/09cb836a-81c7-41a5-958a-867795aaff2d",
-   "name": "knowledge sector",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
-   "https://w3id.org/ro/terms/earth-science#normScore": "19.81981981981982",
-   "https://w3id.org/ro/terms/earth-science#score": "6.6"
+   "@id": "https://w3id.org/ro-id/enrichment/185aa68e-aa21-4b70-b333-200d048a3c80",
+   "https://w3id.org/ro/terms/earth-science#normScore": "47.139588100686495",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal Presentation at the CE3C Annual Meeting, Azores - Portugal\n\n*10-12 October 2025*",
+   "https://w3id.org/ro/terms/earth-science#score": "20.6"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d6e9860f-4e6c-4bac-8676-bf16fa129f4d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/5bd6cd51-479c-4b42-a629-f9c281467ad6",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/dbe7b7e5-318b-47e5-a272-027f29ec976c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/8353c9d3-6c72-416f-ae49-6feeea014110",
-   "@type": "https://w3id.org/ro/terms/earth-science#Sentence",
-   "https://w3id.org/ro/terms/earth-science#normScore": "28.14645308924485",
-   "name": "Since then, many resources (e.g. policy documents, scientific articles, data sets) relevant for national adaptation have been published, yet often remain unknown to, or inaccessible, for the multiple stakeholders that comprise the climate adaptation community (CCA) in Portugal.",
-   "https://w3id.org/ro/terms/earth-science#score": "12.3"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/99323a17-2a1e-4f21-abd3-8b2538b41c26",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1a2f01bd-e231-43fe-bc4d-428438ec63a3"
+    "@id": "https://w3id.org/ro-id/enrichment/7f61d75d-ddac-4e51-a0b6-a549abcf457e"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "User Needs (RAST)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3ab88d26-e13f-4ab2-813e-a47f096e718a",
-   "https://w3id.org/ro/terms/earth-science#score": "4.6",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "name": "article",
-   "https://w3id.org/ro/terms/earth-science#normScore": "12.849162011173181"
+   "@id": "https://w3id.org/ro-id/enrichment/55227a4d-f958-4f99-a98f-5872ed5525fa",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "between Jan-2010 and May-2025"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/dbe7b7e5-318b-47e5-a272-027f29ec976c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate change impacts, risks and adaptation"
+   "@id": "https://w3id.org/ro-id/enrichment/fc90beb0-f1e7-4566-97e4-8d306db8de5c",
+   "https://w3id.org/ro/terms/earth-science#path": "Weather",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Weather"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f1d6ba7c-d405-4ddc-9d82-653004c44fa3",
+   "@id": "https://w3id.org/ro-id/enrichment/d872c7c1-ab95-4a93-b924-55f1b43ae36a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.70223978919631",
+   "https://w3id.org/ro/terms/earth-science#score": "10.4",
+   "name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9f7afeac-f043-4d8e-b511-2586988beaaa",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Extreme heat"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/22000a25-2ebb-446e-a33f-d52fffe85bf3",
    "https://w3id.org/ro/terms/earth-science#score": "7.8",
-   "@type": "https://w3id.org/ro/terms/earth-science#Concept",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
    "https://w3id.org/ro/terms/earth-science#normScore": "10.276679841897232",
    "name": "climate"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/713b49b2-1018-4549-b741-a7b165d87438",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d94753af-aafa-4bd9-a4fb-71aa78086018"
+   "@id": "https://w3id.org/ro-id/enrichment/aeccc8d3-e16f-4a26-af29-cd4cde69a573",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/82d9769a-5182-43f8-8eff-c75998e9070c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d0e51d25-5edc-4522-986b-0a78bbe880cf",
+   "name": "Funding",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/78567dec-db73-4f09-8ece-8865d95857df"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/76af5964-7059-4477-86d4-b9ab6ee74909",
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.234234234234236",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "11.4",
+   "name": "climate adaptation community"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/95ac428c-872d-465b-be73-d02edf7f5b45",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "availability",
+   "https://w3id.org/ro/terms/earth-science#score": "8.6",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.330698287220025"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f52b8a26-80df-44c4-85ef-ea0f3f47caa6",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/31069d90-a626-46f2-ae78-8c99c5545064",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.36312849162011",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "data",
+   "https://w3id.org/ro/terms/earth-science#score": "5.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bbd450e7-da07-43b7-8665-74726ba2b900",
+   "https://w3id.org/ro/terms/earth-science#score": "6.5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "scientific research",
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.563899868247693"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7f61d75d-ddac-4e51-a0b6-a549abcf457e",
+   "name": "Monitoring, evaluating and learning",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/23f6050e-143c-42b4-8c55-b6f4f4f106bf",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "climate change adaptation in Portugal",
+   "https://w3id.org/ro/terms/earth-science#score": "3.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.411411411411413"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/129adc33-39b4-41ad-b757-f3983ce06c18",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/119db472-b910-4f49-b5cd-b0a6d396a14e"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Stakeholders"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0904963b-6a34-4265-a3fd-5cac906b9254",
+   "@id": "https://w3id.org/ro-id/enrichment/5541032a-6132-41d2-b4cc-ed1be3160632",
+   "name": "since 2010",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4d10d4e7-9498-4204-a18f-63ef6858b7c3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9f7afeac-f043-4d8e-b511-2586988beaaa"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c478f6d0-97c2-4fe3-a0d3-2b9fd1c106f1",
+   "name": "Case Study",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/48e8576f-c11e-4853-afa9-263c3edd0483",
+   "name": "dataset",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.201117318435752",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d725e738-7c6a-4da5-8ff8-a449025eb4a5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "assessment",
+   "https://w3id.org/ro/terms/earth-science#score": "3.9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.138339920948616"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0905bb34-9285-4019-b52e-965701842fcb",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/548ec09f-870e-49c7-b880-e79c9701fd25"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61c52b22-1467-4daa-91c1-b3757514d5e4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "33.333333333333336",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.4",
+   "name": "ecology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a5b5cb79-ca25-45d9-a6c8-9bbcb64769a2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c478f6d0-97c2-4fe3-a0d3-2b9fd1c106f1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c17af9d-6a1e-4417-9b69-588a9767eefe",
+   "https://w3id.org/ro/terms/earth-science#path": "Science and technology/Technology and engineering/IT-computer sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "IT-computer sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3428b343-b9d8-4ea5-a90a-a6dd00b335be",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "computer science",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.15151515151515",
+   "https://w3id.org/ro/terms/earth-science#score": "2.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97c18d51-f14b-4bca-9fa4-61c41490306a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.8",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#normScore": "18.994413407821227"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50e7bb49-1d2a-4745-ac21-94f5c82717b6",
+   "https://w3id.org/ro/terms/earth-science#score": "6.3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "18.91891891891892",
+   "name": "climate hazard"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9432ced2-e4fd-4616-9997-669b6b99c46b",
+   "https://w3id.org/ro/terms/earth-science#normScore": "24.713958810068647",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "The application of FAIR (findability, accessibility, interoperability and reusability) principles to these resources has the potential to improve their discoverability, accessibility, and usability and ultimately promote a more effective climate adaptation planning in Portugal.",
+   "https://w3id.org/ro/terms/earth-science#score": "10.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0aade231-d30a-4287-8f2c-32688fe2e206",
+   "name": "scientific research",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.731843575418994",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8fb88dff-a769-4cb1-afb3-5a2dd1bf7a0d",
+   "name": "Atmospheric Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b41e6693-0fc9-4317-aa06-9f3e31b02061",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e946c2c5-7a32-430d-a34e-2c1ef09f135a"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/96a16eb0-2794-4cfa-ad14-b766eed3cfae",
+   "name": "Knowledge and Behavioural Change",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c57e9899-ea76-4ffe-b399-d317e3da82e8",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/82d9769a-5182-43f8-8eff-c75998e9070c"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/538294d8-d23b-4f29-bb23-997d57826f6c",
+   "name": "stakeholder",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.192358366271409"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c415dfd3-df6d-4745-bf38-56bc6dd1390e",
+   "name": "Climate change",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/716cd98c-13bd-491f-a3c4-3e89ad91a10b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "name": "sector",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.455862977602108"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/025251c5-ea04-4042-af22-8797ff56edcc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/14496fb2-980a-4ac9-af24-0c89626dcfad",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f52b8a26-80df-44c4-85ef-ea0f3f47caa6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9303311b-8c3c-4547-92af-09a4ec505e01",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.330698287220025",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "data",
+   "https://w3id.org/ro/terms/earth-science#score": "8.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ad8b1d5a-db0d-415b-9624-d443c4af712f",
+   "name": "10-Oct-12-2025",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9ffddca3-e39e-4ce1-9786-3b918a7df0a8",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "meteorology",
+   "https://w3id.org/ro/terms/earth-science#normScore": "21.96969696969697",
+   "https://w3id.org/ro/terms/earth-science#score": "2.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/92080eb5-ea11-416f-ac8b-3d8765c8704e",
+   "https://w3id.org/ro/terms/earth-science#normScore": "28.14645308924485",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "12.3",
+   "name": "Since then, many resources (e.g. policy documents, scientific articles, data sets) relevant for national adaptation have been published, yet often remain unknown to, or inaccessible, for the multiple stakeholders that comprise the climate adaptation community (CCA) in Portugal."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/548ec09f-870e-49c7-b880-e79c9701fd25",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Climate change impacts, risks and adaptation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3acd94e1-3281-4d50-9249-94ffd923039b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Science and technology",
+   "https://w3id.org/ro/terms/earth-science#path": "Science and technology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3f0a7519-d694-4318-9321-f1c901d466a2",
+   "name": "availability",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.893854748603351"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/975a623f-b3bb-4a7d-b891-b959ac368d5d",
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q6030821"
+   },
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ],
+   "name": "Information Sciences Institute"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/15fb7851-7c17-4e57-a7ef-1ea06f06d929",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environment pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3537f21d-f33c-488e-81a3-8b9bfa7a9791",
+   "name": "in 2010",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4931a3ed-4903-4f29-bb32-b6760ad2beff",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "from 15 years"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c0d2f7a7-2a78-4d1d-a3c1-7d54495c3c5b",
+   "https://w3id.org/ro/terms/earth-science#score": "12.0",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "dataset",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.810276679841897"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7ea86eb7-5956-4bcc-8bbc-37dc3580dfc8",
    "https://w3id.org/ro/terms/earth-science#normScore": "13.966480446927372",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
    "name": "climate",
    "https://w3id.org/ro/terms/earth-science#score": "5.0"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2e0dbe41-3845-4bb5-9a2e-59360fe58a59",
-   "name": "data",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "https://w3id.org/ro/terms/earth-science#normScore": "15.36312849162011",
-   "https://w3id.org/ro/terms/earth-science#score": "5.5"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/345b3c07-5c86-4b82-9425-0eb81f96c64a",
-   "https://w3id.org/ro/terms/earth-science#score": "3.8",
-   "@type": "https://w3id.org/ro/terms/earth-science#Phrase",
-   "https://w3id.org/ro/terms/earth-science#normScore": "11.411411411411413",
-   "name": "climate change adaptation in Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f25bb4d0-3a54-4583-beb3-dddfa409e317",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e1bc1704-553e-4230-b3ae-df65af62a8d0"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5682edc7-da30-4aa9-8471-dbe720271793",
-   "name": "10-Oct-12-2025",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5907cb44-fc13-4134-9745-69a4bc3bba30",
-   "name": "Methodology",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f3424a08-669a-4af6-94b3-ffa8f6b83c04"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f3424a08-669a-4af6-94b3-ffa8f6b83c04",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Case Study"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1a2f01bd-e231-43fe-bc4d-428438ec63a3",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Extreme heat"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/cc748d91-80f2-4ff9-8c69-503d7861ec29",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f7f3b2c0-726c-40fb-aea1-7c9d27564489",
-   "name": "Academic/ Institutional",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e94a1cef-2889-40e3-bbbe-94b31ea50436",
-   "https://w3id.org/ro/terms/earth-science#wikidata": {
-    "@id": "https://www.wikidata.org/wiki/Q6030821"
-   },
-   "@type": "https://w3id.org/contentdesc#Organization",
-   "name": "Information Sciences Institute"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2d3868e0-18d3-46e3-85cf-1a6770206dc3",
-   "https://w3id.org/ro/terms/earth-science#geonames": {
-    "@id": "https://www.geonames.org/2264397"
-   },
-   "@type": "https://w3id.org/contentdesc#Place",
-   "https://w3id.org/ro/terms/earth-science#wikidata": {
-    "@id": "https://www.wikidata.org/wiki/Q45"
-   },
-   "name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e1bc1704-553e-4230-b3ae-df65af62a8d0",
-   "name": "Monitoring, evaluating and learning",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/78cf0797-16d1-40ad-855b-21b9e946f5cd",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f6a9d081-9e4e-4ec7-8b5d-c4fdeafddb02"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/128a375c-9f16-495e-a90d-d8d0eeac161c",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
-   "name": "since 2010"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9b9308ca-f22b-4884-b6f7-c4e483249029",
-   "@type": "https://w3id.org/ro/terms/earth-science#IPTC",
-   "https://w3id.org/ro/terms/earth-science#path": "Science and technology",
-   "name": "Science and technology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fc34c45b-166d-4f79-a38a-9748a10b1a30",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
-   "name": "between Jan-2010 and May-2025"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f6a9d081-9e4e-4ec7-8b5d-c4fdeafddb02",
-   "name": "Knowledge and Behavioural Change",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9278355c-ad37-4ab4-84fc-1650b520793a",
-   "name": "from 15 years",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d94753af-aafa-4bd9-a4fb-71aa78086018",
-   "name": "Academia/ Research Institutions",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/adc7b8f3-4352-4585-a4dc-24f2bfb30015",
-   "@type": "https://w3id.org/ro/terms/earth-science#TimeReference",
-   "name": "in 2010"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e884486c-c0ce-4ebe-a1f3-067bffffda58",
-   "@type": "https://w3id.org/ro/terms/earth-science#Lemma",
-   "https://w3id.org/ro/terms/earth-science#normScore": "10.893854748603351",
-   "name": "availability",
-   "https://w3id.org/ro/terms/earth-science#score": "3.9"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0bf767e4-0e8e-4b46-9b15-51bc78d7587f",
-   "name": "National policy",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9febda7f-ddca-43b1-ae24-cb45b2ba9017",
-   "name": "Meteorology and climatology",
-   "@type": "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5b237827-fd45-445c-aaf8-f3a7a9b394a7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FieldOfResearch",
-   "name": "Environmental Sciences"
-  },
-  {
-   "@id": "https://www.ce3c.pt/",
+   "@id": "https://w3id.org/ro-id/enrichment/03387e01-866c-4fc7-85b4-98e5bd19a056",
    "@type": [
-    "http://xmlns.com/foaf/0.1/Agent"
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/671530ce-e565-4b33-ab5c-0827f549d20b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/65c8bf98-894a-4cf6-a456-b434b2ee69da",
+   "https://w3id.org/ro/terms/earth-science#normScore": "19.81981981981982",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "knowledge sector",
+   "https://w3id.org/ro/terms/earth-science#score": "6.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/12032189-b3bf-4d58-8793-1fc827163368",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.270092226613965",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "resource",
+   "https://w3id.org/ro/terms/earth-science#score": "4.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7a1e51e1-7005-4679-bb14-1c7f48bc469e",
+   "name": "Earth Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
    ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/119db472-b910-4f49-b5cd-b0a6d396a14e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/65cdeafc-4ecd-4433-b7de-6eac9410a38c",
+   "name": "Environmental Science and Management",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7bfa9c65-2a80-4ae7-b1c5-c8f344224626",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.615615615615617",
+   "name": "application of fair",
+   "https://w3id.org/ro/terms/earth-science#score": "5.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/78567dec-db73-4f09-8ece-8865d95857df",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Academic/ Institutional"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/671530ce-e565-4b33-ab5c-0827f549d20b",
+   "name": "Portugal",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c7d8cd45-af9e-49ca-a5a5-6e94a380d489",
+   "name": "Geosciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b93bacc9-a3ee-411b-9b03-8729faf71833",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e946c2c5-7a32-430d-a34e-2c1ef09f135a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "National policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/256386a8-2021-46c6-a67b-88097c02a116",
+   "name": "Key Type Measures",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/96a16eb0-2794-4cfa-ad14-b766eed3cfae"
+   }
   },
   {
    "@id": "mailto:a.strusinska@student.uw.edu.pl",
    "name": "Anna Strusińska",
-   "@type": "http://xmlns.com/foaf/0.1/Agent"
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ]
   }
  ]
 }

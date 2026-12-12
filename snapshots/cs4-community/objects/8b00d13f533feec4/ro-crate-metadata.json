@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,294 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/folders/c883bbf0-5a40-4481-a22d-0005abc6ca28",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/10.3390/app15020868",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T20:03:04.513937+00:00",
-   "dateCreated": "2026-06-17T20:03:04.513937+00:00",
-   "dateModified": "2026-12-10 14:34:09.311777+00:00",
-   "contributor": [],
-   "name": "A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal",
-   "description": "Portugal exhibits a large deficit in cereals with an import/export ratio of about 18%. Alentejo is a southern vast plain region, which is the largest cereal producer in the country, with about 80% of the total cereal area. The region also shows a huge local energy deficit with a ratio of about 17% between spent and produced energy. In this context, this work used GIS modeling based on available digital geographical information on soil and topographic conditions in Alentejo for estimating optimal production areas of four main classes of cereal and legume classes, which were wheat, barley, oat/lupin, and triticale/broad bean. The estimated areas were validated by 199 sample points in the field and allowed to quantify a potential of bioenergy production from straw biomasses based on yields of biomass net calorific values of 18 MJkg−1 and yields of 6, 9, 6, and 9 tons/ha for the four classes in the order indicated. The estimated areas allocated to the cereal and legume classes covered approximately four municipalities in the region. The total modeled area in Alentejo for the four cultivation classes was 44,980 ha. The results showed that even if 50% of the estimated total straw biomass produced was used for animal feed, the estimated bioenergy production of the remaining half biomass would be of about 2940 TJy−1, or about 12.5% of the actual regional energy production, which is an energy amount able to supply 35 organic Rankine cycle (ORC) 2.5 MW cogeneration units and 347 boilers with 125 kW thermal power, delivering renewable electricity to the grid, and heating facilities as diverse as buildings, nursing homes, or horticultural greenhouses. More than 160 kton of CO2 fossil emissions would also be avoided, delivering a contribution to mitigating effects of climate change. By contributing to the reduction of the large cereal dependence and the carbon emissions of the country, the proposed strategy would contribute to increasing the decentralized bioenergy production for applications in buildings and local facilities, significantly boosting the socio-economic dynamics of rural areas involved.",
-   "contentSize": 26184,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/b772db71-c697-44b2-9e8d-fec390680eae/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/b772db71-c697-44b2-9e8d-fec390680eae/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 20:03:04.513937+00:00",
+   "dateModified": "2026-07-01 09:59:11.812353+00:00",
+   "datePublished": "2026-06-17 20:03:04.513937+00:00",
+   "description": "Portugal exhibits a large deficit in cereals with an import/export ratio of about 18%. Alentejo is a southern vast plain region, which is the largest cereal producer in the country, with about 80% of the total cereal area. The region also shows a huge local energy deficit with a ratio of about 17% between spent and produced energy. In this context, this work used GIS modeling based on available digital geographical information on soil and topographic conditions in Alentejo for estimating optimal production areas of four main classes of cereal and legume classes, which were wheat, barley, oat/lupin, and triticale/broad bean. The estimated areas were validated by 199 sample points in the field and allowed to quantify a potential of bioenergy production from straw biomasses based on yields of biomass net calorific values of 18 MJkg−1 and yields of 6, 9, 6, and 9 tons/ha for the four classes in the order indicated. The estimated areas allocated to the cereal and legume classes covered approximately four municipalities in the region. The total modeled area in Alentejo for the four cultivation classes was 44,980 ha. The results showed that even if 50% of the estimated total straw biomass produced was used for animal feed, the estimated bioenergy production of the remaining half biomass would be of about 2940 TJy−1, or about 12.5% of the actual regional energy production, which is an energy amount able to supply 35 organic Rankine cycle (ORC) 2.5 MW cogeneration units and 347 boilers with 125 kW thermal power, delivering renewable electricity to the grid, and heating facilities as diverse as buildings, nursing homes, or horticultural greenhouses. More than 160 kton of CO2 fossil emissions would also be avoided, delivering a contribution to mitigating effects of climate change. By contributing to the reduction of the large cereal dependence and the carbon emissions of the country, the proposed strategy would contribute to increasing the decentralized bioenergy production for applications in buildings and local facilities, significantly boosting the socio-economic dynamics of rural areas involved.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/folders/c883bbf0-5a40-4481-a22d-0005abc6ca28"
+    },
+    {
+     "@id": "https://doi.org/10.3390/app15020868"
+    }
+   ],
+   "identifier": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/007f15b1-9a60-4f69-8259-cf0b56068bb9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/04602841-fdf2-4d10-b978-047a3dabf89a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/04f87124-c458-45ae-96e8-de6a4e6a6216"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/08785c35-e556-4224-83a5-a85d4f5ee2a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0c6c0a9c-d330-47e7-88df-e90a32e1e041"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0c8aa930-ada5-4f02-899e-15bbf219ae70"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/11162f1d-d007-4771-84cb-f84c0d73976d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/121a6d3c-0d2c-46b9-b7f8-7ae93b233075"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1709116a-e65b-4f98-b474-079c009da261"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1bfa115a-d628-4228-902d-da17b6079b15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1c1039d4-8676-4490-920e-3233476b3982"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1d6f413a-9b8f-4ea8-b908-fe852ace30b2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2531dc31-d56e-4233-a437-68b0ef19bdd6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2669eceb-9762-4845-945b-2fb5b7443601"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/322875a3-9f73-4772-875b-bfa984f9d9e0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/439855e8-4b84-4409-8e83-d99053de7771"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4e43be14-d671-4150-91bd-f482275e19d7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5ed2832a-aaa6-4368-b5cc-7b96f5801e8a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5f2f59a1-c079-498a-ba81-e2a883cb1425"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6051bd77-0857-4288-a891-5ad99c24d96a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/63807986-3fb3-4a8a-afb2-6b2ec93fcbad"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/66018d4f-c162-40a4-aad1-220c2e62be95"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/68658696-2856-4312-9cce-c6b50d745710"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/725304ea-48c2-46bd-a155-edc477d8da1e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7b8a9fbb-f1be-4a62-a84c-94564fc42d3b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/81fb868d-b014-40e4-afb8-0d7532a27a61"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/87a2632b-e6d3-4b51-b504-db4d23b31239"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8c3142cb-834f-44a1-a7a9-0cdf3553b055"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8dcc6393-33b3-40da-8b2e-fb93d06d0e40"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8fa63916-4177-4311-a00c-44890afca9f6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/93985987-9cd3-4727-b85a-66d22a1c5bf7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/94cd3154-c57a-490a-bf90-7f53beed069d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/98bbc5af-3ff1-48e5-ba39-c5cec87bff9a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9a1aa4e1-5d6b-4234-bd4e-0efc1eec0451"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9a2469fd-7f18-4487-80d2-0decb14ac3d2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a3e4ef4c-2229-445f-a29a-d972a0c9be73"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a8e5979c-c7c4-4ea0-9785-a7fa43e69ceb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ac47bec5-4ff2-45a5-9bfe-911f1fdb15a1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b84dd855-4d79-4473-9f9a-84867ef44140"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bca04bda-42a0-46c5-bd70-d69b954fa87b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bcaaec21-19ff-4262-a11f-db7bb430dbed"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bf1ae748-7656-4894-83cf-90bbf94acd11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c5ce9452-a959-4d37-b89c-84abbc96d1b8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6db0eff-327a-42c4-8b1c-df5472b25d58"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c7631890-3ac8-414a-be5d-d884065bcb2f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c93917e4-8c15-4b7b-9eda-621a0635bcb8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cb74b269-e0ac-4d70-93ce-05b32f3fc17f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ccf3bf7b-44bb-41c7-b76f-7e677e053e69"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cd2f4feb-db06-4fc8-b35a-ca033a53a4b4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cd7e0e50-bd0a-4a97-a8ac-e12593187293"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d479bd90-623d-4504-8a15-34ce7b498b70"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d5169889-2d03-410f-92a7-ede80d83d0cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d736e413-9709-4dec-8687-223a2ffed61f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dbb7432e-c8c1-463a-b73e-a4bb2bcc4024"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dbde70cf-b3b5-42ce-b8a2-e2f77d358df4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e75ac1ca-05a9-4341-9923-534bf183058b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e7b39154-5eaa-489a-bd00-e530671492df"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ea2323a4-0716-44b5-a206-84ff3be591a1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ed727569-4cf8-4c05-a9e7-038c6c1753c8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ed994bf7-1cc3-4d02-a33d-90bcdf412387"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ef1f6e78-2be6-4c7f-9aaa-49d22092106d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fb2decc7-3707-4715-bb86-dda064207138"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fe2eba4e-753b-4a52-b281-506b9110f565"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b2c2563e-0962-46d3-a814-e793dc8fafbf"
     }
    ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/product/1"
    },
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
-   },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/04f3b28a-bcbd-4a5d-b37f-6afdb3a932ba"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/0dc647ae-92c6-4f4e-85b7-58a3cb86109f"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/15b68c84-334d-401e-85d7-07d44cad00f4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/240c70d2-452b-4ebe-90a7-80d11c407aab"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/56114808-8bad-42ac-b6b1-9ddd7a0df241"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/621c0e67-059e-4998-9319-5896709a6689"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/c77e2b73-b43e-43a0-b22f-c34bb22b22a2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/ef13448e-987f-4097-b3f8-b21b2dc3951e"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/f39e6f95-ebd8-426a-acfb-fac1a33517a8"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/f5aba831-6e51-4a42-9573-c0d2af9a549e"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/fda40c3b-407d-4420-ad5d-781ccd55ec07"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/10.3390/app15020868",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentUrl": "https://doi.org/10.3390/app15020868",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 20:03:09.905575+00:00",
+   "dateModified": "2026-06-17 20:03:13.388686+00:00",
+   "description": "Portugal exhibits a large deficit in cereals with an import/export ratio of about 18%. Alentejo is a southern vast plain region, which is the largest cereal producer in the country, with about 80% of the total cereal area. The region also shows a huge local energy deficit with a ratio of about 17% between spent and produced energy. In this context, this work used GIS modeling based on available digital geographical information on soil and topographic conditions in Alentejo for estimating optimal production areas of four main classes of cereal and legume classes, which were wheat, barley, oat/lupin, and triticale/broad bean. The estimated areas were validated by 199 sample points in the field and allowed to quantify a potential of bioenergy production from straw biomasses based on yields of biomass net calorific values of 18 MJkg−1 and yields of 6, 9, 6, and 9 tons/ha for the four classes in the order indicated. The estimated areas allocated to the cereal and legume classes covered approximately four municipalities in the region. The total modeled area in Alentejo for the four cultivation classes was 44,980 ha. The results showed that even if 50% of the estimated total straw biomass produced was used for animal feed, the estimated bioenergy production of the remaining half biomass would be of about 2940 TJy−1, or about 12.5% of the actual regional energy production, which is an energy amount able to supply 35 organic Rankine cycle (ORC) 2.5 MW cogeneration units and 347 boilers with 125 kW thermal power, delivering renewable electricity to the grid, and heating facilities as diverse as buildings, nursing homes, or horticultural greenhouses. More than 160 kton of CO2 fossil emissions would also be avoided, delivering a contribution to mitigating effects of climate change. By contributing to the reduction of the large cereal dependence and the carbon emissions of the country, the proposed strategy would contribute to increasing the decentralized bioenergy production for applications in buildings and local facilities, significantly boosting the socio-economic dynamics of rural areas involved.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal",
+   "sdDatePublished": "2026-06-17 20:03:09.905575+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/alexandre-b-goncalves-16aitgmznnrfo",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/antonio-cordeiro-16aitgmznnrfo",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/benvindo-macas-16aitgmznnrfo",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2076-3417",
+   "@type": "bibo:Journal"
   },
   {
    "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/folders/c883bbf0-5a40-4481-a22d-0005abc6ca28",
@@ -187,80 +349,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/10.3390/app15020868",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal",
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T20:03:09.905575+00:00",
-   "dateCreated": "2026-06-17T20:03:09.905575+00:00",
-   "dateModified": "2026-06-17T20:03:09.905575+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/e3606aae-cf00-4235-9def-5f53e63bd88f/download/",
-   "description": "Portugal exhibits a large deficit in cereals with an import/export ratio of about 18%. Alentejo is a southern vast plain region, which is the largest cereal producer in the country, with about 80% of the total cereal area. The region also shows a huge local energy deficit with a ratio of about 17% between spent and produced energy. In this context, this work used GIS modeling based on available digital geographical information on soil and topographic conditions in Alentejo for estimating optimal production areas of four main classes of cereal and legume classes, which were wheat, barley, oat/lupin, and triticale/broad bean. The estimated areas were validated by 199 sample points in the field and allowed to quantify a potential of bioenergy production from straw biomasses based on yields of biomass net calorific values of 18 MJkg−1 and yields of 6, 9, 6, and 9 tons/ha for the four classes in the order indicated. The estimated areas allocated to the cereal and legume classes covered approximately four municipalities in the region. The total modeled area in Alentejo for the four cultivation classes was 44,980 ha. The results showed that even if 50% of the estimated total straw biomass produced was used for animal feed, the estimated bioenergy production of the remaining half biomass would be of about 2940 TJy−1, or about 12.5% of the actual regional energy production, which is an energy amount able to supply 35 organic Rankine cycle (ORC) 2.5 MW cogeneration units and 347 boilers with 125 kW thermal power, delivering renewable electricity to the grid, and heating facilities as diverse as buildings, nursing homes, or horticultural greenhouses. More than 160 kton of CO2 fossil emissions would also be avoided, delivering a contribution to mitigating effects of climate change. By contributing to the reduction of the large cereal dependence and the carbon emissions of the country, the proposed strategy would contribute to increasing the decentralized bioenergy production for applications in buildings and local facilities, significantly boosting the socio-economic dynamics of rural areas involved."
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/alexandre-b-goncalves-16aitgmznnrfo",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/benvindo-macas-16aitgmznnrfo",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/issn/2076-3417",
-   "@type": [
-    "http://purl.org/ontology/bibo/Journal"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/antonio-cordeiro-16aitgmznnrfo",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/1",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2264397"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/5",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8010417"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Aveiro"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/4",
-   "https://schema.org/name": "Coimbra",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8010483"
-   }
-  },
-  {
    "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/4"
@@ -277,176 +368,550 @@
     {
      "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/5"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   },
-   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/3",
-   "https://schema.org/name": "Mediterranean Sea",
+   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/1",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
+    "@id": "https://www.geonames.org/2264397"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/2",
-   "https://schema.org/name": "Basel",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Basel",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/7285161"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9e9b70f2-54ab-4af2-8135-bdd95832e40f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/53529149-fc6d-4729-94c6-1dff98933a79",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/56114808-8bad-42ac-b6b1-9ddd7a0df241",
-   "name": "Methodology",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/98ce48b5-df12-43cd-a02c-3159c6dbfe50"
+   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c3d50a8d-8832-468b-bd9f-265b511ed9f7",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ea2d6b9d-417c-4e84-b98e-3e13e34232e9",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fda40c3b-407d-4420-ad5d-781ccd55ec07",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/50138e14-c0e9-4d67-9174-d332d05b5265"
+   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Coimbra",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010483"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c77e2b73-b43e-43a0-b22f-c34bb22b22a2",
+   "@id": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Aveiro",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010417"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/007f15b1-9a60-4f69-8259-cf0b56068bb9",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ff986361-c36a-4dce-9266-e9385cc5de4b"
-   },
-   "name": "Climate Hazard"
+    "@id": "https://w3id.org/ro-id/enrichment/dd4c773b-cf03-4c0a-ba92-62415f3d8068"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f5aba831-6e51-4a42-9573-c0d2af9a549e",
+   "@id": "https://w3id.org/ro-id/enrichment/04602841-fdf2-4d10-b978-047a3dabf89a",
+   "@type": "Domain",
+   "name": "the economy",
+   "normScore": "23.507462686567163",
+   "score": "6.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/04f87124-c458-45ae-96e8-de6a4e6a6216",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bb948847-9fd2-4531-80cb-37db82258494"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
+    "@id": "https://w3id.org/ro-id/enrichment/eb4b0c56-65a1-4135-bf39-60fee392c932"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/bc9d7119-1fdc-4eaa-92b5-c7469a1716d9",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/08785c35-e556-4224-83a5-a85d4f5ee2a7",
+   "@type": "FieldOfResearch",
+   "name": "Physical Geography and Environmental Geoscience"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/bb948847-9fd2-4531-80cb-37db82258494",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/0c6c0a9c-d330-47e7-88df-e90a32e1e041",
+   "@type": "Phrase",
+   "name": "legume class",
+   "normScore": "26.388888888888893",
+   "score": "7.6"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/50138e14-c0e9-4d67-9174-d332d05b5265",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/0c8aa930-ada5-4f02-899e-15bbf219ae70",
+   "@type": "Concept",
+   "name": "grain",
+   "normScore": "13.187954309449635",
+   "score": "12.7"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/04f3b28a-bcbd-4a5d-b37f-6afdb3a932ba",
+   "@id": "https://w3id.org/ro-id/enrichment/11162f1d-d007-4771-84cb-f84c0d73976d",
+   "@type": "IPTC",
+   "name": "Food",
+   "path": "Economy, business and finance/Economic sector/Consumer goods/Food"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/121a6d3c-0d2c-46b9-b7f8-7ae93b233075",
+   "@type": "Concept",
+   "name": "biomass",
+   "normScore": "7.165109034267912",
+   "score": "6.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1709116a-e65b-4f98-b474-079c009da261",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Stakeholders",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/b8380a1d-7fb6-4500-ad73-19a2f568a9c3"
+    "@id": "https://w3id.org/ro-id/enrichment/ccca4e11-18d6-4766-a471-89900b223ef1"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/b8380a1d-7fb6-4500-ad73-19a2f568a9c3",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/1bfa115a-d628-4228-902d-da17b6079b15",
+   "@type": "Phrase",
+   "name": "cereal dependence",
+   "normScore": "11.458333333333334",
+   "score": "3.3"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/98ce48b5-df12-43cd-a02c-3159c6dbfe50",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/1c1039d4-8676-4490-920e-3233476b3982",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/15b68c84-334d-401e-85d7-07d44cad00f4",
+   "@id": "https://w3id.org/ro-id/enrichment/1d6f413a-9b8f-4ea8-b908-fe852ace30b2",
+   "@type": "Concept",
+   "name": "legume",
+   "normScore": "4.569055036344756",
+   "score": "4.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2531dc31-d56e-4233-a437-68b0ef19bdd6",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ea2d6b9d-417c-4e84-b98e-3e13e34232e9"
-   },
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/621c0e67-059e-4998-9319-5896709a6689",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8a747ee0-0619-483d-8596-2fe51d72cfbc"
-   },
-   "name": "Policy Scale"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ef13448e-987f-4097-b3f8-b21b2dc3951e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/53529149-fc6d-4729-94c6-1dff98933a79"
+    "@id": "https://w3id.org/ro-id/enrichment/3ce3936f-d4fd-4eb5-8b15-6a18675adc51"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/240c70d2-452b-4ebe-90a7-80d11c407aab",
+   "@id": "https://w3id.org/ro-id/enrichment/2669eceb-9762-4845-945b-2fb5b7443601",
+   "@type": "Phrase",
+   "name": "Portugal Portugal",
+   "normScore": "33.68055555555556",
+   "score": "9.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2ae08e11-5b28-4241-8cde-11edac9c75d9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture and food system"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3029e014-e929-4fd5-baeb-570454dd5e42",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Institutional: Government policies and programs"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/322875a3-9f73-4772-875b-bfa984f9d9e0",
+   "@type": "IPTC",
+   "name": "Alternative energy",
+   "path": "Economy, business and finance/Economic sector/Energy and resource/Alternative energy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3ce3936f-d4fd-4eb5-8b15-6a18675adc51",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Regional policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/439855e8-4b84-4409-8e83-d99053de7771",
+   "@type": "IPTC",
+   "name": "Biomedical science",
+   "path": "Science and technology/Biomedical science"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e43be14-d671-4150-91bd-f482275e19d7",
+   "@type": "FieldOfResearch",
+   "name": "Crop and Pasture Production"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5569153b-e5ba-4653-8577-8c25ff3fdb0b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5ed2832a-aaa6-4368-b5cc-7b96f5801e8a",
+   "@type": "Lemma",
+   "name": "ratio",
+   "normScore": "9.512761020881669",
+   "score": "4.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5f2f59a1-c079-498a-ba81-e2a883cb1425",
+   "@type": "Phrase",
+   "name": "cereal producer",
+   "normScore": "13.541666666666668",
+   "score": "3.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6051bd77-0857-4288-a891-5ad99c24d96a",
+   "@type": "Concept",
+   "name": "energy",
+   "normScore": "4.672897196261681",
+   "score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/63807986-3fb3-4a8a-afb2-6b2ec93fcbad",
+   "@type": "IPTC",
+   "name": "Food and drink",
+   "path": "Lifestyle and leisure/Lifestyle/Food and drink"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66018d4f-c162-40a4-aad1-220c2e62be95",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ac7c11cf-052b-4808-91b7-788518a89887"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/68658696-2856-4312-9cce-c6b50d745710",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/725304ea-48c2-46bd-a155-edc477d8da1e",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/737b1402-2cfe-4fff-85dc-2a5ae4371cbc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academic/ Institutional"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b8a9fbb-f1be-4a62-a84c-94564fc42d3b",
+   "@type": "Phrase",
+   "name": "bioenergy production",
+   "normScore": "14.930555555555557",
+   "score": "4.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/81fb868d-b014-40e4-afb8-0d7532a27a61",
+   "@type": "FieldOfResearch",
+   "name": "Agricultural and Veterinary Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87a2632b-e6d3-4b51-b504-db4d23b31239",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c3142cb-834f-44a1-a7a9-0cdf3553b055",
+   "@type": "FieldOfResearch",
+   "name": "Agriculture, Land and Farm Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8dcc6393-33b3-40da-8b2e-fb93d06d0e40",
+   "@type": "Domain",
+   "name": "industry",
+   "normScore": "13.432835820895521",
+   "score": "3.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8fa63916-4177-4311-a00c-44890afca9f6",
+   "@type": "Concept",
+   "name": "ratio",
+   "normScore": "6.126687435098649",
+   "score": "5.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/93985987-9cd3-4727-b85a-66d22a1c5bf7",
+   "@type": "Lemma",
+   "name": "Portugal",
+   "normScore": "15.777262180974477",
+   "score": "6.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/94cd3154-c57a-490a-bf90-7f53beed069d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ffe4117c-dd38-4bbc-a9a1-90d9c607be80"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/98bbc5af-3ff1-48e5-ba39-c5cec87bff9a",
+   "@type": "Lemma",
+   "name": "bioenergy",
+   "normScore": "13.45707656612529",
+   "score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a1aa4e1-5d6b-4234-bd4e-0efc1eec0451",
+   "@type": "FieldOfResearch",
+   "name": "Ecological Applications"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a2469fd-7f18-4487-80d2-0decb14ac3d2",
+   "@type": "Concept",
+   "name": "bioenergy",
+   "normScore": "8.826583592938732",
+   "score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3e4ef4c-2229-445f-a29a-d972a0c9be73",
+   "@type": "Concept",
+   "name": "Rankine scale",
+   "normScore": "3.4267912772585665",
+   "score": "3.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a8e5979c-c7c4-4ea0-9785-a7fa43e69ceb",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "IPCC",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9e9b70f2-54ab-4af2-8135-bdd95832e40f"
+    "@id": "https://w3id.org/ro-id/enrichment/3029e014-e929-4fd5-baeb-570454dd5e42"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0dc647ae-92c6-4f4e-85b7-58a3cb86109f",
-   "name": "Climate-ADAPT Adaptation Sectors",
+   "@id": "https://w3id.org/ro-id/enrichment/ac47bec5-4ff2-45a5-9bfe-911f1fdb15a1",
+   "@type": "Place",
+   "name": "Alentejo",
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q20963720"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ac7c11cf-052b-4808-91b7-788518a89887",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Case Study"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b2c2563e-0962-46d3-a814-e793dc8fafbf",
+   "@type": "Sentence",
+   "name": "The estimated areas allocated to the cereal and legume classes covered approximately four municipalities in the region.",
+   "normScore": "11.773472429210132",
+   "score": "7.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b84dd855-4d79-4473-9f9a-84867ef44140",
+   "@type": "Sentence",
+   "name": "A GIS-Based Estimation of Bioenergy Potential from Cereal and Legume Straw Biomasses in Alentejo, Portugal Portugal exhibits a large deficit in cereals with an import/export ratio of about 18%. Alentejo is a southern vast plain region, which is the largest cereal producer in the country, with about 80% of the total cereal area.",
+   "normScore": "65.57377049180327",
+   "score": "44.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bca04bda-42a0-46c5-bd70-d69b954fa87b",
+   "@type": "Lemma",
+   "name": "biomass",
+   "normScore": "10.672853828306263",
+   "score": "4.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bcaaec21-19ff-4262-a11f-db7bb430dbed",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bc9d7119-1fdc-4eaa-92b5-c7469a1716d9"
+    "@id": "https://w3id.org/ro-id/enrichment/737b1402-2cfe-4fff-85dc-2a5ae4371cbc"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f39e6f95-ebd8-426a-acfb-fac1a33517a8",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c3d50a8d-8832-468b-bd9f-265b511ed9f7"
+   "@id": "https://w3id.org/ro-id/enrichment/bf1ae748-7656-4894-83cf-90bbf94acd11",
+   "@type": "NASA",
+   "name": "Earth resources and remote sensing"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c5ce9452-a959-4d37-b89c-84abbc96d1b8",
+   "@type": "Organization1",
+   "name": "TJy-1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6db0eff-327a-42c4-8b1c-df5472b25d58",
+   "@type": "Concept",
+   "name": "cogeneration",
+   "normScore": "5.399792315680165",
+   "score": "5.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c7631890-3ac8-414a-be5d-d884065bcb2f",
+   "@type": "Place",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8a747ee0-0619-483d-8596-2fe51d72cfbc",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/c93917e4-8c15-4b7b-9eda-621a0635bcb8",
+   "@type": "Concept",
+   "name": "Alentejo",
+   "normScore": "11.214953271028037",
+   "score": "10.8"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ff986361-c36a-4dce-9266-e9385cc5de4b",
+   "@id": "https://w3id.org/ro-id/enrichment/cb74b269-e0ac-4d70-93ce-05b32f3fc17f",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccca4e11-18d6-4766-a471-89900b223ef1",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Academia/ Research Institutions"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccf3bf7b-44bb-41c7-b76f-7e677e053e69",
+   "@type": "Domain",
+   "name": "food",
+   "normScore": "30.223880597014926",
+   "score": "8.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd2f4feb-db06-4fc8-b35a-ca033a53a4b4",
+   "@type": "Lemma",
+   "name": "Alentejo",
+   "normScore": "16.70533642691415",
+   "score": "7.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd7e0e50-bd0a-4a97-a8ac-e12593187293",
+   "@type": "Concept",
+   "name": "Portugal",
+   "normScore": "10.2803738317757",
+   "score": "9.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d479bd90-623d-4504-8a15-34ce7b498b70",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5569153b-e5ba-4653-8577-8c25ff3fdb0b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d5169889-2d03-410f-92a7-ede80d83d0cc",
+   "@type": "Sentence",
+   "name": "The region also shows a huge local energy deficit with a ratio of about 17% between spent and produced energy.",
+   "normScore": "22.652757078986586",
+   "score": "15.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d736e413-9709-4dec-8687-223a2ffed61f",
+   "@type": "Concept",
+   "name": "electricity",
+   "normScore": "5.192107995846313",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dbb7432e-c8c1-463a-b73e-a4bb2bcc4024",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e8a66f01-5cc8-4e2d-b760-41facaa1f4b2"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dbde70cf-b3b5-42ce-b8a2-e2f77d358df4",
+   "@type": "IPTC",
+   "name": "Renewable energy",
+   "path": "Environment/Natural resources/Renewable energy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dd4c773b-cf03-4c0a-ba92-62415f3d8068",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Droughts"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e75ac1ca-05a9-4341-9923-534bf183058b",
+   "@type": "Domain",
+   "name": "agriculture",
+   "normScore": "32.83582089552239",
+   "score": "8.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7b39154-5eaa-489a-bd00-e530671492df",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2ae08e11-5b28-4241-8cde-11edac9c75d9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8a66f01-5cc8-4e2d-b760-41facaa1f4b2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Region in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ea2323a4-0716-44b5-a206-84ff3be591a1",
+   "@type": "Lemma",
+   "name": "deficit",
+   "normScore": "14.385150812064964",
+   "score": "6.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eb4b0c56-65a1-4135-bf39-60fee392c932",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Physical and Technological"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed727569-4cf8-4c05-a9e7-038c6c1753c8",
+   "@type": "Lemma",
+   "name": "cereal",
+   "normScore": "19.489559164733176",
+   "score": "8.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed994bf7-1cc3-4d02-a33d-90bcdf412387",
+   "@type": "Concept",
+   "name": "production",
+   "normScore": "6.438213914849428",
+   "score": "6.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ef1f6e78-2be6-4c7f-9aaa-49d22092106d",
+   "@type": "Concept",
+   "name": "shortage",
+   "normScore": "9.449636552440289",
+   "score": "9.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fb2decc7-3707-4715-bb86-dda064207138",
+   "@type": "Concept",
+   "name": "GI",
+   "normScore": "4.049844236760124",
+   "score": "3.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe2eba4e-753b-4a52-b281-506b9110f565",
+   "@type": "NASA",
+   "name": "Energy production and conversion"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ffe4117c-dd38-4bbc-a9a1-90d9c607be80",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Data on climate-relate hazards"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": "foaf:Agent",
    "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

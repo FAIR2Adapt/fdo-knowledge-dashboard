@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -112,13 +112,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-10-28T14:52:39.573084+00:00",
-   "dateCreated": "2026-10-28T14:52:39.573084+00:00",
-   "dateModified": "2026-12-11 09:00:29.195449+00:00",
+   "datePublished": "2026-10-28 14:52:39.573084+00:00",
+   "dateCreated": "2026-10-28 14:52:39.573084+00:00",
+   "dateModified": "2026-11-04 17:58:41.475298+00:00",
    "contributor": [],
    "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs",
    "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value.",
-   "contentSize": 14074,
+   "contentSize": 24755,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Eco-solutions for urban environments regeneration: The economic value of green roofs.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb.",
@@ -128,48 +128,181 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/06e01440-25c9-480d-bce2-5c58f1f4364d"
+     "@id": "https://w3id.org/ro-id/enrichment/022a1f43-d6b0-44d1-a9ca-6efec030f6ae"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/438e025f-4381-45c2-b1b1-d5adacbc8fba"
+     "@id": "https://w3id.org/ro-id/enrichment/05467a15-7c1a-4014-a030-28bddee03b83"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/43a7a18e-c1f6-437e-bb28-bb311ec6ac4d"
+     "@id": "https://w3id.org/ro-id/enrichment/18fa0c44-3840-48e7-996b-39d1b6d403d1"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/65d79568-535d-4360-9c9d-afa0896db5f8"
+     "@id": "https://w3id.org/ro-id/enrichment/1f9fc216-f061-4a43-90be-c73604beb3a4"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/796cf507-4f74-4ac4-a27a-f434db15b99b"
+     "@id": "https://w3id.org/ro-id/enrichment/207d6126-e43d-4d50-9140-56f45b74ee92"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9b659162-fdfa-49cf-8686-e20ed7b4b61f"
+     "@id": "https://w3id.org/ro-id/enrichment/21c12830-9b83-4441-88c5-2d55bc04b5a7"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a0e7d09b-1794-4091-9033-90b45f133553"
+     "@id": "https://w3id.org/ro-id/enrichment/2254cf61-c6ed-40d0-b577-e8d5128b2c25"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/be7afc69-64c0-4a50-98e7-775a3e373428"
+     "@id": "https://w3id.org/ro-id/enrichment/233c9be6-568f-4ef6-b0f9-319408a2dcdc"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/be8fc6cb-d27e-4092-89f4-d3cf1b424d6c"
+     "@id": "https://w3id.org/ro-id/enrichment/2582e9dc-57b1-4b13-8600-e1b532d9a64f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d6afd4a9-df30-4e3b-bcaa-ce9465d713ca"
+     "@id": "https://w3id.org/ro-id/enrichment/258754c9-0c82-44ec-acf3-055b261083bf"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e7a27645-0c6a-4d4b-a402-76559e4f99d6"
+     "@id": "https://w3id.org/ro-id/enrichment/2742957b-e28e-4dd4-b523-8096ccee85fd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/29716ffa-ee35-46bd-9d39-946630b6d807"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2f7a4b44-fd86-43a9-a4e8-813b04d4f4f7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3177e338-efb1-4679-b1bb-399e5674e9ab"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3985e5e3-0b12-4fc6-8903-3e3d210aa551"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3acd8f79-12f6-4019-bb54-6d29461c330b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3c968f57-8cc8-4332-88b1-c3429ed5389c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4032f73e-bdbc-4c79-bd8d-29c1fa678c4d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4277c863-32a6-4fce-99a0-e7dc886ae71b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/45cec6d2-a400-4f14-a0aa-5ab4726be010"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/45e43b40-d035-4637-850a-90f3f139e8a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/49dc73d2-6d56-4476-acac-ff19d6c444b5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/515b0b21-0ebe-4566-9cee-c7f36fb16c47"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/57fed4d9-5995-41be-a99e-80dbd36301c2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5ab6f427-f04c-4b1c-ac32-3203e403b439"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5d3a1291-2951-4de2-bb4a-99e972bf9c88"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/611bfce4-b5f1-4235-9aaa-42045c78ac72"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/62cf5815-8d84-4f01-b995-4cf5945f35c5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/641d9ca1-21e5-4820-b700-8be57bde4a25"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/701b7d5c-10e6-452d-a41a-6664968a6d21"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/774b8bb6-742f-428a-9f13-8d0b1ede697a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7d6606c7-8a97-40a7-9d57-0ee1c452c2c9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/865db18d-33a0-4dd8-89b6-b36c555bd923"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/89148380-1eed-4b1b-a78c-1c0dd105364b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/894b436c-3719-42d8-8f58-b30254d085e4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8b096a9e-4e0d-4c1a-aa29-bbee13fcce15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/967a9431-42b1-4008-aee0-6f7d5c3856a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c3cabda-0615-481c-bdc6-5f12a643da78"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9cd24caa-3bbe-4778-b5cf-99c9124d0f80"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0f5f300-5901-49b0-9b70-e79638958c6a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5b79ac4-3f00-44ca-8548-084a8cc7db95"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5e9ca2c-e4e6-4881-81c1-70aaa58047de"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/acfa44cd-e928-42f9-9407-0ba91696c226"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b0087c10-2813-4b14-a14c-179e7c9bf10c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b26892e9-9e5e-4e7d-ad1c-97132f238477"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b5f4a00b-cbbc-43e1-96be-e11eccf937a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b7377c74-cb76-430f-8b10-85910d647e56"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ba9a3933-4fbd-4060-82c9-79ff6fc8db5a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bf47eeb2-14d1-4d5a-b5d8-6629b13c7098"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c4f561b0-87b8-48b5-8967-f3a0387898e3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d830b365-f2a2-4686-826c-343f797cf401"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dc37ddba-6273-42c2-9552-f56b83403672"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e0cddc3e-285b-4671-b13b-b6b14a54b73a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e346d3ad-7ffc-44c0-a014-27988a0321a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e793e92f-1239-4a1e-ba17-d0ad7680bd7f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e8e83f22-f903-442c-a968-608f6bd34316"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f06594e9-3e70-4a23-a887-03af0ab69621"
     }
    ]
   },
@@ -178,14 +311,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.1016/j.jclepro.2018.07.084",
@@ -202,26 +327,33 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:52:54.634364+00:00",
-   "dateCreated": "2026-10-28T14:52:54.634364+00:00",
-   "dateModified": "2026-10-28T14:52:54.634364+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/2b211e33-5972-4d87-b458-301aa046b519/download/",
+   "sdDatePublished": "2026-10-28 14:52:54.634364+00:00",
+   "dateCreated": "2026-10-28 14:52:54.634364+00:00",
+   "dateModified": "2026-10-28 14:53:11.566578+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.jclepro.2018.07.084",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value."
   },
   {
    "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s",
    "name": "Carlos Oliveira Cruz",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "Carlos Oliveira",
    "foaf:familyName": "Cruz"
   },
   {
    "@id": "https://id.crossref.org/contributor/ines-teotonio-je2jnmpide1s",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "InÃªs TeotÃ³nio",
    "foaf:givenName": "InÃªs",
    "foaf:familyName": "TeotÃ³nio"
@@ -229,7 +361,9 @@
   {
    "@id": "https://id.crossref.org/issn/0959-6526",
    "name": "Journal of Cleaner Production",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "bibo:issn": "0959-6526",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0959-6526",
    "http://prismstandard.org/namespaces/basic/2.1/issn": "0959-6526"
@@ -237,7 +371,9 @@
   {
    "@id": "https://id.crossref.org/contributor/cristina-matos-silva-je2jnmpide1s",
    "foaf:givenName": "Cristina Matos",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Cristina Matos Silva",
    "foaf:familyName": "Silva"
   },
@@ -260,10 +396,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:53:02.160940+00:00",
-   "dateCreated": "2026-10-28T14:53:02.160940+00:00",
-   "dateModified": "2026-10-28T14:53:02.160940+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/19262740-02eb-41ce-865e-f212e0035fce/download/"
+   "sdDatePublished": "2026-10-28 14:53:02.160940+00:00",
+   "dateCreated": "2026-10-28 14:53:02.160940+00:00",
+   "dateModified": "2026-10-28 14:53:03.731199+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
@@ -284,10 +423,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:53:04.288087+00:00",
-   "dateCreated": "2026-10-28T14:53:04.288087+00:00",
-   "dateModified": "2026-10-28T14:53:04.288087+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/ea6dad25-60e8-4afd-80db-37cb810a68ca/download/"
+   "sdDatePublished": "2026-10-28 14:53:04.288087+00:00",
+   "dateCreated": "2026-10-28 14:53:04.288087+00:00",
+   "dateModified": "2026-10-28 14:53:05.966953+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
@@ -308,10 +450,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:53:06.451994+00:00",
-   "dateCreated": "2026-10-28T14:53:06.451994+00:00",
-   "dateModified": "2026-10-28T14:53:06.451994+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/66581498-cf6d-4d58-b04d-cbd844bbd01c/download/"
+   "sdDatePublished": "2026-10-28 14:53:06.451994+00:00",
+   "dateCreated": "2026-10-28 14:53:06.451994+00:00",
+   "dateModified": "2026-10-28 14:53:08.104132+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
@@ -332,28 +477,22 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:53:08.623546+00:00",
-   "dateCreated": "2026-10-28T14:53:08.623546+00:00",
-   "dateModified": "2026-10-28T14:53:08.623546+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/13bc2808-b3e9-4ac0-9c26-6035311da7b9/download/"
+   "sdDatePublished": "2026-10-28 14:53:08.623546+00:00",
+   "dateCreated": "2026-10-28 14:53:08.623546+00:00",
+   "dateModified": "2026-10-28 14:53:09.680044+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/product/1",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/2"
-    }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/2"
    },
+   "@type": [
+    "https://schema.org/Product"
+   ],
    "https://schema.org/keywords": "benefit variation, cost-benefit analysis, green roofs cost, internal rate of return, maintenance cost, roofs benefit, roof system, service life, roof characteristic, roof slope, roofs cost, retard fire, conditions of installation, light green roof, roof type"
   },
   {
@@ -361,13 +500,17 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/363196"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Mediterranean Sea"
   },
   {
    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/1",
    "https://schema.org/name": "Portugal",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
    }
@@ -375,157 +518,608 @@
   {
    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/spatial/2",
    "https://schema.org/name": "Lisbon",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/be8fc6cb-d27e-4092-89f4-d3cf1b424d6c",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e102b988-637c-4fb7-886d-ebd3e33921af"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
+   "@id": "https://w3id.org/ro-id/enrichment/a5e9ca2c-e4e6-4881-81c1-70aaa58047de",
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "methodology",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.840707964601773"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/438e025f-4381-45c2-b1b1-d5adacbc8fba",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f1610e84-7ff9-466e-92cc-025186e9d262"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
+   "@id": "https://w3id.org/ro-id/enrichment/967a9431-42b1-4008-aee0-6f7d5c3856a0",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.225352112676057",
+   "name": "aesthetics"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/954fc54d-ffb0-42a4-9eb9-110ed90ac022",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/b787b9d2-9ad1-4860-ba91-301886caa3dc",
+   "name": "Not reported/ Unknown",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/06e01440-25c9-480d-bce2-5c58f1f4364d",
+   "@id": "https://w3id.org/ro-id/enrichment/30000538-9e8f-468b-bcb7-1b65e7c5a513",
+   "name": "Non specific",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/865db18d-33a0-4dd8-89b6-b36c555bd923",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.840707964601773",
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "name": "sound insulation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/258754c9-0c82-44ec-acf3-055b261083bf",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.831858407079647",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "economic gain",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/05467a15-7c1a-4014-a030-28bddee03b83",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.2",
+   "name": "net present value",
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.25553319919517"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cddf8c47-6315-41c9-b7b6-2f91dd7a5ebe",
+   "name": "Nature-based Solutions and Ecosystem-based Approach",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2254cf61-c6ed-40d0-b577-e8d5128b2c25",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/72f2fc3b-e95d-43d0-9c3b-aa0b2977acfb"
+    "@id": "https://w3id.org/ro-id/enrichment/674b17bf-86af-4c59-8555-96f91dd2dda0"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d6afd4a9-df30-4e3b-bcaa-ce9465d713ca",
+   "@id": "https://w3id.org/ro-id/enrichment/207d6126-e43d-4d50-9140-56f45b74ee92",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2a1c8b69-319b-476d-9e5e-c706bcc4afa4"
+    "@id": "https://w3id.org/ro-id/enrichment/67190a58-eb6d-4c32-80af-9c37c4e9fd4d"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/796cf507-4f74-4ac4-a27a-f434db15b99b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/45e43b40-d035-4637-850a-90f3f139e8a0",
+   "name": "Environment",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Environment"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bf47eeb2-14d1-4d5a-b5d8-6629b13c7098",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "sensitivity analysis",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.8350100603621735",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3177e338-efb1-4679-b1bb-399e5674e9ab",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4d4d257f-ecb9-4617-86c8-7c7c482bd7ab"
+    "@id": "https://w3id.org/ro-id/enrichment/30000538-9e8f-468b-bcb7-1b65e7c5a513"
    },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Climate Hazard"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fe8fb586-752a-482e-a94d-b4fb191c991d",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/f06594e9-3e70-4a23-a887-03af0ab69621",
+   "https://w3id.org/ro/terms/earth-science#score": "6.4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "cost",
+   "https://w3id.org/ro/terms/earth-science#normScore": "14.15929203539823"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a0e7d09b-1794-4091-9033-90b45f133553",
+   "@id": "https://w3id.org/ro-id/enrichment/7fbd16b3-7505-4585-874c-cb0294b5c439",
+   "name": "No policy or regulation",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3c968f57-8cc8-4332-88b1-c3429ed5389c",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/11a3c147-c13a-4d2a-9e62-9153b142aa63"
+    "@id": "https://w3id.org/ro-id/enrichment/cddf8c47-6315-41c9-b7b6-2f91dd7a5ebe"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Key Type Measures"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/be7afc69-64c0-4a50-98e7-775a3e373428",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding",
+   "@id": "https://w3id.org/ro-id/enrichment/5ab6f427-f04c-4b1c-ac32-3203e403b439",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Applied Economics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9cd24caa-3bbe-4778-b5cf-99c9124d0f80",
+   "name": "Urban and Regional Planning",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b0087c10-2813-4b14-a14c-179e7c9bf10c",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.389380530973453",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "replacement cost",
+   "https://w3id.org/ro/terms/earth-science#score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1f9fc216-f061-4a43-90be-c73604beb3a4",
+   "https://w3id.org/ro/terms/earth-science#score": "9.9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "24.75",
+   "name": "value of city"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b26892e9-9e5e-4e7d-ad1c-97132f238477",
+   "name": "User Needs (RAST)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/954fc54d-ffb0-42a4-9eb9-110ed90ac022"
+    "@id": "https://w3id.org/ro-id/enrichment/367c398c-55bb-4d87-865b-2392cd25fd20"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/65d79568-535d-4360-9c9d-afa0896db5f8",
-   "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/fb0645a8-364c-42d0-9666-3252359a23bb"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f1610e84-7ff9-466e-92cc-025186e9d262",
+   "@id": "https://w3id.org/ro-id/enrichment/adaf06c1-f9ba-4b66-9231-d75e00a77bb9",
    "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9b659162-fdfa-49cf-8686-e20ed7b4b61f",
+   "@id": "https://w3id.org/ro-id/enrichment/2f7a4b44-fd86-43a9-a4e8-813b04d4f4f7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.325955734406439",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "Lisbon",
+   "https://w3id.org/ro/terms/earth-science#score": "4.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/515b0b21-0ebe-4566-9cee-c7f36fb16c47",
+   "name": "Economics and cost analysis",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e0cddc3e-285b-4671-b13b-b6b14a54b73a",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.847082494969819",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "financial gain",
+   "https://w3id.org/ro/terms/earth-science#score": "7.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/774b8bb6-742f-428a-9f13-8d0b1ede697a",
+   "name": "Economy, business and finance",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Economy, business and finance"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d830b365-f2a2-4686-826c-343f797cf401",
+   "name": "Methodology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/fe8fb586-752a-482e-a94d-b4fb191c991d"
+    "@id": "https://w3id.org/ro-id/enrichment/adaf06c1-f9ba-4b66-9231-d75e00a77bb9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/022a1f43-d6b0-44d1-a9ca-6efec030f6ae",
+   "https://w3id.org/ro/terms/earth-science#score": "14.6",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "75.25773195876289",
+   "name": "the economy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/49dc73d2-6d56-4476-acac-ff19d6c444b5",
+   "name": "replacement cost",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.44466800804829",
+   "https://w3id.org/ro/terms/earth-science#score": "7.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b5f4a00b-cbbc-43e1-96be-e11eccf937a7",
+   "name": "private benefit",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.9235412474849096",
+   "https://w3id.org/ro/terms/earth-science#score": "3.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4032f73e-bdbc-4c79-bd8d-29c1fa678c4d",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3acd8f79-12f6-4019-bb54-6d29461c330b",
+   "name": "cost-benefit analysis",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "26.25",
+   "https://w3id.org/ro/terms/earth-science#score": "10.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5d3a1291-2951-4de2-bb4a-99e972bf9c88",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7fbd16b3-7505-4585-874c-cb0294b5c439"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/21c12830-9b83-4441-88c5-2d55bc04b5a7",
+   "name": "sound insulation",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.438631790744467",
+   "https://w3id.org/ro/terms/earth-science#score": "6.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a5b79ac4-3f00-44ca-8548-084a8cc7db95",
+   "https://w3id.org/ro/terms/earth-science#score": "6.1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.25",
+   "name": "economic value of green"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/31375671-4291-4a13-9a40-6feb52e91bd3",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.639839034205232",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.6",
+   "name": "consumption"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e793e92f-1239-4a1e-ba17-d0ad7680bd7f",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.5392354124748495",
+   "https://w3id.org/ro/terms/earth-science#score": "6.5",
+   "name": "system"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/701b7d5c-10e6-452d-a41a-6664968a6d21",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c54285d5-6821-40ae-b8a4-dbfac94748bb"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2a1c8b69-319b-476d-9e5e-c706bcc4afa4",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/ba9a3933-4fbd-4060-82c9-79ff6fc8db5a",
+   "name": "The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.71502590673575",
+   "https://w3id.org/ro/terms/earth-science#score": "13.4"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c1ec6ea3-3920-415b-9171-f8a40ecddc50",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/2582e9dc-57b1-4b13-8600-e1b532d9a64f",
+   "https://w3id.org/ro/terms/earth-science#path": "Politics/Government policy/Interior policy/Pension and welfare policy",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Pension and welfare policy"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/11a3c147-c13a-4d2a-9e62-9153b142aa63",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/3985e5e3-0b12-4fc6-8903-3e3d210aa551",
+   "name": "feasibility",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.024144869215292"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/43a7a18e-c1f6-437e-bb28-bb311ec6ac4d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope",
+   "@id": "https://w3id.org/ro-id/enrichment/367c398c-55bb-4d87-865b-2392cd25fd20",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Identification of adaptation options"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/611bfce4-b5f1-4235-9aaa-42045c78ac72",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/45cec6d2-a400-4f14-a0aa-5ab4726be010",
+   "name": "Social and information sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/89148380-1eed-4b1b-a78c-1c0dd105364b",
+   "name": "Environment pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8b096a9e-4e0d-4c1a-aa29-bbee13fcce15",
+   "name": "Economics",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/57fed4d9-5995-41be-a99e-80dbd36301c2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "value",
+   "https://w3id.org/ro/terms/earth-science#score": "13.9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.98390342052314"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c3cabda-0615-481c-bdc6-5f12a643da78",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c1ec6ea3-3920-415b-9171-f8a40ecddc50"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e102b988-637c-4fb7-886d-ebd3e33921af",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1e8c9589-f3d4-4fdb-a474-a1eca659f0e0",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fb0645a8-364c-42d0-9666-3252359a23bb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/72f2fc3b-e95d-43d0-9c3b-aa0b2977acfb",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4d4d257f-ecb9-4617-86c8-7c7c482bd7ab",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e7a27645-0c6a-4d4b-a402-76559e4f99d6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1e8c9589-f3d4-4fdb-a474-a1eca659f0e0"
+    "@id": "https://w3id.org/ro-id/enrichment/9a35539a-3574-464d-bc06-6736432dabea"
    },
    "name": "IPCC"
   },
   {
+   "@id": "https://w3id.org/ro-id/enrichment/f6d19deb-e653-4e21-ac05-5b86769710fc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2742957b-e28e-4dd4-b523-8096ccee85fd",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "net present value",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.265486725663719",
+   "https://w3id.org/ro/terms/earth-science#score": "6.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/62cf5815-8d84-4f01-b995-4cf5945f35c5",
+   "name": "value",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "23.67256637168142",
+   "https://w3id.org/ro/terms/earth-science#score": "10.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/acfa44cd-e928-42f9-9407-0ba91696c226",
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   },
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4277c863-32a6-4fce-99a0-e7dc886ae71b",
+   "https://w3id.org/ro/terms/earth-science#normScore": "24.742268041237114",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "name": "finance"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dc37ddba-6273-42c2-9552-f56b83403672",
+   "name": "recreational value",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "21.0",
+   "https://w3id.org/ro/terms/earth-science#score": "8.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/641d9ca1-21e5-4820-b700-8be57bde4a25",
+   "https://w3id.org/ro/terms/earth-science#score": "5.1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.130784708249497",
+   "name": "evaluation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/233c9be6-568f-4ef6-b0f9-319408a2dcdc",
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Environmental pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Environmental pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b7377c74-cb76-430f-8b10-85910d647e56",
+   "name": "Environmental Science and Management",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/29716ffa-ee35-46bd-9d39-946630b6d807",
+   "https://w3id.org/ro/terms/earth-science#normScore": "32.12435233160622",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "12.4",
+   "name": "Yet, their development is still limited by the absence of a full understanding of their economic value."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7d6606c7-8a97-40a7-9d57-0ee1c452c2c9",
+   "name": "cost",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.551307847082496",
+   "https://w3id.org/ro/terms/earth-science#score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/674b17bf-86af-4c59-8555-96f91dd2dda0",
+   "name": "Academia/ Research Institutions",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a0f5f300-5901-49b0-9b70-e79638958c6a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b787b9d2-9ad1-4860-ba91-301886caa3dc"
+   },
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8e83f22-f903-442c-a968-608f6bd34316",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "roof",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.8350100603621735",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4f561b0-87b8-48b5-8967-f3a0387898e3",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.749999999999998",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "all-inclusive methodology",
+   "https://w3id.org/ro/terms/earth-science#score": "5.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c54285d5-6821-40ae-b8a4-dbfac94748bb",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Urban"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/67190a58-eb6d-4c32-80af-9c37c4e9fd4d",
+   "name": "Urban sustainability",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a35539a-3574-464d-bc06-6736432dabea",
+   "name": "Structural/physical: Ecosystem-based",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e346d3ad-7ffc-44c0-a014-27988a0321a0",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Built Environment and Design"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/18fa0c44-3840-48e7-996b-39d1b6d403d1",
+   "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "12.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "33.16062176165803"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/894b436c-3719-42d8-8f58-b30254d085e4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/f6d19deb-e653-4e21-ac05-5b86769710fc"
+   },
+   "name": "Geographical Scope"
+  },
+  {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Esteban Gonzalez"
   }
  ]

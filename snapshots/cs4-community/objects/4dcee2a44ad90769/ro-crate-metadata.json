@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,130 +51,231 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/folders/027db685-3e5e-48df-94c7-fe1c8490d991",
-     "@type": "Dataset"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:57:59.724497+00:00",
-   "dateCreated": "2026-06-17T19:57:59.724497+00:00",
-   "dateModified": "2026-12-11 09:00:09.533788+00:00",
-   "contributor": [],
-   "name": "A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices",
-   "description": "Climate indices are developed to determine climate impacts on different socioeconomic sectors, providing a comprehensive communication of complex information arising from climate change assessments. These may be used by decision-makers to properly and timely implement climate change adaptation measures in different sectors of human activity, such as agriculture and crop selection, forest, and coastal management, among others. Here, we present a comprehensive analysis of climate indices estimated for Portugal, known to be in a climate change hotspot. A multi-variable 13-member ensemble of EURO-CORDEX Regional Climate Model simulations is used to assess future climate change projections of climate indices, exploring three future scenarios until 2100, and considering three different emission scenarios, namely the RCP2.6, RCP4.5 and RCP8.5. Aligned with warming and drying projected conditions, an increase in the number of summer days to very hot days is expected to become more frequent and intense, with more impact over interior regions. Tropical nights are projected to become more common, affecting the thermal comfort conditions and threatening future human health. Although the future projections show an overall reduction in the number of wet days, the amount of precipitation during short-time wet periods will increase leading to an intensification of moderate/heavy rainfall. These results corroborate that Portugal is in a climate change hotspot, calling for efficient policymaking by the relevant authorities. Indeed, such projections call for an urgent planning and development of adaptation measures to safeguard critical sectors of the Portuguese society, such as agriculture, forests, coastal management, among others.",
-   "contentSize": 11938,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/63565a3d-a1c3-4131-bcb7-77a5ff429a87/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/63565a3d-a1c3-4131-bcb7-77a5ff429a87/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:57:59.724497+00:00",
+   "dateModified": "2026-06-20 08:59:44.329049+00:00",
+   "datePublished": "2026-06-17 19:57:59.724497+00:00",
+   "description": "Climate indices are developed to determine climate impacts on different socioeconomic sectors, providing a comprehensive communication of complex information arising from climate change assessments. These may be used by decision-makers to properly and timely implement climate change adaptation measures in different sectors of human activity, such as agriculture and crop selection, forest, and coastal management, among others. Here, we present a comprehensive analysis of climate indices estimated for Portugal, known to be in a climate change hotspot. A multi-variable 13-member ensemble of EURO-CORDEX Regional Climate Model simulations is used to assess future climate change projections of climate indices, exploring three future scenarios until 2100, and considering three different emission scenarios, namely the RCP2.6, RCP4.5 and RCP8.5. Aligned with warming and drying projected conditions, an increase in the number of summer days to very hot days is expected to become more frequent and intense, with more impact over interior regions. Tropical nights are projected to become more common, affecting the thermal comfort conditions and threatening future human health. Although the future projections show an overall reduction in the number of wet days, the amount of precipitation during short-time wet periods will increase leading to an intensification of moderate/heavy rainfall. These results corroborate that Portugal is in a climate change hotspot, calling for efficient policymaking by the relevant authorities. Indeed, such projections call for an urgent planning and development of adaptation measures to safeguard critical sectors of the Portuguese society, such as agriculture, forests, coastal management, among others.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": {
+    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/folders/027db685-3e5e-48df-94c7-fe1c8490d991"
+   },
+   "identifier": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/enrichment/026bd368-ffe3-479a-beaa-1ddb8ef8422d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/04d515ef-dcf4-4c13-86c7-a5b747a86d5b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/10c91fa5-4a15-4b4a-8df5-5e4077894dac"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/15a60081-4538-44d6-9e84-312c40a14cb6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/15c5cd2c-9116-452a-baa3-ace99eae670e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/161d2163-bbdc-4c8a-a936-a42ccabe6ee4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/174e3284-c926-436f-8e0e-32bcec50e01e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1caa0866-931e-4cbf-b900-207908601dc0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2983cd31-eefe-427a-b9ce-de6f833a9b31"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2b253336-051b-43b5-8d2f-4d0401dfbc5d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2d019b46-658e-41d2-9a5a-4e2573765f41"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2fc08ee4-fae1-4099-b0bb-6415cf029546"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3130c6c8-746f-4c65-b10b-ef69cb25c281"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3939371e-cd06-43cb-bf4c-68739d1f806f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3f0e0863-b0e6-46be-b0e0-4d90a07a77e7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/436da017-ba4d-4c7a-bbfb-491b940d63aa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/446c69a1-28ef-48d4-85ab-5d522134f835"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/455f049c-7baa-44ae-b4d5-ecfc13ea3f9e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4665a1d9-a61e-4287-b22e-ca54d5767022"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/46aceb42-7217-4c3c-96e4-3a4faf7d7bcc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4713deff-b8d0-4f51-9163-39d2f4170b7c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/62e90e78-207d-4a1e-ba27-49a2edfc261c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/74c11fba-ac8b-45b6-bac9-8cd8c92693a1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7802b3cf-f387-472a-9895-e2e94811f2d4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7fdcdf3d-e9aa-4da5-92e5-7e8710291b9b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/848b32f1-18e8-41c0-a9b2-e5fbdf9271a2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/85326bb5-ad83-4939-8d79-31cb03f4ee7f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8b47e078-1b89-496a-a896-1c185e5ca9c7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8d2b61c5-b68a-4e99-98d3-9ec9a1e014d8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/932679bf-f7b0-4eda-b833-37f600e44576"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/93cfaf4e-e14e-4030-a563-9fa6b89b95b5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97fda417-8d17-4f97-9d89-0e6e7c96efbc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9a8c7b6b-9949-40f5-89f1-b883a3c55d4b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9aa02763-5491-4354-8c30-2a07aa5d8477"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9bd0950d-b6fe-4a24-9ca5-6b5546ab8670"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c7a6528-b858-4d69-9c23-d5eb555c4365"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5ed883d-f269-4735-a62e-95de7410336b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b0109d74-c3d6-4bc6-8d9a-84a297517e95"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b5184329-5c0c-4f97-a470-31ec4f46917d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b712a53b-d10a-4a1d-9eef-a6aeb7193805"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b919b8ac-038a-47ad-9ad6-b82e7609ba2e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c1b5d23e-2563-4526-b017-56e058986035"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c3bc44c1-1194-4f94-a54c-6495129d7f14"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cb40d1a4-260e-4b1f-bffd-d5b83c4d43fa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cbd93be7-8fda-4f35-b0f5-a7f57d237e6f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ccbf92ee-044c-4432-9e40-13fcfd8c62c1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d98ecea2-727c-4375-b7b5-5abe6a1373dc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dcae588f-d49e-46c7-a89a-63a510b3d7cf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e1fd733c-601e-4b62-9fbf-ef26cdca844f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e883eb8f-96d7-46bb-be5a-bd0c81c183f1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eb3ec2ae-934a-493a-bbe8-29172bba1dea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eff88606-fcb4-446c-852f-82b067ff8036"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f47947a9-adbc-4e65-ba6c-c374cc8fbbea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f484dd3e-c1b3-4f56-922c-ceda52698590"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f5a2b134-7599-462b-b2ec-f62310499d6c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f7bdf875-f351-4417-96fb-96704dfaee9b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f96250a0-50e8-4401-a5df-334a195afef0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f3ae20e1-2cd7-46d8-87c7-30f262940c20"
     }
    ],
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
-   },
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/product/1"
    },
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/1a7bf018-be33-4282-b2b5-eca8fbc45332"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/2c0e5805-1e0a-423f-887f-f69cdc97ff98"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/2dd231ec-c3d5-4d1f-ad47-a7bb514f4161"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/52233963-0d95-46f2-afc2-ad112e963dd5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/7694b2f1-9c8e-4291-ac07-08cb2dabce44"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/82b0f091-7fe2-4ede-bdb5-14dbebee7e5d"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/84c1ccfd-ecee-4910-8d31-484d03916d87"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/a8ea304c-d301-45e9-a9d7-52943371d5e9"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/b22758ee-aa2d-40cd-807e-143d29dc6c22"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/d768eeac-80de-4be6-8268-369c7de1a071"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/fa0521e1-c1d1-4284-be60-2c276dceccf0"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/folders/027db685-3e5e-48df-94c7-fe1c8490d991",
@@ -184,6 +287,8 @@
   },
   {
    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "climate indices, stand climate change ramification, scale climate ensemble, climate change assessment, climate services journal homepage, climate change information, climate modelling, climate change hotspot, IPCC report, Regional Climate Models, analysis methodology, hereafter Portugal, warming tend, mainland Portugal, climate information, climate extreme, mulated precipitation, precipitation indices, precipitation from the EURO-CORDEX simulation, climate change signal, temperature index, climate index, dataset Iberia01, emission scenario, pattern of precipitation, precipitation climate extreme, wind speed index, climate change signal of climate, minimum temperature, temperature indices, regions Alentejo, pessimistic RCP8.5 scenario, duration index, anomaly variability, coastal regions of Portugal",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/7"
@@ -212,27 +317,14 @@
     {
      "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/3"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "climate indices, stand climate change ramification, scale climate ensemble, climate change assessment, climate services journal homepage, climate change information, climate modelling, climate change hotspot, IPCC report, Regional Climate Models, analysis methodology, hereafter Portugal, warming tend, mainland Portugal, climate information, climate extreme, mulated precipitation, precipitation indices, precipitation from the EURO-CORDEX simulation, climate change signal, temperature index, climate index, dataset Iberia01, emission scenario, pattern of precipitation, precipitation climate extreme, wind speed index, climate change signal of climate, minimum temperature, temperature indices, regions Alentejo, pessimistic RCP8.5 scenario, duration index, anomaly variability, coastal regions of Portugal",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   }
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/9",
-   "https://schema.org/name": "Moss",
+   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/1",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "United Kingdom",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6453384"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/8",
-   "https://schema.org/name": "Europe",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6255148"
+    "@id": "https://www.geonames.org/2635167"
    }
   },
   {
@@ -244,200 +336,522 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/7",
-   "https://schema.org/name": "Mediterranean Sea",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
-   }
-  },
-  {
    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/3",
-   "https://schema.org/name": "Portugal",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/5",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3467747"
-   },
-   "https://schema.org/name": "Campo Grande"
-  },
-  {
    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lisbon",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Lisbon"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/1",
-   "https://schema.org/name": "United Kingdom",
+   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/5",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Campo Grande",
    "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2635167"
+    "@id": "https://www.geonames.org/3467747"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Lima",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3936456"
-   },
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/7",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Lima"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c7146a58-e339-4869-ba17-2336fdc1b3c4",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2c0e5805-1e0a-423f-887f-f69cdc97ff98",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/baee7868-c1c0-4445-95ac-a6ec8295bd07"
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/82b0f091-7fe2-4ede-bdb5-14dbebee7e5d",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7a93f356-acaa-4ce5-9746-d4a044a8f5bb"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/52233963-0d95-46f2-afc2-ad112e963dd5",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/21d77b08-f44c-4f7b-84ae-13c599114fcd"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9457dc1c-6706-476a-8c40-fd2c3fe6264b",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/21d77b08-f44c-4f7b-84ae-13c599114fcd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f913677d-26c9-4a2a-84b2-106580e96ccb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d768eeac-80de-4be6-8268-369c7de1a071",
-   "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c7146a58-e339-4869-ba17-2336fdc1b3c4"
+   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/8",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7279fb14-cde6-42c8-b8b4-6795dcb19105",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2dd231ec-c3d5-4d1f-ad47-a7bb514f4161",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/db4d90b7-8a26-4ef7-b888-294a3a605cf7"
+   "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/spatial/9",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Moss",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6453384"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/baee7868-c1c0-4445-95ac-a6ec8295bd07",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/49f2c18b-325e-44e9-a3c1-15e104f04c0b",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/db4d90b7-8a26-4ef7-b888-294a3a605cf7",
+   "@id": "https://w3id.org/ro-id/enrichment/012254c5-3c20-42bd-92c8-5d694afe2019",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Climate change impacts, risks and adaptation"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3a748fb8-99d7-4f75-8e09-cbd8bc9b002e",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/026bd368-ffe3-479a-beaa-1ddb8ef8422d",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1a7bf018-be33-4282-b2b5-eca8fbc45332",
+   "@id": "https://w3id.org/ro-id/enrichment/04d515ef-dcf4-4c13-86c7-a5b747a86d5b",
+   "@type": "FieldOfResearch",
+   "name": "Agricultural and Veterinary Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/10c91fa5-4a15-4b4a-8df5-5e4077894dac",
+   "@type": "Phrase",
+   "name": "climate impact",
+   "normScore": "10.126582278481013",
+   "score": "3.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/15a60081-4538-44d6-9e84-312c40a14cb6",
+   "@type": "Sentence",
+   "name": "A multi-variable 13-member ensemble of EURO-CORDEX Regional Climate Model simulations is used to assess future climate change projections of climate indices, exploring three future scenarios until 2100, and considering three different emission scenarios, namely the RCP2.6, RCP4.5 and RCP8.5.",
+   "normScore": "18.238021638330757",
+   "score": "11.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/15c5cd2c-9116-452a-baa3-ace99eae670e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9457dc1c-6706-476a-8c40-fd2c3fe6264b"
+    "@id": "https://w3id.org/ro-id/enrichment/a8120c8f-d5d2-47a3-b4e2-b1f020d7e9b8"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/84c1ccfd-ecee-4910-8d31-484d03916d87",
-   "name": "Methodology",
+   "@id": "https://w3id.org/ro-id/enrichment/161d2163-bbdc-4c8a-a936-a42ccabe6ee4",
+   "@type": "Lemma",
+   "name": "decision-maker",
+   "normScore": "12.318840579710145",
+   "score": "5.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/174e3284-c926-436f-8e0e-32bcec50e01e",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/49f2c18b-325e-44e9-a3c1-15e104f04c0b"
+    "@id": "https://w3id.org/ro-id/enrichment/d2ea46b9-a6c4-4bf5-8065-397a7485a28d"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c62d67e1-b9d5-425d-9341-ad60bf40df5a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/1caa0866-931e-4cbf-b900-207908601dc0",
+   "@type": "Phrase",
+   "name": "implement climate change adaptation measure",
+   "normScore": "17.405063291139243",
+   "score": "5.5"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7694b2f1-9c8e-4291-ac07-08cb2dabce44",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c62d67e1-b9d5-425d-9341-ad60bf40df5a"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/2983cd31-eefe-427a-b9ce-de6f833a9b31",
+   "@type": "IPTC",
+   "name": "Forests",
+   "path": "Environment/Natural resources/Land resources/Forests"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a8ea304c-d301-45e9-a9d7-52943371d5e9",
+   "@id": "https://w3id.org/ro-id/enrichment/2b253336-051b-43b5-8d2f-4d0401dfbc5d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3a748fb8-99d7-4f75-8e09-cbd8bc9b002e"
+    "@id": "https://w3id.org/ro-id/enrichment/f87b6084-7651-4843-b997-f448f4918735"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fa0521e1-c1d1-4284-be60-2c276dceccf0",
+   "@id": "https://w3id.org/ro-id/enrichment/2d019b46-658e-41d2-9a5a-4e2573765f41",
+   "@type": "Concept",
+   "name": "hotspot",
+   "normScore": "5.176211453744493",
+   "score": "4.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2fc08ee4-fae1-4099-b0bb-6415cf029546",
+   "@type": "Concept",
+   "name": "administrator",
+   "normScore": "7.1585903083700435",
+   "score": "6.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3130c6c8-746f-4c65-b10b-ef69cb25c281",
+   "@type": "Phrase",
+   "name": "climate change assessment",
+   "normScore": "32.594936708860764",
+   "score": "10.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/375edc60-10e1-4474-8edc-e155e5ea7bb6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3939371e-cd06-43cb-bf4c-68739d1f806f",
+   "@type": "Sentence",
+   "name": "A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices Climate indices are developed to determine climate impacts on different socioeconomic sectors, providing a comprehensive communication of complex information arising from climate change assessments.",
+   "normScore": "47.2952086553323",
+   "score": "30.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3f0e0863-b0e6-46be-b0e0-4d90a07a77e7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/bc2e3974-dd2b-4b92-83fd-8cfcdace3e79"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/436da017-ba4d-4c7a-bbfb-491b940d63aa",
+   "@type": "Place",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/446c69a1-28ef-48d4-85ab-5d522134f835",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/455f049c-7baa-44ae-b4d5-ecfc13ea3f9e",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4665a1d9-a61e-4287-b22e-ca54d5767022",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/53947926-72ca-4322-8eeb-f4fb31ec937f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/46aceb42-7217-4c3c-96e4-3a4faf7d7bcc",
+   "@type": "Concept",
+   "name": "climate",
+   "normScore": "16.18942731277533",
+   "score": "14.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4713deff-b8d0-4f51-9163-39d2f4170b7c",
+   "@type": "FieldOfResearch",
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/53947926-72ca-4322-8eeb-f4fb31ec937f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Modeling/ Simulation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/62e90e78-207d-4a1e-ba27-49a2edfc261c",
+   "@type": "FieldOfResearch",
+   "name": "Agriculture, Land and Farm Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/74c11fba-ac8b-45b6-bac9-8cd8c92693a1",
+   "@type": "TimeReference",
+   "name": "until 2100"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7802b3cf-f387-472a-9895-e2e94811f2d4",
+   "@type": "Phrase",
+   "name": "climate indices",
+   "normScore": "21.20253164556962",
+   "score": "6.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7fdcdf3d-e9aa-4da5-92e5-7e8710291b9b",
+   "@type": "TimeReference",
+   "name": "in the number of summer days"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/848b32f1-18e8-41c0-a9b2-e5fbdf9271a2",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Funding",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7279fb14-cde6-42c8-b8b4-6795dcb19105"
+    "@id": "https://w3id.org/ro-id/enrichment/dfecad99-a687-46cc-8ce1-e945695c5a80"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/b22758ee-aa2d-40cd-807e-143d29dc6c22",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f913677d-26c9-4a2a-84b2-106580e96ccb"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale"
+   "@id": "https://w3id.org/ro-id/enrichment/85326bb5-ad83-4939-8d79-31cb03f4ee7f",
+   "@type": "Concept",
+   "name": "sector",
+   "normScore": "7.37885462555066",
+   "score": "6.7"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7a93f356-acaa-4ce5-9746-d4a044a8f5bb",
+   "@id": "https://w3id.org/ro-id/enrichment/8b47e078-1b89-496a-a896-1c185e5ca9c7",
+   "@type": "Lemma",
+   "name": "climate",
+   "normScore": "13.768115942028986",
+   "score": "5.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8d2b61c5-b68a-4e99-98d3-9ec9a1e014d8",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/d273d348-8b4d-4f6a-8894-1c058bcff157"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/932679bf-f7b0-4eda-b833-37f600e44576",
+   "@type": "Lemma",
+   "name": "sector",
+   "normScore": "12.801932367149758",
+   "score": "5.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/93cfaf4e-e14e-4030-a563-9fa6b89b95b5",
+   "@type": "IPTC",
+   "name": "Music",
+   "path": "Arts, culture and entertainment/Arts and entertainment/Music"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97fda417-8d17-4f97-9d89-0e6e7c96efbc",
+   "@type": "Concept",
+   "name": "forest",
+   "normScore": "5.176211453744493",
+   "score": "4.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9a8c7b6b-9949-40f5-89f1-b883a3c55d4b",
+   "@type": "FieldOfResearch",
+   "name": "Physical Geography and Environmental Geoscience"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9aa02763-5491-4354-8c30-2a07aa5d8477",
+   "@type": "Concept",
+   "name": "climate change",
+   "normScore": "12.00440528634361",
+   "score": "10.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9bd0950d-b6fe-4a24-9ca5-6b5546ab8670",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c7a6528-b858-4d69-9c23-d5eb555c4365",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a5ed883d-f269-4735-a62e-95de7410336b",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "100.0",
+   "score": "12.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a8120c8f-d5d2-47a3-b4e2-b1f020d7e9b8",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge and Behavioural Change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b0109d74-c3d6-4bc6-8d9a-84a297517e95",
+   "@type": "Concept",
+   "name": "climate prediction",
+   "normScore": "4.955947136563876",
+   "score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b5184329-5c0c-4f97-a470-31ec4f46917d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/012254c5-3c20-42bd-92c8-5d694afe2019"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b712a53b-d10a-4a1d-9eef-a6aeb7193805",
+   "@type": "Lemma",
+   "name": "climate change",
+   "normScore": "20.531400966183575",
+   "score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b8a2954f-32d1-4d96-b3f1-5b142c51af7d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Government/ Public Sector"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b919b8ac-038a-47ad-9ad6-b82e7609ba2e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/375edc60-10e1-4474-8edc-e155e5ea7bb6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bc2e3974-dd2b-4b92-83fd-8cfcdace3e79",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Institutional: Government policies and programs"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c1b5d23e-2563-4526-b017-56e058986035",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/fe575ce1-3cc7-4797-bb54-5255626fa5ef"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c3bc44c1-1194-4f94-a54c-6495129d7f14",
+   "@type": "Lemma",
+   "name": "Portugal",
+   "normScore": "13.526570048309178",
+   "score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cb40d1a4-260e-4b1f-bffd-d5b83c4d43fa",
+   "@type": "IPTC",
+   "name": "Climate change",
+   "path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cbd93be7-8fda-4f35-b0f5-a7f57d237e6f",
+   "@type": "Concept",
+   "name": "management",
+   "normScore": "6.938325991189426",
+   "score": "6.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ccbf92ee-044c-4432-9e40-13fcfd8c62c1",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d273d348-8b4d-4f6a-8894-1c058bcff157",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d2ea46b9-a6c4-4bf5-8065-397a7485a28d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "National policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d98ecea2-727c-4375-b7b5-5abe6a1373dc",
+   "@type": "Concept",
+   "name": "impact",
+   "normScore": "8.70044052863436",
+   "score": "7.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dcae588f-d49e-46c7-a89a-63a510b3d7cf",
+   "@type": "Phrase",
+   "name": "emission scenario",
+   "normScore": "18.67088607594937",
+   "score": "5.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dfecad99-a687-46cc-8ce1-e945695c5a80",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academic/ Institutional"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e1fd733c-601e-4b62-9fbf-ef26cdca844f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b8a2954f-32d1-4d96-b3f1-5b142c51af7d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e883eb8f-96d7-46bb-be5a-bd0c81c183f1",
+   "@type": "Lemma",
+   "name": "agriculture",
+   "normScore": "12.077294685990339",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eb3ec2ae-934a-493a-bbe8-29172bba1dea",
+   "@type": "Sentence",
+   "name": "These may be used by decision-makers to properly and timely implement climate change adaptation measures in different sectors of human activity, such as agriculture and crop selection, forest, and coastal management, among others.",
+   "normScore": "34.46676970633694",
+   "score": "22.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eff88606-fcb4-446c-852f-82b067ff8036",
+   "@type": "Lemma",
+   "name": "impact",
+   "normScore": "14.97584541062802",
+   "score": "6.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f3ae20e1-2cd7-46d8-87c7-30f262940c20",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f47947a9-adbc-4e65-ba6c-c374cc8fbbea",
+   "@type": "IPTC",
+   "name": "Periodical",
+   "path": "Arts, culture and entertainment/Mass media/Periodical"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f484dd3e-c1b3-4f56-922c-ceda52698590",
+   "@type": "Concept",
+   "name": "Portugal",
+   "normScore": "7.709251101321585",
+   "score": "7.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f5a2b134-7599-462b-b2ec-f62310499d6c",
+   "@type": "Concept",
+   "name": "farming",
+   "normScore": "7.0484581497797345",
+   "score": "6.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f7bdf875-f351-4417-96fb-96704dfaee9b",
+   "@type": "Concept",
+   "name": "scenario",
+   "normScore": "6.05726872246696",
+   "score": "5.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f87b6084-7651-4843-b997-f448f4918735",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Data on climate-relate hazards"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f96250a0-50e8-4401-a5df-334a195afef0",
+   "@type": "Concept",
+   "name": "ensemble",
+   "normScore": "5.506607929515418",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fe575ce1-3cc7-4797-bb54-5255626fa5ef",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Portugal"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "name": "Esteban Gonzalez",
-   "@type": "http://xmlns.com/foaf/0.1/Agent"
+   "@type": "foaf:Agent",
+   "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

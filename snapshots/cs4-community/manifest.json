@@ -1,9 +1,9 @@
 {
  "schema": "fdo-knowledge-dashboard/snapshot-manifest/1",
- "taken": "2026-12-11T15:09:23+00:00",
+ "taken": "2026-12-12T11:47:32+00:00",
  "crate_url": "https://api.rohub.org/api/ros/{uuid}/crate/download/",
  "promoted": true,
- "generation": "cd06c46a4cb414e7",
+ "generation": "9a9fbe050a09946d",
  "policy": {
   "accept_partial": false,
   "attempts": 3,
@@ -19,9 +19,9 @@
    "fetched_from": "https://api.rohub.org/api/ros/2cace03a-fa6d-450a-9192-dd17fe85a941/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 45270,
-   "sha256": "b82c69f8bda26fb5af1f7fc47f273609e652ac8de7365474487429cfb53a9344",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 35960,
+   "sha256": "170c68e993b7fa0f70e7533e1e00544c5ca40070bc2e3135b2d4118fb043cab3",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "b737a23592baef03",
    "changed": true
   },
@@ -31,11 +31,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/37d74c43-c75a-4aab-a134-64bf4fe9a360/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24788,
-   "sha256": "1271db1499626ce53dbb430afc70b5f8495a89264cd86cdaae04e4b84d9f5ea6",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 40590,
+   "sha256": "c60410bfce4b6de5d40fcdfefc5a7893a30d10c94905a0ff4cac388fa1f2b55c",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "937930edc0a2fb9e",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e",
@@ -43,11 +43,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/80c55b6d-8950-47ac-b384-426f94123f2e/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25738,
-   "sha256": "2cdcb95fa6be3b7f48c59ff45a54a6259e682e01b4ecd61bdfb3077f42db6c3d",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 44253,
+   "sha256": "0a162943da3924ad341c351c87b763185c5ad5a6efd2a23c8a1334297125ff6f",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "732d9478548109fa",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95",
@@ -55,11 +55,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/013bcf0c-4e5c-4938-9715-4aeeb72d3f95/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25889,
-   "sha256": "9f1a37d41a4e6cbf0ad50daa2389d19df703679fb1cbf2d864337bbcb97e02b2",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42283,
+   "sha256": "e6467fdf4855c77e2765d15a3f6e3c1912ad41b474d21383e633698de8c7fd71",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "f68591ce3c1f0f5c",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f",
@@ -67,11 +67,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/b53518d0-4f23-4ec5-acc3-786eab53b32f/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23694,
-   "sha256": "278a2d99bc7dd6b04aebfad950c59e1d4a0a2ae642a0d3bb32d3f3b8a581948d",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42653,
+   "sha256": "b0b39f50f6f28b34c82fbeb5b234a615223ecad75b1e1dc936db99e2f83f2ec7",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "2bface27c4c1bcfd",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25",
@@ -79,11 +79,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 21502,
-   "sha256": "2194d4990679619ab947cbb00a4c44d7df3ad74c90130ed5ce800387eaac6dce",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 40130,
+   "sha256": "6b36bcbbe4ea5e8980335a63b29e90e497c1c54903e349930c7990f33acca48e",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "e12ede3c8ba5cca2",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/ef58599e-146e-47a2-9706-e23c2f141225",
@@ -91,11 +91,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/ef58599e-146e-47a2-9706-e23c2f141225/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23192,
-   "sha256": "48a814cb069d3887f33ada64259817c4b879c1eec34f775e174379868bd7cfee",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42237,
+   "sha256": "244a961366b873801f612e47ee01a9560a0652e21c0ce88dfb7aa6d46f3445be",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "38294313a0d6b234",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c",
@@ -103,11 +103,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/764f9ce9-e655-48dc-91f3-53e1f9811a9c/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 26400,
-   "sha256": "bfe68ea340b96648026d31e4ffb7c5447359ffb478305b3590d30456623d66a7",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 43033,
+   "sha256": "e6ef0cbee8f27193bf63a563a0b5ee133cd0b397aa9c8a5fb9a4bf8f03e3c3e8",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "57af4370756e8814",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb",
@@ -115,11 +115,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23947,
-   "sha256": "ae51e727ef389c080c1cf1dc69431c409ee848f2187c005aaf4b99f00340f849",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42515,
+   "sha256": "fff582fdd799945dc2d46771cc1ffbbfd12bd8f967d129231b3c221b452e0cb4",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "3f15d3842e63178b",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/85397f60-b9d0-4b4c-9392-f762c3fe21ef",
@@ -127,11 +127,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/85397f60-b9d0-4b4c-9392-f762c3fe21ef/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 28106,
-   "sha256": "db638faeb12ba196714b8e8ccb142ebb1e1c17fb7bb9599bb69ca93f8b54fb4e",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 47057,
+   "sha256": "d8d7035b7529687e4e2683a0912d8ec22cdf6c83ff7a6f6fdd40dcdbd345a7c8",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "b658591ab466caef",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/c594948e-cf4f-44ce-b96e-097e6ba5cd8e",
@@ -139,11 +139,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/c594948e-cf4f-44ce-b96e-097e6ba5cd8e/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24301,
-   "sha256": "f8e6b3b44fff9bc43b81c217b4db9494fe36601e2d3b4f32d85ed9371bd16fe7",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 41851,
+   "sha256": "bea1dde1a9d2726ae0de16f81d78e3f0565e6e84f595d406a37c4f709c590dbd",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "fe245c74ea015927",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87",
@@ -151,11 +151,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/63565a3d-a1c3-4131-bcb7-77a5ff429a87/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 19869,
-   "sha256": "67b6c67a70552205651f6306d609a14ca3c9c92c87bf4b8eb6026c11e5844bf4",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 32769,
+   "sha256": "2b9e63e292f48144eee48d7d3e0925081ec31f4b4c5617499c509be3c218e1d5",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "4dcee2a44ad90769",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8",
@@ -163,11 +163,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/90a6f702-d94d-433a-90ce-337bfed66cb8/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 19860,
-   "sha256": "bf0d3e3dc3d20ead57e4c4fae299f9ac26cb244a032255b7f9202bf9825af5f0",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 33494,
+   "sha256": "52f32964a2b517cac59974e675565c8c31746cc00c0acf793861c2ab99fff1ca",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "4cf9b50274420765",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d",
@@ -175,11 +175,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 26732,
-   "sha256": "736800c06c593130ebcc5764acdb93b2fa4b451f00f324fb36198ac23c763d43",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 39504,
+   "sha256": "12639ca00ac0881d5203ab68702c8aa8c2511eea69d832f803a253d44159e9e0",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "1abda69ef56d3c27",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db",
@@ -187,11 +187,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/b28b682c-960b-4db6-ad3a-7f2f6e6028db/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 21609,
-   "sha256": "fa39941700e4fe0797c0f4813cbb07b6467c31b8dee7f14b71ef1a177d90814e",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 35272,
+   "sha256": "ac6c34a7f094fd2816eefb5d7baa9388a7adb24017e73d6a5385b2195c46f2b0",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "7f41adc1ed377a4e",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252",
@@ -199,11 +199,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/89619e92-1dc7-4047-a810-12fda7545252/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25217,
-   "sha256": "cd4e45be62abe29b3bd283d092855febac9ebc942c2f39bdf49e94f5765dd394",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 37979,
+   "sha256": "9b405746e96aa760a5b59454d5c3bca2e5b49b927006c70b9c08fb61751fea4a",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "4fea806358a65f4d",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f",
@@ -211,11 +211,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 21929,
-   "sha256": "33f59be5396242ee6a3cbea9fd1b0131135ca8e2578c525ac1c5e47bdad3d444",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 31687,
+   "sha256": "ac0e4eb974d75e7400a4638d8e64b3845026567df93b568b28ab63a948117089",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "f1244a5eafa33b32",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086",
@@ -223,11 +223,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/6405c83b-7866-4d9e-b5bf-80bd94d20086/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 20276,
-   "sha256": "d60a4498c1295a4842ff29c176933b228835b1d158765bdf2c5cfd6b45c8864d",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 33232,
+   "sha256": "4c7d4ac769c423c2d7fd045f2bc0b97f9c815eaced590e69a682708ba7fb3a20",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "6db0fe41453e7772",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/416a0645-07b8-4c30-99be-a80481dab614",
@@ -235,11 +235,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/416a0645-07b8-4c30-99be-a80481dab614/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 59346,
-   "sha256": "5870f0d8bba056e6ceb4736e137e9fddef26e21a84dfa436e83365d28077102a",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 60400,
+   "sha256": "8c71e57fcf755be7dd135364ce580bef3bdadfab5cc488904f6f0f97c315a853",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "97e16e6e64edaca8",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a",
@@ -247,11 +247,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 29580,
-   "sha256": "0f6b580fc98c165dd6ee2ee1fac0b874614948310aabe452de6f9aceaa517f63",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 47239,
+   "sha256": "dd21156309bf4e6554b16a7990e3652a5bfdf2734815329c9c35063d96b995f8",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "59063fa493a2d693",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751",
@@ -259,11 +259,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24107,
-   "sha256": "9535c8d736c891d7568527828ebc9d2f83d36c6d6770aa0c6cf76af647fd8b71",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 41878,
+   "sha256": "40d83b32fb2fd524ac8a567a09e1fbc6e7dc8a4c650eb4eec3b0b39135caa27a",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "848e388a4a7b8187",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1",
@@ -271,11 +271,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/6707937e-4d37-41d6-bc15-32289858a7f1/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23671,
-   "sha256": "1849be201217d6917cddbe2cfb5d82caff1c453d48b91bfeb3b5c1e32189e9ad",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 40901,
+   "sha256": "633f9448d69c1f30169649297324992ee226a7317c331eadd3c2cf4e6079220b",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "77760fb709f94e78",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9",
@@ -283,11 +283,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24718,
-   "sha256": "7e51ab10bf8d8501bf2ac9cadc10280b6433c147302023780a774d6a68c5d2f7",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 43288,
+   "sha256": "3eac014d83c27b46efe2db514149d8e4cb6255b14bdd066f63ef83772f904aa4",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "76d1f424e0342323",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f",
@@ -295,11 +295,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 28096,
-   "sha256": "e37e9593ee1dfe0d050662bfb5162ce3dae5b65ae5fe053fffae88edca7a0245",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 48118,
+   "sha256": "d24c8ac5f9e42886370383389297053c68fe33eff77f3909d088f3a9a01b5704",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "7182052e6832ed78",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d",
@@ -307,11 +307,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25867,
-   "sha256": "4efaecc6dd055141f3eec982b6594e41908600cdb74155a521557a4f3790ad9d",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 45548,
+   "sha256": "3709ea94409e74c14e2f1320097509db75fbfda0e622d7c9c88a9704eddd0a35",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "928c9e4c1ae07289",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/08b4c906-02d4-4fb6-876a-7b18b1205d7b",
@@ -319,11 +319,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/08b4c906-02d4-4fb6-876a-7b18b1205d7b/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25323,
-   "sha256": "3593b02770b86868a067a3e1b7002ffa7b105b855330e59c198a20e78220ce62",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 43851,
+   "sha256": "60824d2d0db89655c0648f5100ae3019c997fe29a3bad52650e3f986ad8bb6a9",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "c790913ff02d3bd6",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7",
@@ -331,11 +331,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24314,
-   "sha256": "d3a6ea52a6c1f5cd615e5af7739831bfc9eb125c1fc7dadeb2a28d0f5c2248b4",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42658,
+   "sha256": "b499f6fe64cb87832d8b47e35a4e4c981d764f8014e4acff1c439d88c2f92302",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "ea29d41e840a9100",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b",
@@ -343,11 +343,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 21337,
-   "sha256": "075a6e895affc1eab63b5e79394436d0899d6071b34170a77651919c8bfe0674",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 38641,
+   "sha256": "db53cf1f37541512253dfd06d2c9bbb2581090dde3f8b71d3730002fc678cf62",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "79599c9e8c933b4a",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac",
@@ -355,11 +355,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/94f71ad0-eef9-4568-bc36-9383e08b3cac/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 27858,
-   "sha256": "4f05c6c5495ad4041286d3a3930470be265abc0c94284e6789f22a47148bb8b2",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42747,
+   "sha256": "65df6ae6e6793732e697f2214f6566892211b39c8ef9c19e6d8ac017c55de925",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "e8fbcb08ec8cc236",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928",
@@ -367,11 +367,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/bbae2c35-b739-4ff0-b387-e7097ff46928/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23772,
-   "sha256": "c525983b25ca3dfabd9494b396f43317d07fddb21970044230e0cf7aa659cd4f",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 39097,
+   "sha256": "9041ac629ca3d8a25896d55b5025f3a1af559ff45f27521152b33ad56d6b46c6",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "82fbe516e6a3f6aa",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8",
@@ -379,11 +379,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/a2181b38-54e0-4393-8839-591145a10cc8/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 20888,
-   "sha256": "00b670df41d437381342f73ca24661bf0ec5be4da90e99cb8ed9928dd0b75902",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 38898,
+   "sha256": "2d2a0858d29f488bcfa88f4c147bc7280d789a8b330d5386e0195e80da93761e",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "d0f4dcc369160e77",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db",
@@ -391,11 +391,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/1bffc87b-d080-41ec-96b5-5f46ecbd76db/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23550,
-   "sha256": "285f2888478ce3e44dabc20629b08d3683afc676f0f2141d4618f909b92e9848",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 42340,
+   "sha256": "ae33c091c3f78ea2f26ba3026693656d6000a41148f00b848e2cc22b34c1d031",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "5337528d3c6bc660",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5",
@@ -403,11 +403,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/10f2756e-a221-4754-8b90-d088ab4409e5/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 20767,
-   "sha256": "c7b716b153151acb233601340343f5d6c7a2e263c01d9c70422e531ecb1e4639",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 40301,
+   "sha256": "48e00965aeec4fcf4077d41f44396e0acf49884c31661af37be528d2b865c2f6",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "bb33e31876e4281d",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/b772db71-c697-44b2-9e8d-fec390680eae",
@@ -415,11 +415,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/b772db71-c697-44b2-9e8d-fec390680eae/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 21745,
-   "sha256": "eb9ae806726d4b46ed270f775ea40be982f667ada1f2915aeb9c48d5e7978a6e",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 35981,
+   "sha256": "070576f4220dac1656275a9bb8f49f4a4112b56f7270dc748e5398a81305187f",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "8b00d13f533feec4",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd",
@@ -427,11 +427,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/daae7d63-de33-42b5-a02f-938f768324bd/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23412,
-   "sha256": "1f62bcce1df212355d7527635f708eeac25ad370656b3d0014b16eaf98d80bc5",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 35610,
+   "sha256": "966fdabc4a13a576c59766bf978f39f8b4f98a4622775d6be1394b534f708c1c",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "9f1050140a3ecb3d",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8",
@@ -439,11 +439,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 25459,
-   "sha256": "954233b02a5d6d9fa23552fb2d39f3a04f872b1512545ddb768fc6e7c0253907",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 37585,
+   "sha256": "af707a918a5697c112e1dbd4d82c76865728056e2283a405a51f3444e598132a",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "103fddb1ab2a39ab",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989",
@@ -451,11 +451,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/57100c25-e50a-4274-9d57-a426b33e3989/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 24208,
-   "sha256": "c2eeb4c6b6b473cacee5cadbabd108bfc7c4229f96bf8926aa5bcb888bda19a4",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 38335,
+   "sha256": "a65cdd97a30f6d52ed016c197b03519e6c66c6a0a44387a33f845c579b9c3925",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "0ac9a5d44e861c92",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/f30b045d-708a-4aa7-b4aa-4c273fbcede3",
@@ -463,11 +463,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/f30b045d-708a-4aa7-b4aa-4c273fbcede3/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 23522,
-   "sha256": "3ae2ac857865ae60c70a54abd5790e4dfc3bf7e716ef5ff262cceb48885f72a2",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 40107,
+   "sha256": "e3c63235f3d15e4bb9efb5962992c6ca491a12580fc31b1838ace9a312df0102",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "7c87c73a589e363b",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/302b4ebf-db38-49d5-8ab4-4561181f4e94",
@@ -475,11 +475,11 @@
    "fetched_from": "https://api.rohub.org/api/ros/302b4ebf-db38-49d5-8ab4-4561181f4e94/crate/download/",
    "attempts": 1,
    "outcome": "recorded",
-   "bytes": 41358,
-   "sha256": "64c3ffceb4a4853552d7e651ddd6dfe12c3cd049199b3d6b81813af40aedb143",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "bytes": 41407,
+   "sha256": "6e0d7956443afc178bfcaec1252a88de10d740a6c9f5fc3a0d48d6571c1c82c7",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "4fca53c6335c3f75",
-   "changed": false
+   "changed": true
   },
   {
    "pid": "https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a",
@@ -488,8 +488,8 @@
    "attempts": 1,
    "outcome": "recorded",
    "bytes": 25821,
-   "sha256": "547a3aeb46222425a7890c74ff90694b551893097c086b4eaaab91fdb9643cb5",
-   "taken": "2026-12-11T15:09:23+00:00",
+   "sha256": "c6ef727e84911fc65d8365d850249919d1ab433eed7ec101ff9d65ca92a6a848",
+   "taken": "2026-12-12T11:47:32+00:00",
    "fixture": "5871235483e2448a",
    "changed": true
   }

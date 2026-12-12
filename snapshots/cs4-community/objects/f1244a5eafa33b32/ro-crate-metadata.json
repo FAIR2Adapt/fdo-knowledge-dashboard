@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,294 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/folders/71893459-db35-4d68-bbf5-f82b76678e04",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/10.3390/rs15225373",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:31:58.125803+00:00",
-   "dateCreated": "2026-06-17T19:31:58.125803+00:00",
-   "dateModified": "2026-12-11 02:50:48.580757+00:00",
-   "contributor": [],
-   "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
-   "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer.",
-   "contentSize": 12586,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:31:58.125803+00:00",
+   "dateModified": "2026-06-29 09:10:44.724755+00:00",
+   "datePublished": "2026-06-17 19:31:58.125803+00:00",
+   "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/folders/71893459-db35-4d68-bbf5-f82b76678e04"
+    },
+    {
+     "@id": "https://doi.org/10.3390/rs15225373"
     }
    ],
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   "identifier": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
    },
+   "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/01fb47c8-db2b-42db-b09d-148f85f8ea6d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/03cf15c6-6051-42f0-879a-da4ed17ab5b3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0413b48b-5e52-4560-abb1-c87374f72f4f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0633bdd2-86ca-40a5-babd-a782b4711d16"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/075652c7-7452-4997-ac72-a089c640fae9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0f49f33a-ccf3-4815-bcdc-a85f7207daba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/10434053-b894-45f6-8e8f-8b92e1030cd8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/16477a02-0694-4e27-a3bf-06f8614f5244"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1e297677-a5f0-4ddb-a112-000b2adffa8c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/26390fb1-02dc-4714-8d25-b0579be076ba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/280d27d8-0f52-49bd-bf7d-d0270518e9a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2edda3d9-70c7-49b0-a255-be3834b5b117"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/34484751-39c2-4aae-b4c9-a5ed63ba6d16"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3dfc0098-bec2-458b-8357-95e23b690c15"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4003aaad-676b-4a6e-a080-fb0dd931ae47"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/42ffb1d9-d40c-4f27-abbe-6fdeac863039"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/43b155d5-29c7-4864-a287-a7fb4ea765b0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/45a62b01-d556-4483-abbd-3cc6937b280d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/462dc31b-5736-429c-8669-2d14b5e47165"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/52ccf002-9883-4f40-ad34-44c851c5c295"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/603c6596-ed12-4a25-ae84-29cdb7c8a060"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/61fc5f05-cfde-40a1-b160-1852b7001321"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/697987c8-bca4-482c-b2a3-9f056b806c3c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6fcdb411-71bb-46b5-b0c7-0a4e0e41f9cf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/706b5e9d-c32b-48ac-a6b9-560a1cc6b61d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7de60a5d-5b07-43ef-8768-778a99aaef30"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8facb4db-5810-4333-b77e-a026352096cb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9220eb90-4b65-4faa-8591-4c6aacf3979d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/93a8a966-3449-4a23-ba67-346fbeb09f97"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c39887a-195c-47ea-a43e-00523c896593"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9eeefa6d-3b30-440d-a764-26e45bcba130"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0b7fe8f-4421-4d6d-bbbe-33bd80e88a0b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a28241e8-e62e-446f-a916-67c1fb939c7c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a29610f3-3d8a-49de-a981-0dd78313065f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a557ad37-1a5c-464d-bf89-6bf354d12046"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a569cebf-17b8-48e9-b787-f6ebb47cd8cd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/abdbc165-cc4e-4111-9682-fcf8603cc62a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ac9d391f-835e-4df1-a909-892a292ce804"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b62a8237-3ea5-45a0-9dab-594cd799a318"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bdc9f161-8b56-4922-98fc-53c1eb32ddb8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c11ef9b0-e0ef-441c-b85a-d24ca0bbdf57"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cc78a119-63a5-4481-b0db-b575230895ca"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d5f48b33-a57a-41f6-8280-2f58b5514438"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/db09bd66-5c42-45a4-b9bb-10263a6eea1c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e415e0b8-3eff-4504-a3ce-6bad5c9cf163"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e95cfeb3-2742-4cd8-b044-d126d3b163e5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ebdb7caf-b6af-4d8c-bd0e-018e78d17a71"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f3278272-21c0-4066-8d09-203475680a2b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fe89f6a7-30c1-4c38-9de9-c739e0d84996"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/515010ab-7d05-42e8-bf2a-45ea03f58ea1"
+    }
+   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/product/1"
    },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/00e85b7b-3e69-442f-8248-393c0bd3c551"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/17c6a579-1474-401f-8a02-0788393af3a9"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/17ddf62b-d008-4b99-b824-09fb61e9f8aa"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/1e9d62b0-c25d-4823-ac77-ad91918a18ba"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/4ed18c66-bb35-4741-939e-3f15ca16ffd3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/676cd879-5f82-49c2-a971-4a0ce60967ef"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/67b9868d-f0a5-4368-8a8b-80a22fc450fa"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/81715f79-c582-4ed3-b5d3-1a7670f23e3b"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/980410c9-8fdc-4c25-96ce-6b36c51dbfa9"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/e71f1838-231a-4ced-bea1-309f00ab994f"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/f5d81769-6a95-40aa-a133-4b17a7080cda"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/10.3390/rs15225373",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw"
+   },
+   "contentUrl": "https://doi.org/10.3390/rs15225373",
+   "contributor": [],
+   "creator": {
+    "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw"
+   },
+   "dateCreated": "2026-06-17 19:32:00.971231+00:00",
+   "dateModified": "2026-06-17 19:32:05.101917+00:00",
+   "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
+   "sdDatePublished": "2026-06-17 19:32:00.971231+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw",
+   "@type": "foaf:Person",
+   "name": "AndrÃ© Fonseca",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0001-6792-8047"
+   },
+   "foaf:familyName": "Fonseca",
+   "foaf:givenName": "AndrÃ©"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/aureliano-c-malheiro-l5byvht6wbjw",
+   "@type": "foaf:Person",
+   "name": "Aureliano C. Malheiro",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0001-6606-1787"
+   },
+   "foaf:familyName": "Malheiro",
+   "foaf:givenName": "Aureliano C."
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/filipe-adao-l5byvht6wbjw",
+   "@type": "foaf:Person",
+   "name": "Filipe AdÃ£o",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0003-3481-8188"
+   },
+   "foaf:familyName": "AdÃ£o",
+   "foaf:givenName": "Filipe"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/helder-fraga-l5byvht6wbjw",
+   "@type": "foaf:Person",
+   "name": "Helder Fraga",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0002-7946-8786"
+   },
+   "foaf:familyName": "Fraga",
+   "foaf:givenName": "Helder"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/joao-a-santos-l5byvht6wbjw",
+   "@type": "foaf:Person",
+   "name": "JoÃ£o A. Santos",
+   "owl:sameAs": {
+    "@id": "https://orcid.org/0000-0002-8135-5078"
+   },
+   "foaf:familyName": "Santos",
+   "foaf:givenName": "JoÃ£o A."
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2072-4292",
+   "@type": "bibo:Journal",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "2072-4292",
+   "bibo:issn": "2072-4292",
+   "name": "Remote Sensing",
+   "owl:sameAs": "urn:issn:2072-4292"
   },
   {
    "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/folders/71893459-db35-4d68-bbf5-f82b76678e04",
@@ -187,133 +349,7 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/10.3390/rs15225373",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
-   "creator": [
-    {
-     "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T19:32:00.971231+00:00",
-   "dateCreated": "2026-06-17T19:32:00.971231+00:00",
-   "dateModified": "2026-06-17T19:32:00.971231+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/863b1933-49b1-42cf-9505-1129a098d8db/download/",
-   "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer."
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/helder-fraga-l5byvht6wbjw",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0002-7946-8786"
-   },
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "foaf:familyName": "Fraga",
-   "name": "Helder Fraga",
-   "foaf:givenName": "Helder"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "AndrÃ© Fonseca",
-   "foaf:familyName": "Fonseca",
-   "foaf:givenName": "AndrÃ©",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0001-6792-8047"
-   }
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/filipe-adao-l5byvht6wbjw",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "foaf:familyName": "AdÃ£o",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0003-3481-8188"
-   },
-   "name": "Filipe AdÃ£o",
-   "foaf:givenName": "Filipe"
-  },
-  {
-   "@id": "https://id.crossref.org/issn/2072-4292",
-   "@type": "http://purl.org/ontology/bibo/Journal",
-   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2072-4292",
-   "bibo:issn": "2072-4292",
-   "name": "Remote Sensing",
-   "http://prismstandard.org/namespaces/basic/2.1/issn": "2072-4292"
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/joao-a-santos-l5byvht6wbjw",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "JoÃ£o A. Santos",
-   "foaf:familyName": "Santos",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0002-8135-5078"
-   },
-   "foaf:givenName": "JoÃ£o A."
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/aureliano-c-malheiro-l5byvht6wbjw",
-   "http://www.w3.org/2002/07/owl#sameAs": {
-    "@id": "https://orcid.org/0000-0001-6606-1787"
-   },
-   "@type": "http://xmlns.com/foaf/0.1/Person",
-   "name": "Aureliano C. Malheiro",
-   "foaf:familyName": "Malheiro",
-   "foaf:givenName": "Aureliano C."
-  },
-  {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/4",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6255148"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Europe"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/3",
-   "https://schema.org/name": "Atlantic Ocean",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3373405"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/7",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8354410"
-   },
-   "https://schema.org/name": "East Germany"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/2",
-   "https://schema.org/name": "Basel",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/7285161"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/1",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Portugal",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2264397"
-   }
-  },
-  {
    "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/product/1",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   },
    "@type": "https://schema.org/Product",
    "https://schema.org/keywords": "MODIS land surface temperature MODIS, NASA observation equipment, air temperature dataset, satellite products, temperature information, The E-OBS, gridded dataset, temperature heterogeneity, gridded observational dataset, DDR LST mean raster images, MODIS LST dataset, MODIS land surface temperature, retrieved MODIS LST, temperature difference, PTHRES air temperature, LST products, LST raster",
    "https://schema.org/spatialCoverage": [
@@ -341,168 +377,458 @@
    ]
   },
   {
-   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/5",
-   "https://schema.org/name": "Douro",
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/1",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/2",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Basel",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/7285161"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Atlantic Ocean",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3373405"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Europe",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6255148"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Douro",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2740095"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/6",
-   "https://schema.org/name": "Vila Real",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vila Real",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/8010650"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/67b9868d-f0a5-4368-8a8b-80a22fc450fa",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5da8bf29-74cc-4a47-8dff-971430fd8596"
+   "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "East Germany",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8354410"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/5f5d4343-8c2d-40ed-b19b-c5810741ef47",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/01fb47c8-db2b-42db-b09d-148f85f8ea6d",
+   "@type": "TimeReference",
+   "name": "in winter"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/17c6a579-1474-401f-8a02-0788393af3a9",
-   "name": "IPCC",
+   "@id": "https://w3id.org/ro-id/enrichment/03cf15c6-6051-42f0-879a-da4ed17ab5b3",
+   "@type": "FieldOfResearch",
+   "name": "Other Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0413b48b-5e52-4560-abb1-c87374f72f4f",
+   "@type": "FieldOfResearch",
+   "name": "Agricultural and Veterinary Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0633bdd2-86ca-40a5-babd-a782b4711d16",
+   "@type": "Phrase",
+   "name": "Portugal Climatic study",
+   "normScore": "11.092985318107667",
+   "score": "6.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/07238669-ccc7-49a2-bd22-9e9943fa0f98",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2279f026-80c5-4bf4-b55f-a36bea355e4c"
-   }
+   "name": "Academic/ Institutional"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f5d81769-6a95-40aa-a133-4b17a7080cda",
+   "@id": "https://w3id.org/ro-id/enrichment/075652c7-7452-4997-ac72-a089c640fae9",
+   "@type": "Lemma",
+   "name": "MODIS",
+   "normScore": "8.635578583765113",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0f49f33a-ccf3-4815-bcdc-a85f7207daba",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ff405bc6-7a9a-42a2-94aa-b154323533cc"
+    "@id": "https://w3id.org/ro-id/enrichment/fb0028a7-ef26-4bd0-bbbd-e8916955d211"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/81715f79-c582-4ed3-b5d3-1a7670f23e3b",
+   "@id": "https://w3id.org/ro-id/enrichment/10434053-b894-45f6-8e8f-8b92e1030cd8",
+   "@type": "Sentence",
+   "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods.",
+   "normScore": "59.38803894297635",
+   "score": "42.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/16477a02-0694-4e27-a3bf-06f8614f5244",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "100.0",
+   "score": "15.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e297677-a5f0-4ddb-a112-000b2adffa8c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/79cad927-9dc4-4522-8fa0-2c823a020c2d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/26390fb1-02dc-4714-8d25-b0579be076ba",
+   "@type": "Concept",
+   "name": "dataset",
+   "normScore": "25.679012345679013",
+   "score": "10.399999999999999"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/280d27d8-0f52-49bd-bf7d-d0270518e9a7",
+   "@type": "FieldOfResearch",
+   "name": "Agriculture, Land and Farm Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2edda3d9-70c7-49b0-a255-be3834b5b117",
+   "@type": "Organization1",
+   "name": "Portugal Climatic"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/31f4365f-119d-4187-8105-14dc357103ce",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academia/ Research Institutions"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/34484751-39c2-4aae-b4c9-a5ed63ba6d16",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e8be6764-26e2-461b-a8d1-27e7dd732b68"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/35f4bb20-a794-4bd2-892b-7a53c15a7b08",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate change impacts, risks and adaptation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3dfc0098-bec2-458b-8357-95e23b690c15",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4003aaad-676b-4a6e-a080-fb0dd931ae47",
+   "@type": "Lemma",
+   "name": "weather station",
+   "normScore": "8.981001727115716",
+   "score": "5.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/420520d2-cfa5-4a84-9a1b-82f69f7d52ed",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/42ffb1d9-d40c-4f27-abbe-6fdeac863039",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/420520d2-cfa5-4a84-9a1b-82f69f7d52ed"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/43b155d5-29c7-4864-a287-a7fb4ea765b0",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/35f4bb20-a794-4bd2-892b-7a53c15a7b08"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/45a62b01-d556-4483-abbd-3cc6937b280d",
+   "@type": "Lemma",
+   "name": "Portugal Climatic",
+   "normScore": "10.362694300518134",
+   "score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/462dc31b-5736-429c-8669-2d14b5e47165",
+   "@type": "Sentence",
+   "name": "To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020.",
+   "normScore": "22.948539638386645",
+   "score": "16.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/515010ab-7d05-42e8-bf2a-45ea03f58ea1",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/52ccf002-9883-4f40-ad34-44c851c5c295",
+   "@type": "Place",
+   "name": "Douro Demarcated Region"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/603c6596-ed12-4a25-ae84-29cdb7c8a060",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/61fc5f05-cfde-40a1-b160-1852b7001321",
+   "@type": "Lemma",
+   "name": "dataset",
+   "normScore": "20.207253886010363",
+   "score": "11.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/697987c8-bca4-482c-b2a3-9f056b806c3c",
+   "@type": "Lemma",
+   "name": "study",
+   "normScore": "8.462867012089811",
+   "score": "4.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/69fa4530-4ed7-4ce3-af1e-c473f0ed01de",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6fcdb411-71bb-46b5-b0c7-0a4e0e41f9cf",
+   "@type": "Lemma",
+   "name": "air temperature",
+   "normScore": "22.625215889464595",
+   "score": "13.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/706b5e9d-c32b-48ac-a6b9-560a1cc6b61d",
+   "@type": "Concept",
+   "name": "gradient",
+   "normScore": "9.382716049382717",
+   "score": "3.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/79cad927-9dc4-4522-8fa0-2c823a020c2d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Physical and Technological"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7de60a5d-5b07-43ef-8768-778a99aaef30",
+   "@type": "TimeReference",
+   "name": "between the years 2002 and 2020"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8facb4db-5810-4333-b77e-a026352096cb",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e8516b6f-6d01-4105-8217-4e056654259d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9220eb90-4b65-4faa-8591-4c6aacf3979d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/31f4365f-119d-4187-8105-14dc357103ce"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/93a8a966-3449-4a23-ba67-346fbeb09f97",
+   "@type": "Lemma",
+   "name": "land surface temperature",
+   "normScore": "20.72538860103627",
+   "score": "12.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c39887a-195c-47ea-a43e-00523c896593",
+   "@type": "Phrase",
+   "name": "MODIS land surface temperature",
+   "normScore": "31.810766721044047",
+   "score": "19.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9eeefa6d-3b30-440d-a764-26e45bcba130",
+   "@type": "IPTC",
+   "name": "Agriculture",
+   "path": "Economy, business and finance/Economic sector/Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a0b7fe8f-4421-4d6d-bbbe-33bd80e88a0b",
+   "@type": "Sentence",
+   "name": "The informative quality of these datasets varies depending on the density of the weather stations in a particular region.",
+   "normScore": "17.663421418636993",
+   "score": "12.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a28241e8-e62e-446f-a916-67c1fb939c7c",
+   "@type": "Concept",
+   "name": "gauge",
+   "normScore": "9.382716049382717",
+   "score": "3.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a29610f3-3d8a-49de-a981-0dd78313065f",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a557ad37-1a5c-464d-bf89-6bf354d12046",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/07238669-ccc7-49a2-bd22-9e9943fa0f98"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a569cebf-17b8-48e9-b787-f6ebb47cd8cd",
+   "@type": "Phrase",
+   "name": "air temperature in the Douro Demarcated Region",
+   "normScore": "10.277324632952691",
+   "score": "6.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/abdbc165-cc4e-4111-9682-fcf8603cc62a",
+   "@type": "Concept",
+   "name": "meteorological station",
+   "normScore": "14.814814814814817",
+   "score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ac9d391f-835e-4df1-a909-892a292ce804",
+   "@type": "Concept",
+   "name": "study",
+   "normScore": "15.061728395061731",
+   "score": "6.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b62a8237-3ea5-45a0-9dab-594cd799a318",
+   "@type": "Phrase",
+   "name": "climate study",
+   "normScore": "8.97226753670473",
+   "score": "5.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bbb0a391-5926-467d-be3a-e15d3a468af9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Case Study"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bdc9f161-8b56-4922-98fc-53c1eb32ddb8",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c11ef9b0-e0ef-441c-b85a-d24ca0bbdf57",
+   "@type": "TimeReference",
+   "name": "in the summer"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cc78a119-63a5-4481-b0db-b575230895ca",
+   "@type": "FieldOfResearch",
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d5f48b33-a57a-41f6-8280-2f58b5514438",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate-ADAPT Adaptation Sectors",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d12859c3-ad67-4faf-a679-4fc245851dd1"
+    "@id": "https://w3id.org/ro-id/enrichment/dd974128-4c1c-4df4-b032-bffad1eaa5fa"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/17ddf62b-d008-4b99-b824-09fb61e9f8aa",
-   "name": "User Needs (RAST)",
+   "@id": "https://w3id.org/ro-id/enrichment/db09bd66-5c42-45a4-b9bb-10263a6eea1c",
+   "@type": "FieldOfResearch",
+   "name": "Physical Geography and Environmental Geoscience"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dd974128-4c1c-4df4-b032-bffad1eaa5fa",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e415e0b8-3eff-4504-a3ce-6bad5c9cf163",
+   "@type": "IPTC",
+   "name": "IT-computer sciences",
+   "path": "Science and technology/Technology and engineering/IT-computer sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8516b6f-6d01-4105-8217-4e056654259d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Region in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8be6764-26e2-461b-a8d1-27e7dd732b68",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Data on climate"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e95cfeb3-2742-4cd8-b044-d126d3b163e5",
+   "@type": "FieldOfResearch",
+   "name": "Geophysics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ebdb7caf-b6af-4d8c-bd0e-018e78d17a71",
+   "@type": "Phrase",
+   "name": "air temperature dataset",
+   "normScore": "37.84665579119087",
+   "score": "23.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f3278272-21c0-4066-8d09-203475680a2b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/046930f3-9a0a-4e97-a2fd-f6286728fb3a"
+    "@id": "https://w3id.org/ro-id/enrichment/69fa4530-4ed7-4ce3-af1e-c473f0ed01de"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e71f1838-231a-4ced-bea1-309f00ab994f",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ece1ac1b-11f0-4cef-afec-128ff2360da3"
-   },
+   "@id": "https://w3id.org/ro-id/enrichment/fb0028a7-ef26-4bd0-bbbd-e8916955d211",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
+   "name": "Regional policy"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/046930f3-9a0a-4e97-a2fd-f6286728fb3a",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/676cd879-5f82-49c2-a971-4a0ce60967ef",
+   "@id": "https://w3id.org/ro-id/enrichment/fe89f6a7-30c1-4c38-9de9-c739e0d84996",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/3b41c41b-28a3-4c08-bab5-1b6b1acde086"
-   },
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/980410c9-8fdc-4c25-96ce-6b36c51dbfa9",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2e45081e-87a1-42fa-935d-a6275e39c5c1"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1e9d62b0-c25d-4823-ac77-ad91918a18ba",
-   "name": "Knowledge Sector (EEA)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9d12c31a-d74b-492d-91bf-0a5a575937ea"
+    "@id": "https://w3id.org/ro-id/enrichment/bbb0a391-5926-467d-be3a-e15d3a468af9"
    }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/00e85b7b-3e69-442f-8248-393c0bd3c551",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5f5d4343-8c2d-40ed-b19b-c5810741ef47"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9d12c31a-d74b-492d-91bf-0a5a575937ea",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3b41c41b-28a3-4c08-bab5-1b6b1acde086",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d12859c3-ad67-4faf-a679-4fc245851dd1",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4ed18c66-bb35-4741-939e-3f15ca16ffd3",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f6926b3d-ba01-4d12-bb6a-a489756d70b8"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5da8bf29-74cc-4a47-8dff-971430fd8596",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2e45081e-87a1-42fa-935d-a6275e39c5c1",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ece1ac1b-11f0-4cef-afec-128ff2360da3",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2279f026-80c5-4bf4-b55f-a36bea355e4c",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f6926b3d-ba01-4d12-bb6a-a489756d70b8",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ff405bc6-7a9a-42a2-94aa-b154323533cc",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": "foaf:Agent",
    "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,278 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/folders/a651c515-8d8f-4e63-822c-6a40993fb544",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/ https://doi.org/10.3390/app11052427",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:20:46.069415+00:00",
-   "dateCreated": "2026-06-17T19:20:46.069415+00:00",
-   "dateModified": "2026-12-11 09:01:22.704292+00:00",
-   "contributor": [],
-   "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
-   "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change.",
-   "contentSize": 12076,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/6405c83b-7866-4d9e-b5bf-80bd94d20086/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/6405c83b-7866-4d9e-b5bf-80bd94d20086/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:20:46.069415+00:00",
+   "dateModified": "2026-07-01 09:03:01.092825+00:00",
+   "datePublished": "2026-06-17 19:20:46.069415+00:00",
+   "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/folders/a651c515-8d8f-4e63-822c-6a40993fb544"
+    },
+    {
+     "@id": "https://doi.org/ https://doi.org/10.3390/app11052427"
+    }
+   ],
+   "identifier": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0072998d-8e73-4507-a8d8-40d0f43616e2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/0324251e-59bb-4561-ab71-3582137816f6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/11045c29-e3f7-4986-b031-2128d26a40c4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/19fd5bdb-085f-49e1-8e68-d5db5bebbf01"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/1a8de9f0-11c3-4deb-b427-efb921e334aa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2024a3e4-a95a-4b7b-8433-4ea7df50d4b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/347917dc-b2f7-4632-bcbd-0abca31448b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/34eb1758-0e91-4209-b045-a9507fa5b8b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/34f0752a-e6b2-4670-831f-68ae8ed1974c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/38f99955-bc01-4a39-bdb5-823a8457a09a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3a6ae1ac-433c-42d9-83af-c8f58c688fd2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3b56700d-9982-43ac-9469-45fa96b80601"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3efbb528-4254-40f0-bfe5-dc6af139e536"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/433f800c-f763-43f6-b187-b419fff3a39a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/460a685d-19b9-4c9f-a14e-55953f4b3a88"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5006503b-8ff6-4c1b-80a1-27d2a82239dd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/50ad4d9b-3734-462a-9127-d23c2e270d1c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/55fb01e1-a879-478d-968d-e37343629551"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c2d9d8e-a33b-47f2-9a38-bb3aea19a3b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c61babe-847f-4e23-bcfc-624cb95b71f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/62493ad7-0a4a-4361-9890-8b412c674000"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6252af8b-04a6-404c-ac89-735b5df2b4b4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/65bd591a-0730-48b8-be5c-eedcfb3b3257"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/69cab8cf-a09d-41af-8921-e9411dff65cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/69f15a0e-544b-4a2e-b7e0-d7d7e3c1a525"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6ad496b3-2583-43fb-820d-752a4d20a2c2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6ee7f386-a99f-4287-9aef-d24e9af60283"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7711ca5c-9389-44fe-abbc-b4a657976006"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/793d754a-c892-42c5-bf45-ea0f1f7b38d0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7d8fdc38-e8a0-427c-aa29-f5e0975601b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8eb649c3-fd6b-408b-8a26-357139bc250d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8fcbc622-8595-4547-bcc1-61caba27c2bf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/935dbd54-68d6-445c-96b9-8b367b3f6b6d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c145798-652f-45e0-ac84-6c350ec5b54f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c8f4a2d-5dc2-411c-84d7-c26f926fcbf2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5552d0d-0188-4914-b389-a548d4e1c307"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b6ed1e56-f203-468a-b283-17e3d318218b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b9ca8725-7090-4de4-a4e9-1204e6e8b08d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bde934c9-1743-4de2-8d1d-2b06ec53f063"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6c33ebd-dd97-400b-aab0-6e33bad911a2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ca908eb8-3de6-4314-bb70-196999a32976"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ccb13a11-3e03-411c-a841-65f84ec5ed43"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cce86b65-38f3-483e-b5e9-982cfb93aca0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d03afb31-05b9-42c3-903a-e1cfc7e81e9a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d044952d-8b43-45c6-aab4-ce2cf3179142"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d7780125-1ab8-4801-b0da-d48528da7974"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dd00759d-68cc-46ed-8445-d16a0f403dfa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e3f70b83-8726-4fdc-ab6d-687acf62418a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e4eab6ad-f981-46d5-a165-30cd4d7320ba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e689de59-ad63-4f8e-b093-cfa61d9e76f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e6ebe434-abcd-4c18-9b85-24f6d70982ed"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e8aec50b-01a3-45ed-996b-d0dd95998a2d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f00df2fc-a5f8-4182-b7dd-6b70c80a7c23"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f675ce89-c63d-43df-8617-fa23c0709e2c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f69f444a-98b0-451e-b7a6-d89f80cfc4ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f708ba6c-7c81-42f1-8721-74ffaf903b5d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fa3a7f93-b7b2-46c7-9df6-a352201e44f3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fabd2d61-f923-4d01-9fde-81ca9890088d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/faf0003c-45ec-468e-a9fb-130c43869550"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2e8ba81a-bf89-4669-8da9-e865563eb020"
     }
    ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/product/1"
    },
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
-   },
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/0aa85cb3-3674-4269-a14a-9cba39dce363"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/10f6f0e6-dcb3-41bb-9f57-609df2e3ee04"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/1a54241a-ffe1-44f5-b7f6-57e5407c8579"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/2cbe09b7-6dde-4c1b-bfd4-4cd9f43f9b50"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/3707ed2d-8147-45bd-984b-85850fc5920b"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/49354ace-97eb-4671-bd33-1f2e4208e890"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/89a3fa78-0dd8-46a1-8629-13ae529733f0"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/9764ad0f-0934-4d32-b20a-0fe284e8287c"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/a85b870a-a56b-43eb-bb62-f94bffb67f9c"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/b06cb105-4179-479a-804a-22298de84a50"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/enrichment/da3be907-a381-49af-ae90-44215c350bf0"
-    }
-   ]
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/ https://doi.org/10.3390/app11052427",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentUrl": "https://doi.org/ https://doi.org/10.3390/app11052427",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:20:49.870441+00:00",
+   "dateModified": "2026-06-17 19:20:53.668524+00:00",
+   "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
+   "sdDatePublished": "2026-06-17 19:20:49.870441+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/antonio-samagaio-w3uf7vxb61hx",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/ines-f-g-reis-w3uf7vxb61hx",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2076-3417",
+   "@type": "bibo:Journal"
   },
   {
    "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/folders/a651c515-8d8f-4e63-822c-6a40993fb544",
@@ -187,50 +333,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/ https://doi.org/10.3390/app11052427",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T19:20:49.870441+00:00",
-   "dateCreated": "2026-06-17T19:20:49.870441+00:00",
-   "dateModified": "2026-06-17T19:20:49.870441+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/f664b6a5-083b-4cea-8e89-bea92151bd5e/download/",
-   "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change."
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/antonio-samagaio-w3uf7vxb61hx",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/issn/2076-3417",
-   "@type": [
-    "http://purl.org/ontology/bibo/Journal"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/ines-f-g-reis-w3uf7vxb61hx",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
    "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/5"
@@ -247,44 +352,15 @@
     {
      "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/1"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "stock quality, building stock, policy framework, energy poverty, heating energy consumption, construction sector, buildings sector, energy performance, energy buildings performance measure, relative humidity datum, reference building, comfort condition, PCM board",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/5",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8010417"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Aveiro"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/3",
-   "https://schema.org/name": "Mediterranean Sea",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/4",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/8010483"
-   },
-   "https://schema.org/name": "Coimbra"
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/1",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Portugal"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/2",
@@ -295,152 +371,497 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9764ad0f-0934-4d32-b20a-0fe284e8287c",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/711a3fe4-a6d5-49ae-b9f9-56758d753ce9"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
+   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/49354ace-97eb-4671-bd33-1f2e4208e890",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/346aa422-9480-402e-8b34-471d786bd964"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
+   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Coimbra",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010483"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/10f6f0e6-dcb3-41bb-9f57-609df2e3ee04",
+   "@id": "https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Aveiro",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/8010417"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/00706d5d-24af-411b-a6cd-671e53566bc5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academic/ Institutional"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0072998d-8e73-4507-a8d8-40d0f43616e2",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "14.999999999999998",
+   "score": "0.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0324251e-59bb-4561-ab71-3582137816f6",
+   "@type": "Lemma",
+   "name": "thermal",
+   "normScore": "16.666666666666664",
+   "score": "8.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/11045c29-e3f7-4986-b031-2128d26a40c4",
+   "@type": "NASA",
+   "name": "Energy production and conversion"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/19fd5bdb-085f-49e1-8e68-d5db5bebbf01",
+   "@type": "Concept",
+   "name": "construction",
+   "normScore": "7.497360084477298",
+   "score": "7.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1a8de9f0-11c3-4deb-b427-efb921e334aa",
+   "@type": "FieldOfResearch",
+   "name": "Building"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2024a3e4-a95a-4b7b-8433-4ea7df50d4b1",
+   "@type": "Concept",
+   "name": "conditioning",
+   "normScore": "4.329461457233369",
+   "score": "4.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2ad11ce1-5579-4f4c-89f9-00504af42e0f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Identification of adaptation options"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d683f6d-20a6-4ca0-a582-19c038af5b90",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Buildings"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e8ba81a-bf89-4669-8da9-e865563eb020",
+   "@type": "Concept",
+   "name": "energy",
+   "normScore": "3.3790918690601903",
+   "score": "3.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/347917dc-b2f7-4632-bcbd-0abca31448b1",
+   "@type": "FieldOfResearch",
+   "name": "Other Built Environment and Design"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/34eb1758-0e91-4209-b045-a9507fa5b8b9",
+   "@type": "Domain",
+   "name": "mechanics",
+   "normScore": "41.66666666666666",
+   "score": "2.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/34f0752a-e6b2-4670-831f-68ae8ed1974c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8de68423-443a-4100-926b-e75ac5110aa6"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/38f99955-bc01-4a39-bdb5-823a8457a09a",
+   "@type": "Lemma",
+   "name": "evolution",
+   "normScore": "16.04938271604938",
+   "score": "7.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3a6ae1ac-433c-42d9-83af-c8f58c688fd2",
+   "@type": "Domain",
+   "name": "physics",
+   "normScore": "28.33333333333333",
+   "score": "1.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b56700d-9982-43ac-9469-45fa96b80601",
+   "@type": "FieldOfResearch",
+   "name": "Engineering"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3efbb528-4254-40f0-bfe5-dc6af139e536",
+   "@type": "Concept",
+   "name": "result",
+   "normScore": "14.783526927138332",
+   "score": "14.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/433f800c-f763-43f6-b187-b419fff3a39a",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a7b534e4-fb27-4c21-a7b6-7514394aa4a9"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/460a685d-19b9-4c9f-a14e-55953f4b3a88",
+   "@type": "NASA",
+   "name": "Fluid mechanics and thermodynamics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5006503b-8ff6-4c1b-80a1-27d2a82239dd",
+   "@type": "Lemma",
+   "name": "solution",
+   "normScore": "18.10699588477366",
+   "score": "8.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50ad4d9b-3734-462a-9127-d23c2e270d1c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8f1c241f-a4b9-4353-8e68-2fe78f3a5b26"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/55fb01e1-a879-478d-968d-e37343629551",
+   "@type": "NASA",
+   "name": "Mechanical engineering"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c2d9d8e-a33b-47f2-9a38-bb3aea19a3b9",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c61babe-847f-4e23-bcfc-624cb95b71f4",
+   "@type": "Phrase",
+   "name": "thermal comfort",
+   "normScore": "10.256410256410255",
+   "score": "3.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/62493ad7-0a4a-4361-9890-8b412c674000",
+   "@type": "Sentence",
+   "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort.",
+   "normScore": "40.1023890784983",
+   "score": "23.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6252af8b-04a6-404c-ac89-735b5df2b4b4",
+   "@type": "IPTC",
+   "name": "Climate change",
+   "path": "Environment/Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/65bd591a-0730-48b8-be5c-eedcfb3b3257",
+   "@type": "Organization1",
+   "name": "tec-qr"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66dad10e-f97e-4995-96d9-0b73223ed7e2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/69cab8cf-a09d-41af-8921-e9411dff65cc",
+   "@type": "NASA",
+   "name": "Structural mechanics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/69f15a0e-544b-4a2e-b7e0-d7d7e3c1a525",
+   "@type": "Concept",
+   "name": "development",
+   "normScore": "8.97571277719113",
+   "score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6ad496b3-2583-43fb-820d-752a4d20a2c2",
+   "@type": "Concept",
+   "name": "discomfort",
+   "normScore": "7.180570221752904",
+   "score": "6.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6ee7f386-a99f-4287-9aef-d24e9af60283",
+   "@type": "Concept",
+   "name": "solution",
+   "normScore": "9.081309398099263",
+   "score": "8.600000000000001"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7711ca5c-9389-44fe-abbc-b4a657976006",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Climate-ADAPT Adaptation Sectors",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d453c2c5-62ae-4293-996b-bb232ba19c95"
+    "@id": "https://w3id.org/ro-id/enrichment/2d683f6d-20a6-4ca0-a582-19c038af5b90"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1a54241a-ffe1-44f5-b7f6-57e5407c8579",
+   "@id": "https://w3id.org/ro-id/enrichment/793d754a-c892-42c5-bf45-ea0f1f7b38d0",
+   "@type": "Concept",
+   "name": "technology",
+   "normScore": "5.913410770855333",
+   "score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7d8fdc38-e8a0-427c-aa29-f5e0975601b1",
+   "@type": "Lemma",
+   "name": "construction",
+   "normScore": "13.168724279835388",
+   "score": "6.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8de68423-443a-4100-926b-e75ac5110aa6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Extreme heat"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8eb649c3-fd6b-408b-8a26-357139bc250d",
+   "@type": "Sentence",
+   "name": "Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance.",
+   "normScore": "24.573378839590447",
+   "score": "14.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f1c241f-a4b9-4353-8e68-2fe78f3a5b26",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Structural/physical: Technological"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8fcbc622-8595-4547-bcc1-61caba27c2bf",
+   "@type": "FieldOfResearch",
+   "name": "Built Environment and Design"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/935dbd54-68d6-445c-96b9-8b367b3f6b6d",
+   "@type": "Concept",
+   "name": "comfort",
+   "normScore": "7.391763463569166",
+   "score": "7.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c145798-652f-45e0-ac84-6c350ec5b54f",
+   "@type": "Domain",
+   "name": "construction industry",
+   "normScore": "14.999999999999998",
+   "score": "0.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c8f4a2d-5dc2-411c-84d7-c26f926fcbf2",
+   "@type": "Concept",
+   "name": "climate change",
+   "normScore": "3.3790918690601903",
+   "score": "3.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a1e36a45-0aa3-4113-bba2-31e73d47286b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Modeling/ Simulation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4eb4f94-b390-454e-b6b1-ccc8432dd002",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Physical and Technological"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a5552d0d-0188-4914-b389-a548d4e1c307",
+   "@type": "Concept",
+   "name": "inertia",
+   "normScore": "5.279831045406548",
+   "score": "5.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a7b534e4-fb27-4c21-a7b6-7514394aa4a9",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Academia/ Research Institutions"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b6ed1e56-f203-468a-b283-17e3d318218b",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/47790197-32eb-4f6e-a2af-b8672fe9a9cd"
+    "@id": "https://w3id.org/ro-id/enrichment/a4eb4f94-b390-454e-b6b1-ccc8432dd002"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a85b870a-a56b-43eb-bb62-f94bffb67f9c",
-   "name": "Climate Hazard",
+   "@id": "https://w3id.org/ro-id/enrichment/b9ca8725-7090-4de4-a4e9-1204e6e8b08d",
+   "@type": "Phrase",
+   "name": "inertia loss",
+   "normScore": "23.361823361823358",
+   "score": "8.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bde934c9-1743-4de2-8d1d-2b06ec53f063",
+   "@type": "Phrase",
+   "name": "discomfort situation",
+   "normScore": "27.63532763532763",
+   "score": "9.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6c33ebd-dd97-400b-aab0-6e33bad911a2",
+   "@type": "NASA",
+   "name": "Engineering (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ca908eb8-3de6-4314-bb70-196999a32976",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/97d1de5f-ca77-41e0-8452-9604da39e63b"
+    "@id": "https://w3id.org/ro-id/enrichment/66dad10e-f97e-4995-96d9-0b73223ed7e2"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/89a3fa78-0dd8-46a1-8629-13ae529733f0",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d995462b-9d8d-4474-99b1-7989d537a024"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
+   "@id": "https://w3id.org/ro-id/enrichment/ccb13a11-3e03-411c-a841-65f84ec5ed43",
+   "@type": "Place",
+   "name": "Portugal"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d995462b-9d8d-4474-99b1-7989d537a024",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/cce86b65-38f3-483e-b5e9-982cfb93aca0",
+   "@type": "Lemma",
+   "name": "comfort",
+   "normScore": "12.757201646090532",
+   "score": "6.2"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/3707ed2d-8147-45bd-984b-85850fc5920b",
-   "name": "Funding",
+   "@id": "https://w3id.org/ro-id/enrichment/d03afb31-05b9-42c3-903a-e1cfc7e81e9a",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/33e0bdd0-ae91-4069-ac2a-ae6e4bbe41bd"
+    "@id": "https://w3id.org/ro-id/enrichment/e52213f2-1cc0-4435-aef0-03738ef06c29"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/df4b4ae4-db6d-4dac-820d-506cb2455e99",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/d044952d-8b43-45c6-aab4-ce2cf3179142",
+   "@type": "NASA",
+   "name": "Geosciences"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0aa85cb3-3674-4269-a14a-9cba39dce363",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/df4b4ae4-db6d-4dac-820d-506cb2455e99"
-   },
-   "name": "Stakeholders"
+   "@id": "https://w3id.org/ro-id/enrichment/d7780125-1ab8-4801-b0da-d48528da7974",
+   "@type": "Lemma",
+   "name": "technology",
+   "normScore": "10.493827160493824",
+   "score": "5.1"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/346aa422-9480-402e-8b34-471d786bd964",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/dd00759d-68cc-46ed-8445-d16a0f403dfa",
+   "@type": "Concept",
+   "name": "thermal",
+   "normScore": "9.398099260823654",
+   "score": "8.9"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/97d1de5f-ca77-41e0-8452-9604da39e63b",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/e3f70b83-8726-4fdc-ab6d-687acf62418a",
+   "@type": "NASA",
+   "name": "Engineering"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/b06cb105-4179-479a-804a-22298de84a50",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/8e3a7578-ab65-4606-9713-b6a781dee807"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/2cbe09b7-6dde-4c1b-bfd4-4cd9f43f9b50",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/dc52c062-b2c6-415f-afa7-81615d819103"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d453c2c5-62ae-4293-996b-bb232ba19c95",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/33e0bdd0-ae91-4069-ac2a-ae6e4bbe41bd",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/da3be907-a381-49af-ae90-44215c350bf0",
+   "@id": "https://w3id.org/ro-id/enrichment/e4eab6ad-f981-46d5-a165-30cd4d7320ba",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "Policy Scale",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ceb95ac3-a487-40b0-be58-acc0b0f3bba3"
+    "@id": "https://w3id.org/ro-id/enrichment/edefb4c0-3380-42a1-8150-a9273612f19e"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/dc52c062-b2c6-415f-afa7-81615d819103",
+   "@id": "https://w3id.org/ro-id/enrichment/e52213f2-1cc0-4435-aef0-03738ef06c29",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Buildings and construction"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e689de59-ad63-4f8e-b093-cfa61d9e76f4",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2ad11ce1-5579-4f4c-89f9-00504af42e0f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e6ebe434-abcd-4c18-9b85-24f6d70982ed",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a1e36a45-0aa3-4113-bba2-31e73d47286b"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8aec50b-01a3-45ed-996b-d0dd95998a2d",
+   "@type": "Sentence",
+   "name": "For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1.",
+   "normScore": "35.32423208191127",
+   "score": "20.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/edefb4c0-3380-42a1-8150-a9273612f19e",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/711a3fe4-a6d5-49ae-b9f9-56758d753ce9",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/f00df2fc-a5f8-4182-b7dd-6b70c80a7c23",
+   "@type": "Phrase",
+   "name": "construction sector",
+   "normScore": "16.80911680911681",
+   "score": "5.9"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ceb95ac3-a487-40b0-be58-acc0b0f3bba3",
+   "@id": "https://w3id.org/ro-id/enrichment/f675ce89-c63d-43df-8617-fa23c0709e2c",
    "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/00706d5d-24af-411b-a6cd-671e53566bc5"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/47790197-32eb-4f6e-a2af-b8672fe9a9cd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/f69f444a-98b0-451e-b7a6-d89f80cfc4ae",
+   "@type": "Organization1",
+   "name": "Construction Solutions"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8e3a7578-ab65-4606-9713-b6a781dee807",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/f708ba6c-7c81-42f1-8721-74ffaf903b5d",
+   "@type": "Phrase",
+   "name": "space conditioning technology",
+   "normScore": "21.937321937321936",
+   "score": "7.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa3a7f93-b7b2-46c7-9df6-a352201e44f3",
+   "@type": "FieldOfResearch",
+   "name": "Civil Engineering"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fabd2d61-f923-4d01-9fde-81ca9890088d",
+   "@type": "Concept",
+   "name": "country",
+   "normScore": "4.329461457233369",
+   "score": "4.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/faf0003c-45ec-468e-a9fb-130c43869550",
+   "@type": "Lemma",
+   "name": "discomfort",
+   "normScore": "12.757201646090532",
+   "score": "6.2"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": "foaf:Agent",
    "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

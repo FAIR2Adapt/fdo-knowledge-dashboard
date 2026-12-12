@@ -120,7 +120,7 @@
    ],
    "datePublished": "2025-06-26T14:52:46.125018+00:00",
    "dateCreated": "2025-06-26T14:52:46.125018+00:00",
-   "dateModified": "2026-11-14 13:42:51.711020+00:00",
+   "dateModified": "2026-11-11 11:41:38.401003+00:00",
    "contributor": [
     {
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
@@ -143,11 +143,11 @@
    },
    "contentLocation": [
     {
-     "@id": "#3f260d7e-acb4-4af5-809d-f8b351730476",
-     "identifier": "3f260d7e-acb4-4af5-809d-f8b351730476",
+     "@id": "#3c5113d7-999f-4c33-a177-dcc766bb7717",
+     "identifier": "3c5113d7-999f-4c33-a177-dcc766bb7717",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#ecac29e2-0cdf-4318-be8a-a318dd6d011a"
+      "@id": "#e873c9ad-67dc-4a50-9e4e-f9cb2258dd0c"
      },
      "name": "POINT (12.57989480160177 44.068643068110674)"
     }
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "@id": "#ecac29e2-0cdf-4318-be8a-a318dd6d011a",
+   "@id": "#e873c9ad-67dc-4a50-9e4e-f9cb2258dd0c",
    "@type": "http://schema.org/GeoCoordinates",
    "latitude": "12.57989480160177",
    "longitude": "44.068643068110674",

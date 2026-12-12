@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -108,13 +108,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-11-03T12:39:51.327414+00:00",
-   "dateCreated": "2026-11-03T12:39:51.327414+00:00",
-   "dateModified": "2026-12-11 08:46:25.278762+00:00",
+   "datePublished": "2026-11-03 12:39:51.327414+00:00",
+   "dateCreated": "2026-11-03 12:39:51.327414+00:00",
+   "dateModified": "2026-11-08 14:23:13.914214+00:00",
    "contributor": [],
    "name": "Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal",
    "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2).",
-   "contentSize": 14174,
+   "contentSize": 23827,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/6707937e-4d37-41d6-bc15-32289858a7f1/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1.",
@@ -124,48 +124,172 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1b7d3ad5-2541-4fa9-83c8-7d566e6d34b7"
+     "@id": "https://w3id.org/ro-id/enrichment/18ad0973-0ff3-444a-a80b-3965b9ca56c3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1e6bf6b4-4f49-4ed4-b412-4405b8bef77c"
+     "@id": "https://w3id.org/ro-id/enrichment/1c4d418c-74a2-4668-956e-d6fede1bbe83"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/32f03840-f1a7-4c48-b1df-ae47e63a96e2"
+     "@id": "https://w3id.org/ro-id/enrichment/1c64219d-599e-4ec0-b14c-4cb1bf2836c9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/34445df0-85ee-4d1d-8205-effd7346ef03"
+     "@id": "https://w3id.org/ro-id/enrichment/1e541ea7-9d10-4314-b309-ae47dfce7bd9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/59ee3a28-dff9-441d-bbc6-4aac8c8147f5"
+     "@id": "https://w3id.org/ro-id/enrichment/2264c6ca-39e8-493f-8017-2229f1ec782e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/81807aa6-ab96-4ab4-9115-48b106270cb6"
+     "@id": "https://w3id.org/ro-id/enrichment/23d44905-84cf-487c-927e-c587daecbe7b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ac7db4fd-4c9f-462c-9286-567e965882ee"
+     "@id": "https://w3id.org/ro-id/enrichment/3118b55c-3fd0-4a2a-9129-9bb66b4b7999"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/dc2fac0a-25bf-4e96-b677-f00c10bf23e8"
+     "@id": "https://w3id.org/ro-id/enrichment/342108e1-715f-4fde-a8d3-2cc74bb82ae1"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f5d7b5e0-4146-4209-ab11-67dfbd35a688"
+     "@id": "https://w3id.org/ro-id/enrichment/371a7e6d-6136-4310-bb43-93972f97ad9b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f7b27a45-1d34-4983-96f6-c8066409091a"
+     "@id": "https://w3id.org/ro-id/enrichment/383d6c94-b0fb-4e9a-9404-d19f079697d2"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fa2a1876-1c82-420b-9a62-483ee92cdc9d"
+     "@id": "https://w3id.org/ro-id/enrichment/43466d97-e1e9-4397-bab7-36ecdf1a87da"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/46802f96-ed77-414a-8b5b-3df2d0892591"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/474045a9-78ce-4a57-b64f-d7b2c59f91d7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4b86aaf0-3403-4be1-abdf-27357731684a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/509e370a-3f24-47c1-be1c-c43659418dca"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5626196c-3a68-4f25-aad3-1e286b28c52e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5dc5ed11-8e8d-4467-a509-38b96f39f681"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/618427a1-ad3b-4cb6-bada-fa5f446ce8f8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/64d2b822-ad81-4773-90f0-34bebc74f3ba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/688598cc-cfc1-4a1a-bc1f-8c9ac84689c4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/774041b9-5362-4ad5-9911-2d7aff9104e0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/79908279-e6c3-41a4-a146-682d30e26563"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7e8aecc6-6098-412d-9fd6-eb0b3c1d09dc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/819ffe3f-63d6-4019-94e4-b432047ad06a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8350814d-f448-426f-935f-cf60bfd583d5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/83bd0c36-4b8d-4e39-923d-1aca5d90660b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e9460d4-62d3-4244-83e4-9496ff410571"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/922d5cdb-5112-4c62-9fbf-fe88ba870110"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c5210d1-f83d-4f92-8c99-d8f947e1286b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a31ff57f-c87c-494d-ac9b-f6581e5feeea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a3cc9225-0559-4b14-9216-e0167c30ea77"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a795ec73-81f4-47b8-ad44-5eaa173e9d97"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ae6a1330-8811-4b1e-8013-df4246cc6f53"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b166c7aa-8fe4-41a1-a599-934a7d9e4197"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b4c94992-adee-4881-b506-a960e97568c2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b6b1faf2-7c45-4044-b39a-6a7d4534d43f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b89e60f2-ad57-4976-93b8-6a63524cdff8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b9ad2128-2cd3-4bdd-b5a5-57edae033bc7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bd0d26be-38f6-4b21-9274-6f6148be02e5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c2ba3560-61e8-4dd4-b43d-1c1787058ec0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c2d2bc15-a34b-41d1-a80a-27c002390921"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ce1c0771-8037-4d54-88ad-61e4d713e9c6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ce59ad4c-7b95-4836-a18d-3dd18d01401e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d4cbf060-f55a-4cba-b9ee-45f4124424f0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d9b6c768-0d09-46c9-bc22-33f94cca71a2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dff0c59f-a8d5-4ae6-ac62-ff42e050b2d3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e0e71f6f-13b9-4ac4-bfa7-0c4abad0d6d0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e81c0eea-6235-4ec6-977e-c9ca58bdb1a8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e8295585-8d42-4dbb-ab1d-6d4c21a679cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/edde42fc-7f71-4277-851c-8cd6d736e601"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f3b96036-4e04-42de-b9ed-8a05d4844c4d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f7d1b759-9a01-482a-9fb3-27c5224cd962"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fd76b4bb-f3ee-4e24-9166-a568a1a543d2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ff6142f1-c7de-49b3-82e8-46e7ca17cb49"
     }
    ]
   },
@@ -174,14 +298,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.3390/app10062193",
@@ -198,20 +314,25 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/antonio-lopes-6gw0ccsv1z56"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:39:56.153493+00:00",
-   "dateCreated": "2026-11-03T12:39:56.153493+00:00",
-   "dateModified": "2026-11-03T12:39:56.153493+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/177a0e7d-d7a2-42ac-859c-488dea657559/download/",
+   "sdDatePublished": "2026-11-03 12:39:56.153493+00:00",
+   "dateCreated": "2026-11-03 12:39:56.153493+00:00",
+   "dateModified": "2026-11-03 12:40:01.135747+00:00",
+   "contentUrl": "https://doi.org/10.3390/app10062193",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2)."
   },
   {
    "@id": "https://id.crossref.org/contributor/marcia-matias-6gw0ccsv1z56",
    "foaf:givenName": "MÃ¡rcia",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "MÃ¡rcia Matias",
    "foaf:familyName": "Matias",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -221,7 +342,9 @@
   {
    "@id": "https://id.crossref.org/issn/2076-3417",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2076-3417",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "http://prismstandard.org/namespaces/basic/2.1/issn": "2076-3417",
    "name": "Applied Sciences",
    "bibo:issn": "2076-3417"
@@ -229,7 +352,9 @@
   {
    "@id": "https://id.crossref.org/contributor/antonio-lopes-6gw0ccsv1z56",
    "name": "AntÃ³nio Lopes",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "AntÃ³nio",
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-9357-7639"
@@ -255,10 +380,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:39:58.216687+00:00",
-   "dateCreated": "2026-11-03T12:39:58.216687+00:00",
-   "dateModified": "2026-11-03T12:39:58.216687+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/fb693698-5991-443a-96a1-6b6bf5904c3f/download/"
+   "sdDatePublished": "2026-11-03 12:39:58.216687+00:00",
+   "dateCreated": "2026-11-03 12:39:58.216687+00:00",
+   "dateModified": "2026-11-03 12:39:58.597615+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
@@ -279,10 +407,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:39:59.036697+00:00",
-   "dateCreated": "2026-11-03T12:39:59.036697+00:00",
-   "dateModified": "2026-11-03T12:39:59.036697+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/f5f7e187-3e5d-47ac-b6bc-2c50ddbc921a/download/"
+   "sdDatePublished": "2026-11-03 12:39:59.036697+00:00",
+   "dateCreated": "2026-11-03 12:39:59.036697+00:00",
+   "dateModified": "2026-11-03 12:39:59.433598+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
@@ -303,14 +434,19 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:39:59.864553+00:00",
-   "dateCreated": "2026-11-03T12:39:59.864553+00:00",
-   "dateModified": "2026-11-03T12:39:59.864553+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/c24faeaf-3409-4d8e-9dc2-28a3838056c7/download/"
+   "sdDatePublished": "2026-11-03 12:39:59.864553+00:00",
+   "dateCreated": "2026-11-03 12:39:59.864553+00:00",
+   "dateModified": "2026-11-03 12:40:00.265277+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
@@ -318,7 +454,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/3",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3373405"
    },
@@ -327,187 +465,602 @@
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/1",
    "https://schema.org/name": "Lisbon",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/product/1",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2"
-    }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2"
    },
+   "@type": [
+    "https://schema.org/Product"
+   ],
    "https://schema.org/keywords": "shortwave radiation blocking, surface radiation balance, reduction of UHI, intensity of the UHI, higher-albedo material, development of heat islands, effects of UHI, Lisbon City Hall, cloud cover data, facade of the building, Lisbon's climate, air temperature data, climate of Lisbon, south facade, north-south orientation, percentage of the facade, orientation north/south, collected data, monitoring of air temperature"
   },
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/4",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2262787"
    },
    "https://schema.org/name": "Tagus River"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1e6bf6b4-4f49-4ed4-b412-4405b8bef77c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/c2d2bc15-a34b-41d1-a80a-27c002390921",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.581227436823102",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.3",
+   "name": "asphalt"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b6b1faf2-7c45-4044-b39a-6a7d4534d43f",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.915094339622643",
+   "name": "south facade"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66a7819e-5ce4-4b6e-867e-739e637be663",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "City in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d9b6c768-0d09-46c9-bc22-33f94cca71a2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "61.038961038961034",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "meteorology",
+   "https://w3id.org/ro/terms/earth-science#score": "14.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/79908279-e6c3-41a4-a146-682d30e26563",
+   "https://w3id.org/ro/terms/earth-science#score": "8.7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "temperature",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.469314079422379"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e8295585-8d42-4dbb-ab1d-6d4c21a679cc",
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.857142857142858",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.5",
+   "name": "facade"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4b86aaf0-3403-4be1-abdf-27357731684a",
+   "name": "As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "30.859375",
+   "https://w3id.org/ro/terms/earth-science#score": "15.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ce1c0771-8037-4d54-88ad-61e4d713e9c6",
+   "https://w3id.org/ro/terms/earth-science#score": "10.4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.515042117930202",
+   "name": "facade"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e9460d4-62d3-4244-83e4-9496ff410571",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "radiation",
+   "https://w3id.org/ro/terms/earth-science#score": "7.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.02527075812274"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ce59ad4c-7b95-4836-a18d-3dd18d01401e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Economy, business and finance/Economy/Macro economics/Budgets and budgeting",
+   "name": "Budgets and budgeting"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/688598cc-cfc1-4a1a-bc1f-8c9ac84689c4",
+   "name": "Methodology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a95d807d-d8a7-4cf7-8308-d24e699a9c5a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d8119e7f-8d00-4392-a064-0056480bc110",
+   "name": "Extreme heat",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3cc9225-0559-4b14-9216-e0167c30ea77",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "physics",
+   "https://w3id.org/ro/terms/earth-science#normScore": "38.96103896103896",
+   "https://w3id.org/ro/terms/earth-science#score": "9.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b9ad2128-2cd3-4bdd-b5a5-57edae033bc7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Funding",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/186d4be6-7c1e-4e15-a0ce-0a22f89caec2"
+    "@id": "https://w3id.org/ro-id/enrichment/a2f8e25d-244c-42cb-baa1-4bfc7073f178"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/dc2fac0a-25bf-4e96-b677-f00c10bf23e8",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
+   "@id": "https://w3id.org/ro-id/enrichment/509e370a-3f24-47c1-be1c-c43659418dca",
+   "name": "Climate Hazard",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4652e69e-80ad-4042-80a7-a438f5fa7276"
+    "@id": "https://w3id.org/ro-id/enrichment/d8119e7f-8d00-4392-a064-0056480bc110"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/85a0fb2d-7419-4c4c-b2b1-6e5c2c562975",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/819ffe3f-63d6-4019-94e4-b432047ad06a",
+   "name": "relative humidity",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.714285714285714",
+   "https://w3id.org/ro/terms/earth-science#score": "4.5"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/34445df0-85ee-4d1d-8205-effd7346ef03",
+   "@id": "https://w3id.org/ro-id/enrichment/1c64219d-599e-4ec0-b14c-4cb1bf2836c9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "temperature",
+   "https://w3id.org/ro/terms/earth-science#score": "6.3",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/383d6c94-b0fb-4e9a-9404-d19f079697d2",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/5b7d9129-8ad3-4c51-9748-9c03b501cdae"
+    "@id": "https://w3id.org/ro-id/enrichment/246d7433-7f20-42e5-a471-e1fd67ba1aea"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/81807aa6-ab96-4ab4-9115-48b106270cb6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/85a0fb2d-7419-4c4c-b2b1-6e5c2c562975"
-   },
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4652e69e-80ad-4042-80a7-a438f5fa7276",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/32f03840-f1a7-4c48-b1df-ae47e63a96e2",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/1458e2c3-cfb0-4f88-b226-f37d542754c4"
-   },
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f5d7b5e0-4146-4209-ab11-67dfbd35a688",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f65e06dd-91da-4bb0-b765-e1938e000299"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Geographical Scope"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f3d88d5c-96f7-4c5e-a2f2-5ab10f1aa902",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/fa2a1876-1c82-420b-9a62-483ee92cdc9d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/52e27764-d5fa-45ce-85da-f26248c24b4a"
-   },
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ac7db4fd-4c9f-462c-9286-567e965882ee",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f3d88d5c-96f7-4c5e-a2f2-5ab10f1aa902"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/5b7d9129-8ad3-4c51-9748-9c03b501cdae",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e6a3be0a-9002-4b79-81f7-4d556d9577a3",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/1b7d3ad5-2541-4fa9-83c8-7d566e6d34b7",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e6a3be0a-9002-4b79-81f7-4d556d9577a3"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Stakeholders"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/01ffe310-ea38-41df-87f3-fd5602b323cc",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/5dc5ed11-8e8d-4467-a509-38b96f39f681",
+   "name": "at 7:00 p.m.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f7b27a45-1d34-4983-96f6-c8066409091a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/01ffe310-ea38-41df-87f3-fd5602b323cc"
+   "@id": "https://w3id.org/ro-id/enrichment/e0e71f6f-13b9-4ac4-bfa7-0c4abad0d6d0",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
    },
-   "name": "Knowledge Sector (EEA)"
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   },
+   "name": "Lisbon"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1458e2c3-cfb0-4f88-b226-f37d542754c4",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/c2ba3560-61e8-4dd4-b43d-1c1787058ec0",
+   "name": "floor",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.97954271961492"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/186d4be6-7c1e-4e15-a0ce-0a22f89caec2",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/02865dbc-72d3-4718-b71d-721533ef450e",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/59ee3a28-dff9-441d-bbc6-4aac8c8147f5",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/342108e1-715f-4fde-a8d3-2cc74bb82ae1",
+   "name": "Knowledge Sector (EEA)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/02865dbc-72d3-4718-b71d-721533ef450e"
+    "@id": "https://w3id.org/ro-id/enrichment/be63bafb-1ffd-4cfe-af89-6cf0ba7d15fc"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/f65e06dd-91da-4bb0-b765-e1938e000299",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/43466d97-e1e9-4397-bab7-36ecdf1a87da",
+   "name": "radiation balance",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.50943396226415",
+   "https://w3id.org/ro/terms/earth-science#score": "7.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6e49c044-4782-4ada-913b-b60c3609e342",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Data on climate"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/371a7e6d-6136-4310-bb43-93972f97ad9b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "city",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.294825511432009",
+   "https://w3id.org/ro/terms/earth-science#score": "4.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/474045a9-78ce-4a57-b64f-d7b2c59f91d7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.95238095238095",
+   "https://w3id.org/ro/terms/earth-science#score": "4.6",
+   "name": "asphalt"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fd76b4bb-f3ee-4e24-9166-a568a1a543d2",
+   "name": "Geosciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/922d5cdb-5112-4c62-9fbf-fe88ba870110",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2e1b113b-9721-4ba9-910c-a29af6c24e68"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/774041b9-5362-4ad5-9911-2d7aff9104e0",
+   "name": "incident solar radiation",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "23.113207547169814"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/46802f96-ed77-414a-8b5b-3df2d0892591",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.1",
+   "name": "case",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.34055354993983"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/23d44905-84cf-487c-927e-c587daecbe7b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "radiation budget",
+   "https://w3id.org/ro/terms/earth-science#normScore": "21.698113207547166",
+   "https://w3id.org/ro/terms/earth-science#score": "9.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b4c94992-adee-4881-b506-a960e97568c2",
+   "name": "Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "17.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.1796875"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a95d807d-d8a7-4cf7-8308-d24e699a9c5a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Case Study"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7e8aecc6-6098-412d-9fd6-eb0b3c1d09dc",
+   "name": "tile floor",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "10.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "24.764150943396228"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a31ff57f-c87c-494d-ac9b-f6581e5feeea",
+   "name": "air temperature",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "20.71428571428571",
+   "https://w3id.org/ro/terms/earth-science#score": "8.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c125437d-d7ad-439f-a997-295ff38a7fd1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/52e27764-d5fa-45ce-85da-f26248c24b4a",
+   "@id": "https://w3id.org/ro-id/enrichment/0841d78a-7089-4ad4-bbc0-cb1cf824c30b",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.294825511432009",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.4",
+   "name": "weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e81c0eea-6235-4ec6-977e-c9ca58bdb1a8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.664259927797831",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "Lisbon",
+   "https://w3id.org/ro/terms/earth-science#score": "7.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/246d7433-7f20-42e5-a471-e1fd67ba1aea",
    "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6ff5d6b-152e-45b1-98a4-70b0d0fb5da2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge and Behavioural Change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/04fc233a-79c1-4321-8b09-856b5bf22c2a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e541ea7-9d10-4314-b309-ae47dfce7bd9",
+   "name": "Earth Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1c4d418c-74a2-4668-956e-d6fede1bbe83",
+   "name": "Lisbon",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.619047619047619",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3118b55c-3fd0-4a2a-9129-9bb66b4b7999",
+   "name": "relative humidity",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.460890493381466"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a2f8e25d-244c-42cb-baa1-4bfc7073f178",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b166c7aa-8fe4-41a1-a599-934a7d9e4197",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.142857142857142",
+   "name": "radiation",
+   "https://w3id.org/ro/terms/earth-science#score": "5.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2e1b113b-9721-4ba9-910c-a29af6c24e68",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Urban"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/83bd0c36-4b8d-4e39-923d-1aca5d90660b",
+   "name": "User Needs (RAST)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6e49c044-4782-4ada-913b-b60c3609e342"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8350814d-f448-426f-935f-cf60bfd583d5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.7",
+   "name": "pyrgeometer",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.859205776173283"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/edde42fc-7f71-4277-851c-8cd6d736e601",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "name": "Urban Canyon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bd0d26be-38f6-4b21-9274-6f6148be02e5",
+   "name": "Portugal Urban",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9c5210d1-f83d-4f92-8c99-d8f947e1286b",
+   "https://w3id.org/ro/terms/earth-science#path": "Science and technology/Natural science/Meteorology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Meteorology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/be63bafb-1ffd-4cfe-af89-6cf0ba7d15fc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Urban sustainability"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b89e60f2-ad57-4976-93b8-6a63524cdff8",
+   "name": "at 1:00 p.m.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5626196c-3a68-4f25-aad3-1e286b28c52e",
+   "name": "Atmospheric Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f7d1b759-9a01-482a-9fb3-27c5224cd962",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Weather",
+   "name": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/618427a1-ad3b-4cb6-bada-fa5f446ce8f8",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c6ff5d6b-152e-45b1-98a4-70b0d0fb5da2"
+   },
+   "name": "Key Type Measures"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ae6a1330-8811-4b1e-8013-df4246cc6f53",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.257521058965101",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.2",
+   "name": "solar radiation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dff0c59f-a8d5-4ae6-ac62-ff42e050b2d3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/04fc233a-79c1-4321-8b09-856b5bf22c2a"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2264c6ca-39e8-493f-8017-2229f1ec782e",
+   "name": "sidewalk",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.257521058965101"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f3b96036-4e04-42de-b9ed-8a05d4844c4d",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "at 9:00 a.m."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d4cbf060-f55a-4cba-b9ee-45f4124424f0",
+   "name": "Policy Scale",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c125437d-d7ad-439f-a997-295ff38a7fd1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/64d2b822-ad81-4773-90f0-34bebc74f3ba",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/66a7819e-5ce4-4b6e-867e-739e637be663"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/18ad0973-0ff3-444a-a80b-3965b9ca56c3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ff6142f1-c7de-49b3-82e8-46e7ca17cb49",
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.96093749999999",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "17.9",
+   "name": "Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a795ec73-81f4-47b8-ad44-5eaa173e9d97",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Physical Geography and Environmental Geoscience"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Esteban Gonzalez"
   }
  ]

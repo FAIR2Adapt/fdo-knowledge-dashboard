@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -112,13 +112,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-11-02T16:18:46.028977+00:00",
-   "dateCreated": "2026-11-02T16:18:46.028977+00:00",
-   "dateModified": "2026-12-10 22:39:46.653439+00:00",
+   "datePublished": "2026-11-02 16:18:46.028977+00:00",
+   "dateCreated": "2026-11-02 16:18:46.028977+00:00",
+   "dateModified": "2026-11-03 04:54:00.646643+00:00",
    "contributor": [],
    "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal",
    "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance.",
-   "contentSize": 14042,
+   "contentSize": 25152,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7.",
@@ -128,48 +128,181 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0aab7535-c981-48aa-9177-eb28860fd950"
+     "@id": "https://w3id.org/ro-id/enrichment/05a56d10-c3d2-4d67-a2d2-6ede833d0357"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0b6cab6e-fabc-4a63-84ca-22ac242fbc7e"
+     "@id": "https://w3id.org/ro-id/enrichment/075785fc-7b39-458a-bd75-57ce15f53985"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/659ca68f-497f-4e43-be3f-72f4881eae53"
+     "@id": "https://w3id.org/ro-id/enrichment/0aa783cd-4466-4327-a4f0-783a04f77ebd"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/690dc57b-b75f-43e3-bc90-b814f12e8b91"
+     "@id": "https://w3id.org/ro-id/enrichment/0e047e59-0c21-447e-87e6-ff9e84149a2a"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8550226b-f6d7-43c0-b5e9-5067e5497a17"
+     "@id": "https://w3id.org/ro-id/enrichment/11c694bd-453f-4578-875a-1bab32f24bdb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c0600a57-6fbb-4c23-ab8b-2fc2914d7ecd"
+     "@id": "https://w3id.org/ro-id/enrichment/1858fd5e-cd60-4705-91f3-26c1890d8223"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c959e9fe-93e4-48cc-9cba-47fd17887370"
+     "@id": "https://w3id.org/ro-id/enrichment/1da3ebef-f584-4f59-8309-b711b0f80224"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/cb1ddafc-b1c4-4892-baaa-db5fddb51216"
+     "@id": "https://w3id.org/ro-id/enrichment/298ed2cb-eb43-40dd-b302-b7f32a373409"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d7dafda7-8c60-4903-ad7e-cdf3475391d1"
+     "@id": "https://w3id.org/ro-id/enrichment/373a53e3-c905-4086-b2b1-dd84135ab242"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f3313701-65bc-4ee1-8dfc-85e350638fff"
+     "@id": "https://w3id.org/ro-id/enrichment/3d7c17b1-dd1c-4bb3-bfcd-cae10f02dadd"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/fac5769e-7771-4e1e-86d7-bdc2b735b499"
+     "@id": "https://w3id.org/ro-id/enrichment/3eb663d9-62b4-4004-9810-ba76aaa16387"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4168218d-f4ae-4490-b923-61dc7f1df304"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4223a991-4e19-4812-a5af-5b630f37f019"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4332c598-bcbd-44b1-a3a6-12c90e977359"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4513531e-6036-411e-b406-e10a57ffbffd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/45e7dad3-0ba8-4bde-a203-3eddc3511864"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4f60a8b6-8357-42e5-8dd7-1046bbdca1b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5065e2de-f57c-431a-97ef-0ef9fdcee65b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/52246fe4-00d0-4e5e-bcc9-fce3102579b0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5746ac66-a937-4039-8d94-a01b80ea32b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5768c6b1-39a5-439e-89dc-fe7910b69ed7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5936c957-3af2-49fd-bddd-0ccb6afca127"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5e2eda92-e972-4c59-9720-e092476c7ffe"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5eb983d3-e096-4978-b23d-8f35a5c93536"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/615ed33f-9370-4267-ab49-0dcfea758319"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6655d7f7-f567-41e4-a6c4-15d459d9a09b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/68a6baec-57c6-45fd-98f0-0a27e96ac99e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6afb97f2-72eb-4ef8-a779-0364b02063d8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6c92ba29-9519-4a89-bebb-11d0b32235df"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6f1ea6c4-976d-409b-8ecd-06b93eb9c934"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/73a21a68-6789-4e72-816d-c3d520c696ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/758d13dc-adad-4d4a-aaa0-e9526169fb0b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/774368ee-f65b-4065-8191-077e5b970f44"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/79b48b2e-7d24-43d6-a50b-2c6289bc5cdb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7be2acdc-1d24-4a0c-af94-6ede0880c895"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7ca7b892-a8b6-4e0e-b52a-a653dfcae543"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/80d6fd5b-36fb-4468-ab9c-5ae9afc79584"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8f2bb3ab-e339-4b5e-8d04-f7a90d4da166"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97e33e56-461b-4f9a-b0e8-0b828a015d29"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/993fa035-d9da-430c-a315-af7f5b446585"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/99d011dc-ce54-43bf-a788-32b0071a9661"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a4718fc1-c93d-44cc-a78b-1e8ae1036852"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a4dd3533-5d4f-4554-9288-a5241a90697c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a7c9b5aa-8b93-4904-ad29-45981ff2b13a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/af2db603-c802-41f4-8438-631fe1aa4026"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b3f7f47e-aaa0-41fe-a3b4-a7c56795b8b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b73ff3f5-9119-4e5e-a3de-d69b7388f7be"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b76cd3c0-cc94-4dd5-8f2b-2d4651a535a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b77962c7-45d8-41b6-b7c5-28a40db65e0f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bb680481-da4a-4927-b509-cab21e8246a5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c21dcb66-45df-43c8-98be-f0711f139ef4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c254f066-f10a-4fdd-8f80-e399fb47d59f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c43527a7-4090-42e5-92a6-2b9d67ab12b5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c680cfb4-5277-482b-b5c2-eb06c11f9131"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e7c247be-0e0e-44ee-aefd-daa7d8633461"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e9be5a36-da6c-42bc-b549-9a63e2ac54af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fd5c144a-5de1-44f4-b6f7-bb1754427abc"
     }
    ]
   },
@@ -178,14 +311,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.3390/su15021064",
@@ -202,20 +327,25 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-02T16:18:50.524828+00:00",
-   "dateCreated": "2026-11-02T16:18:50.524828+00:00",
-   "dateModified": "2026-11-02T16:18:50.524828+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/14617fb7-2f85-43b6-90c8-5b7ad882dd66/download/",
+   "sdDatePublished": "2026-11-02 16:18:50.524828+00:00",
+   "dateCreated": "2026-11-02 16:18:50.524828+00:00",
+   "dateModified": "2026-11-02 16:18:56.461901+00:00",
+   "contentUrl": "https://doi.org/10.3390/su15021064",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance."
   },
   {
    "@id": "https://id.crossref.org/contributor/filipa-ferreira-1ggaqo109i3q2",
    "foaf:givenName": "Filipa",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0001-9616-295X"
    },
@@ -225,7 +355,9 @@
   {
    "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2",
    "name": "Cristina Matos Silva",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:familyName": "Silva",
    "foaf:givenName": "Cristina Matos",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -237,7 +369,9 @@
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0003-1335-0635"
    },
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "JosÃ© Saldanha Matos",
    "foaf:givenName": "JosÃ© Saldanha",
    "foaf:familyName": "Matos"
@@ -245,7 +379,9 @@
   {
    "@id": "https://id.crossref.org/issn/2071-1050",
    "http://prismstandard.org/namespaces/basic/2.1/issn": "2071-1050",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "name": "Sustainability",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2071-1050",
    "bibo:issn": "2071-1050"
@@ -253,7 +389,9 @@
   {
    "@id": "https://id.crossref.org/contributor/maria-luiza-santos-1ggaqo109i3q2",
    "foaf:givenName": "Maria LuÃ­za",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Maria LuÃ­za Santos",
    "foaf:familyName": "Santos"
   },
@@ -276,10 +414,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-02T16:18:52.883009+00:00",
-   "dateCreated": "2026-11-02T16:18:52.883009+00:00",
-   "dateModified": "2026-11-02T16:18:52.883009+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/5ce960ff-b77c-4025-9136-c966595e6349/download/"
+   "sdDatePublished": "2026-11-02 16:18:52.883009+00:00",
+   "dateCreated": "2026-11-02 16:18:52.883009+00:00",
+   "dateModified": "2026-11-02 16:18:53.186176+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
@@ -300,10 +441,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-02T16:18:53.549732+00:00",
-   "dateCreated": "2026-11-02T16:18:53.549732+00:00",
-   "dateModified": "2026-11-02T16:18:53.549732+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/dc33f4ff-d172-4daf-a755-3b2939d97b2b/download/"
+   "sdDatePublished": "2026-11-02 16:18:53.549732+00:00",
+   "dateCreated": "2026-11-02 16:18:53.549732+00:00",
+   "dateModified": "2026-11-02 16:18:53.951783+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
@@ -324,10 +468,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-02T16:18:54.345368+00:00",
-   "dateCreated": "2026-11-02T16:18:54.345368+00:00",
-   "dateModified": "2026-11-02T16:18:54.345368+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/e21c6aa7-7fb1-45bf-bb00-e5197f039e02/download/"
+   "sdDatePublished": "2026-11-02 16:18:54.345368+00:00",
+   "dateCreated": "2026-11-02 16:18:54.345368+00:00",
+   "dateModified": "2026-11-02 16:18:54.740553+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
@@ -348,47 +495,39 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-02T16:18:55.137833+00:00",
-   "dateCreated": "2026-11-02T16:18:55.137833+00:00",
-   "dateModified": "2026-11-02T16:18:55.137833+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/3b54c10e-0bbe-4c13-b573-b0d17b599012/download/"
+   "sdDatePublished": "2026-11-02 16:18:55.137833+00:00",
+   "dateCreated": "2026-11-02 16:18:55.137833+00:00",
+   "dateModified": "2026-11-02 16:18:55.526917+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/product/1",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/4"
-    }
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/4"
+   },
+   "@type": [
+    "https://schema.org/Product"
    ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "rainfall water retention, winter temperature, Gr slope, intensives Gr, green roof, peak runoff flow, runoff delay, rainfall retention value, test beds characteristic, pilot unit, GR test beds, rainfall type, rainfall measurement, GR configuration, climate type, roof feature, Mediterranean climate, runoff coefficient, rainfall retention, retention value, reported value",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   }
+   "https://schema.org/keywords": "rainfall water retention, winter temperature, Gr slope, intensives Gr, green roof, peak runoff flow, runoff delay, rainfall retention value, test beds characteristic, pilot unit, GR test beds, rainfall type, rainfall measurement, GR configuration, climate type, roof feature, Mediterranean climate, runoff coefficient, rainfall retention, retention value, reported value"
   },
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/1",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Lisbon"
   },
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/3",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Europe",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6255148"
@@ -399,12 +538,16 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6542127"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Palermo"
   },
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/2",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Basel",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/7285161"
@@ -413,158 +556,601 @@
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/spatial/5",
    "https://schema.org/name": "Mediterranean Sea",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/363196"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c0600a57-6fbb-4c23-ab8b-2fc2914d7ecd",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/b3f7f47e-aaa0-41fe-a3b4-a7c56795b8b9",
+   "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "60.95661846496106",
+   "https://w3id.org/ro/terms/earth-science#score": "54.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b73ff3f5-9119-4e5e-a3de-d69b7388f7be",
+   "name": "Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.568409343715238",
+   "https://w3id.org/ro/terms/earth-science#score": "10.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/99d011dc-ce54-43bf-a788-32b0071a9661",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "12.5",
+   "name": "pilot green roofs",
+   "https://w3id.org/ro/terms/earth-science#normScore": "27.41228070175439"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/79b48b2e-7d24-43d6-a50b-2c6289bc5cdb",
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.366533864541832",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "attenuation",
+   "https://w3id.org/ro/terms/earth-science#score": "6.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6655d7f7-f567-41e4-a6c4-15d459d9a09b",
+   "https://w3id.org/ro/terms/earth-science#score": "8.3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "18.201754385964918",
+   "name": "Lisbon Lisbon University"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eadec298-ccd9-4e4e-ad62-5e17425703ef",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Flooding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/80d6fd5b-36fb-4468-ab9c-5ae9afc79584",
+   "https://w3id.org/ro/terms/earth-science#normScore": "21.710526315789476",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.9",
+   "name": "runoff delay"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/075785fc-7b39-458a-bd75-57ce15f53985",
+   "name": "RCW",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.853658536585366"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c254f066-f10a-4fdd-8f80-e399fb47d59f",
+   "name": "pilot",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.038512616201859",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/758d13dc-adad-4d4a-aaa0-e9526169fb0b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "attenuation",
+   "https://w3id.org/ro/terms/earth-science#score": "5.4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.97560975609756"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4168218d-f4ae-4490-b923-61dc7f1df304",
+   "https://w3id.org/ro/terms/earth-science#score": "3.5",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.31372549019608",
+   "name": "biology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/05a56d10-c3d2-4d67-a2d2-6ede833d0357",
+   "https://w3id.org/ro/terms/earth-science#path": "Weather/Weather statistic",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Weather statistic"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/993fa035-d9da-430c-a315-af7f5b446585",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/39b96bf4-4449-4af1-b432-8a94fcc0e4df"
+    "@id": "https://w3id.org/ro-id/enrichment/1b572021-b20b-44d3-8351-0125143ffaf0"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0aab7535-c981-48aa-9177-eb28860fd950",
+   "@id": "https://w3id.org/ro-id/enrichment/97e33e56-461b-4f9a-b0e8-0b828a015d29",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.00877192982456",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "substrate moisture",
+   "https://w3id.org/ro/terms/earth-science#score": "7.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1da3ebef-f584-4f59-8309-b711b0f80224",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.483399734395752",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "equipment",
+   "https://w3id.org/ro/terms/earth-science#score": "9.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1b572021-b20b-44d3-8351-0125143ffaf0",
+   "name": "Water",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/af2db603-c802-41f4-8438-631fe1aa4026",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "holding",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.9760956175298805",
+   "https://w3id.org/ro/terms/earth-science#score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7ca7b892-a8b6-4e0e-b52a-a653dfcae543",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4513531e-6036-411e-b406-e10a57ffbffd",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environmental Engineering"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5eb983d3-e096-4978-b23d-8f35a5c93536",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/45e7dad3-0ba8-4bde-a203-3eddc3511864",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.666666666666668",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.6",
+   "name": "pilot unit"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/615ed33f-9370-4267-ab49-0dcfea758319",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "27.47497219132369",
+   "name": "The pilot units were installed at Instituto Superior Técnico campus of Lisbon University.",
+   "https://w3id.org/ro/terms/earth-science#score": "24.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5cddc6a5-88da-4f57-95ea-2662fa9f1d0f",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/169cff0c-8700-4e6e-a973-ad0ae84488db"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4223a991-4e19-4812-a5af-5b630f37f019",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cb813e38-67e5-460d-885f-a3980bdbffbd"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/11c694bd-453f-4578-875a-1bab32f24bdb",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Physical Geography and Environmental Geoscience"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7be2acdc-1d24-4a0c-af94-6ede0880c895",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   },
+   "name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6be5411c-427e-42ba-a2b5-bb038618e623",
+   "name": "Case Study",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4332c598-bcbd-44b1-a3a6-12c90e977359",
+   "name": "green roof",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.869918699186993",
+   "https://w3id.org/ro/terms/earth-science#score": "8.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c43527a7-4090-42e5-92a6-2b9d67ab12b5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "drainage",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.577689243027889"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b76cd3c0-cc94-4dd5-8f2b-2d4651a535a7",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "meteorology",
+   "https://w3id.org/ro/terms/earth-science#score": "5.1",
+   "https://w3id.org/ro/terms/earth-science#normScore": "50.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1858fd5e-cd60-4705-91f3-26c1890d8223",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "between Mar-2021 and Jul-2021"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c21dcb66-45df-43c8-98be-f0711f139ef4",
+   "name": "unit",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.008130081300813"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/52246fe4-00d0-4e5e-bcc9-fce3102579b0",
+   "name": "Lisbon University",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/251c08e8-cf32-4c46-b3d3-27c7fced2eb2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Not reported/ Unknown"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0aa783cd-4466-4327-a4f0-783a04f77ebd",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Engineering"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5746ac66-a937-4039-8d94-a01b80ea32b1",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.46341463414634",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "8.1",
+   "name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f2bb3ab-e339-4b5e-8d04-f7a90d4da166",
    "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/86877a15-7e61-4d14-8c69-43ab4cf10d8b"
+    "@id": "https://w3id.org/ro-id/enrichment/76f1eb7e-24f2-401d-9646-cde16e7ead2c"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/cb1ddafc-b1c4-4892-baaa-db5fddb51216",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ece1dfda-4a3e-4d6e-be72-62cab0dd31f6"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding"
+   "@id": "https://w3id.org/ro-id/enrichment/fd5c144a-5de1-44f4-b6f7-bb1754427abc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.4",
+   "name": "Lisbon",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.483399734395752"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/690dc57b-b75f-43e3-bc90-b814f12e8b91",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard",
+   "@id": "https://w3id.org/ro-id/enrichment/5e2eda92-e972-4c59-9720-e092476c7ffe",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.585365853658535",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.7",
+   "name": "Mediterranean climate"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c680cfb4-5277-482b-b5c2-eb06c11f9131",
+   "name": "substrate",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.243902439024389"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e7c247be-0e0e-44ee-aefd-daa7d8633461",
+   "name": "Geographical Scope",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9356e238-e97d-4f77-971a-f1e5a8ce1570"
+    "@id": "https://w3id.org/ro-id/enrichment/45eef68d-cb20-443d-a3a6-587e354e347a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/659ca68f-497f-4e43-be3f-72f4881eae53",
+   "@id": "https://w3id.org/ro-id/enrichment/bb680481-da4a-4927-b509-cab21e8246a5",
+   "name": "substrate",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.0929614873838",
+   "https://w3id.org/ro/terms/earth-science#score": "7.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a7c9b5aa-8b93-4904-ad29-45981ff2b13a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3d7c17b1-dd1c-4bb3-bfcd-cae10f02dadd",
+   "name": "Methodology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/79376fab-e5e1-4730-b082-de57f63e0f65"
+    "@id": "https://w3id.org/ro-id/enrichment/6be5411c-427e-42ba-a2b5-bb038618e623"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6412266f-79ad-46cd-954c-adf785a1e7d8",
+   "name": "Water management",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0e047e59-0c21-447e-87e6-ff9e84149a2a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b77962c7-45d8-41b6-b7c5-28a40db65e0f",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Weather",
+   "https://w3id.org/ro/terms/earth-science#path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4718fc1-c93d-44cc-a78b-1e8ae1036852",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/6412266f-79ad-46cd-954c-adf785a1e7d8"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8550226b-f6d7-43c0-b5e9-5067e5497a17",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/01eb8a62-15a7-46ce-8dcb-1b6f6c2665b4"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/45eef68d-cb20-443d-a3a6-587e354e347a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "City in Portugal"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4a1db554-3cfb-4faf-b59d-46ad9e772b2d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/68a6baec-57c6-45fd-98f0-0a27e96ac99e",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.436918990703852",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.6",
+   "name": "delay"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0b6cab6e-fabc-4a63-84ca-22ac242fbc7e",
+   "@id": "https://w3id.org/ro-id/enrichment/6afb97f2-72eb-4ef8-a779-0364b02063d8",
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "overflow",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.374501992031873"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4f60a8b6-8357-42e5-8dd7-1046bbdca1b1",
+   "name": "RCW",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e9be5a36-da6c-42bc-b549-9a63e2ac54af",
+   "name": "Geosciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a4dd3533-5d4f-4554-9288-a5241a90697c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "from 2 to 18 min"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6f1ea6c4-976d-409b-8ecd-06b93eb9c934",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ef4b99ef-cea3-4387-8eae-883ddf2f96fd"
+    "@id": "https://w3id.org/ro-id/enrichment/449a8d05-530a-4a5f-90dd-22f2df885645"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/01eb8a62-15a7-46ce-8dcb-1b6f6c2665b4",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/5936c957-3af2-49fd-bddd-0ccb6afca127",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ],
+   "name": "Instituto Superior Técnico"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/fac5769e-7771-4e1e-86d7-bdc2b735b499",
+   "@id": "https://w3id.org/ro-id/enrichment/16655914-d9e8-49f8-b0aa-20eacb01424e",
+   "name": "No policy or regulation",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/449a8d05-530a-4a5f-90dd-22f2df885645",
+   "name": "Identification of adaptation options",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cb813e38-67e5-460d-885f-a3980bdbffbd",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Structural/physical: Ecosystem-based"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/373a53e3-c905-4086-b2b1-dd84135ab242",
+   "name": "Mediterranean climate",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.49933598937583"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/76f1eb7e-24f2-401d-9646-cde16e7ead2c",
+   "name": "Nature-based Solutions and Ecosystem-based Approach",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5065e2de-f57c-431a-97ef-0ef9fdcee65b",
+   "name": "Greece",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3eb663d9-62b4-4004-9810-ba76aaa16387",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.577689243027889",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "memory",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5768c6b1-39a5-439e-89dc-fe7910b69ed7",
+   "name": "Climate Hazard",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/56dc160b-263c-45dc-893a-f9e6e92fc89b"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/39b96bf4-4449-4af1-b432-8a94fcc0e4df",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7534ea21-b579-47ca-b012-0d12624a4e04",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ef4b99ef-cea3-4387-8eae-883ddf2f96fd",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ece1dfda-4a3e-4d6e-be72-62cab0dd31f6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/56e0b089-244f-49a2-aefa-103d84022eb1",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f3313701-65bc-4ee1-8dfc-85e350638fff",
-   "name": "IPCC",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/56e0b089-244f-49a2-aefa-103d84022eb1"
+    "@id": "https://w3id.org/ro-id/enrichment/eadec298-ccd9-4e4e-ad62-5e17425703ef"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c959e9fe-93e4-48cc-9cba-47fd17887370",
+   "@id": "https://w3id.org/ro-id/enrichment/298ed2cb-eb43-40dd-b302-b7f32a373409",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/73a21a68-6789-4e72-816d-c3d520c696ae",
+   "name": "Policy Scale",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4a1db554-3cfb-4faf-b59d-46ad9e772b2d"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
+    "@id": "https://w3id.org/ro-id/enrichment/16655914-d9e8-49f8-b0aa-20eacb01424e"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/56dc160b-263c-45dc-893a-f9e6e92fc89b",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/6c92ba29-9519-4a89-bebb-11d0b32235df",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "construction industry",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.686274509803923",
+   "https://w3id.org/ro/terms/earth-science#score": "1.6"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/86877a15-7e61-4d14-8c69-43ab4cf10d8b",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/79376fab-e5e1-4730-b082-de57f63e0f65",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9356e238-e97d-4f77-971a-f1e5a8ce1570",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d7dafda7-8c60-4903-ad7e-cdf3475391d1",
+   "@id": "https://w3id.org/ro-id/enrichment/774368ee-f65b-4065-8191-077e5b970f44",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7534ea21-b579-47ca-b012-0d12624a4e04"
+    "@id": "https://w3id.org/ro-id/enrichment/251c08e8-cf32-4c46-b3d3-27c7fced2eb2"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
+   "name": "Funding"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/169cff0c-8700-4e6e-a973-ad0ae84488db",
+   "name": "Academia/ Research Institutions",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
    "name": "Esteban Gonzalez",
-   "@type": "http://xmlns.com/foaf/0.1/Agent"
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ]
   }
  ]
 }

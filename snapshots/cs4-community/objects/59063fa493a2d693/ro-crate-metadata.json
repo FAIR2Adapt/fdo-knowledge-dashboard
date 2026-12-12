@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -108,13 +108,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-11-03T14:19:58.578427+00:00",
-   "dateCreated": "2026-11-03T14:19:58.578427+00:00",
-   "dateModified": "2026-12-11 08:47:56.966461+00:00",
+   "datePublished": "2026-11-03 14:19:58.578427+00:00",
+   "dateCreated": "2026-11-03 14:19:58.578427+00:00",
+   "dateModified": "2026-11-06 04:58:03.453527+00:00",
    "contributor": [],
    "name": "Weather and climate versus mortality in Lisbon (Portugal) since the 19th century",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures.",
-   "contentSize": 15281,
+   "contentSize": 27949,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Weather and climate versus mortality in Lisbon (Portugal) since the 19th century.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a.",
@@ -124,48 +124,187 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/711f8ce9-67c3-4f3a-bb1c-6a5787ea7541"
+     "@id": "https://w3id.org/ro-id/enrichment/028ad45d-0698-444f-b192-65c3709eef4f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/71ac1622-eede-4ce1-a6ee-e1d6ba1e74a6"
+     "@id": "https://w3id.org/ro-id/enrichment/07ee8746-56d7-429a-801b-62598d06ba4e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7bdc9280-1337-4ff8-b32c-0147a43b4a49"
+     "@id": "https://w3id.org/ro-id/enrichment/08556cb9-e852-419d-80e5-1751581027fa"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7da45276-f8d8-4763-b857-c162c93e8edb"
+     "@id": "https://w3id.org/ro-id/enrichment/086bc711-63e0-470b-84c5-c8973f77be78"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/7e0a6d18-550e-432c-8cef-c45beb7735a6"
+     "@id": "https://w3id.org/ro-id/enrichment/08fbeaf2-5c78-4017-83b5-3fd2d273c616"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/8b7c4013-a089-4f51-96c1-329ebc251133"
+     "@id": "https://w3id.org/ro-id/enrichment/0de83b47-8cb7-47c1-bc1a-539d21b17630"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/9077fca9-a396-4f2b-9bf5-2b2940928134"
+     "@id": "https://w3id.org/ro-id/enrichment/103038b0-d2d3-4b62-9833-0502abb63fef"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/a7bf57e0-2544-4116-ae14-2d1845b66c9f"
+     "@id": "https://w3id.org/ro-id/enrichment/1299536f-22e0-4eb0-8176-af5cfbc1e991"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c4ecdfab-6572-45fb-9ba8-6da2ac7cee7e"
+     "@id": "https://w3id.org/ro-id/enrichment/1401335e-1375-4858-ba2a-ae8851040c7d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d6a4f164-4640-40bf-b3f9-a1b209639ea7"
+     "@id": "https://w3id.org/ro-id/enrichment/19403057-8ae2-4156-8d8e-5a94b9a01d42"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/dbbcd08b-ec44-48dd-a6f8-c2bdb4e38db7"
+     "@id": "https://w3id.org/ro-id/enrichment/282a3ba5-c38c-493d-875a-63097087b084"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/29db5018-6ec6-464f-80d8-0d3daca3aa1d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2cc9719b-5314-42a0-bd42-93cfc9ff2f90"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2de8a145-3231-48a5-bd44-48142c37a3b4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2e3b6db6-be3e-4c99-b866-624db057c242"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3016399f-cc6e-4a6c-a06f-b498182b5b11"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/37e99259-ed38-4e16-875f-370e2b155430"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3bbc7240-1943-43ef-909a-c3284cfb2685"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/407343eb-e9c9-415c-8824-6e3fd6ecc94f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4350129a-5778-4a0d-aea7-0cd9a9f16b9f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/46184419-80a1-457f-8159-bda14c5a17b3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4944b887-ce93-4a96-af5e-c69c9a39f3e2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4e2b871f-7f45-4d05-b8cb-f421abf419c7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4f4be220-fac2-450d-862f-b0f10a88d090"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/501d01e1-04db-4bc4-a8cb-8374697326c3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/515d09bb-b10b-4998-a805-b829e330f4bd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/568115f9-413a-4f8f-b099-51bb367bf2fb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/58f469e4-1bdd-4e51-bc23-7d5f7551ae9c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/59cccfc6-7fc3-49a2-b54d-f0e07b68e8af"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5b023d15-753b-4591-b1ed-7dc459764b02"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5c3e263b-96f0-4a75-886f-53265ef8680c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/68a821a5-0759-4dc5-a801-aa621f173a0a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6b49cfc9-f49d-4490-aa03-f4bd75376516"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/73a5fc77-b037-4a07-9dcb-7e42f9ec4789"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/75e97924-44d3-4118-a1c6-b65784ec90d6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/77710963-0ca9-4e2c-bc63-7c9cbc9d15a7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7b5fa701-6517-455b-9baf-e51b8f780a3a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7b883fe3-90e8-4698-b091-e9335390ea91"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7ddd07b2-2044-4ddb-9cc8-73be8bbd0695"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7f4b56e6-88c8-48aa-9f8d-73bb1e60c8b7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/84f21194-3261-4d53-a5e8-e1438b80db16"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/84fe8825-1322-44c1-af47-c3355115d120"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8db70d89-37a5-4e50-ab49-0c0b9f9d525b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e7a3dec-a987-4618-b9d6-6bd39dc118df"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9323fd17-0d22-48d5-85de-f704b2e45f78"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/97018ad9-dc26-43db-ab68-72c63ffa074e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a57726ab-df44-4dac-920e-4e4bf359ee2a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/aa43cebc-be3c-41fd-bbd2-952fea93cbae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bcf2800e-6ce9-46f5-97fd-e19d508ea5b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c3d532f0-7df8-480b-80dd-77124af720dd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c4db9dcd-982d-48fa-b64c-97aac2d7ea48"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d49f5c37-608d-4493-8dec-897cb445021f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d8c0681d-743a-4d6e-b110-435432ea2cb7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ddf661d1-63d5-4580-955a-79b44656acc9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e5021ef2-5910-4a03-88e4-2c14324bef63"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ed8f6d63-4823-423c-820e-f76f7baf9b49"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/edfb6a55-4bf5-4a79-9e0c-d10d6f8be46d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f1691d6e-706a-40bb-8f83-050ef33638a3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f7357bac-1a9b-4a6e-a7fc-c06fbc93fda0"
     }
    ]
   },
@@ -174,14 +313,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.1016/j.apgeog.2014.12.017",
@@ -198,20 +329,25 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/ana-cravosa-2683qhif6l5eu"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T14:20:03.466508+00:00",
-   "dateCreated": "2026-11-03T14:20:03.466508+00:00",
-   "dateModified": "2026-11-03T14:20:03.466508+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/0d5ecf32-d814-4c6b-8cdc-31f7e25c81bb/download/",
+   "sdDatePublished": "2026-11-03 14:20:03.466508+00:00",
+   "dateCreated": "2026-11-03 14:20:03.466508+00:00",
+   "dateModified": "2026-11-03 14:20:09.693074+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.apgeog.2014.12.017",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures."
   },
   {
    "@id": "https://id.crossref.org/contributor/maria-joao-alcoforado-2683qhif6l5eu",
    "foaf:givenName": "Maria JoÃ£o",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Maria JoÃ£o Alcoforado",
    "foaf:familyName": "Alcoforado",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -221,7 +357,9 @@
   {
    "@id": "https://id.crossref.org/issn/0143-6228",
    "name": "Applied Geography",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "bibo:issn": "0143-6228",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:0143-6228",
    "http://prismstandard.org/namespaces/basic/2.1/issn": "0143-6228"
@@ -229,13 +367,17 @@
   {
    "@id": "https://id.crossref.org/contributor/helena-nogueira-2683qhif6l5eu",
    "name": "Helena Nogueira",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "Helena",
    "foaf:familyName": "Nogueira"
   },
   {
    "@id": "https://id.crossref.org/contributor/ricardo-a-c-garcia-2683qhif6l5eu",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Ricardo A.C. Garcia",
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-1036-6271"
@@ -246,13 +388,17 @@
   {
    "@id": "https://id.crossref.org/contributor/ana-cravosa-2683qhif6l5eu",
    "foaf:givenName": "Ana",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "Ana Cravosa",
    "foaf:familyName": "Cravosa"
   },
   {
    "@id": "https://id.crossref.org/contributor/david-marques-2683qhif6l5eu",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "David Marques",
    "foaf:givenName": "David",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -262,7 +408,9 @@
   },
   {
    "@id": "https://id.crossref.org/contributor/paulo-canario-2683qhif6l5eu",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "Paulo",
    "name": "Paulo CanÃ¡rio",
    "foaf:familyName": "CanÃ¡rio"
@@ -270,7 +418,9 @@
   {
    "@id": "https://id.crossref.org/contributor/maria-de-fatima-nunes-2683qhif6l5eu",
    "foaf:familyName": "Nunes",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "Maria de FÃ¡tima",
    "name": "Maria de FÃ¡tima Nunes"
   },
@@ -293,10 +443,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T14:20:05.836279+00:00",
-   "dateCreated": "2026-11-03T14:20:05.836279+00:00",
-   "dateModified": "2026-11-03T14:20:05.836279+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/31931bd8-0d31-4e93-953c-58b9182947d0/download/"
+   "sdDatePublished": "2026-11-03 14:20:05.836279+00:00",
+   "dateCreated": "2026-11-03 14:20:05.836279+00:00",
+   "dateModified": "2026-11-03 14:20:06.144905+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RACdcqiPR75vekwoV-8lL9d6dQNI4UYi2B7A6fuhgAwlQ",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
@@ -317,10 +470,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T14:20:06.709352+00:00",
-   "dateCreated": "2026-11-03T14:20:06.709352+00:00",
-   "dateModified": "2026-11-03T14:20:06.709352+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/79532173-2bd3-4611-aba4-6735cb563e90/download/"
+   "sdDatePublished": "2026-11-03 14:20:06.709352+00:00",
+   "dateCreated": "2026-11-03 14:20:06.709352+00:00",
+   "dateModified": "2026-11-03 14:20:07.095967+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
@@ -341,14 +497,19 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T14:20:07.504839+00:00",
-   "dateCreated": "2026-11-03T14:20:07.504839+00:00",
-   "dateModified": "2026-11-03T14:20:07.504839+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/a7f5deb6-f81f-4960-9a1e-4fffaeeff88a/download/"
+   "sdDatePublished": "2026-11-03 14:20:07.504839+00:00",
+   "dateCreated": "2026-11-03 14:20:07.504839+00:00",
+   "dateModified": "2026-11-03 14:20:08.084212+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/9",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2262787"
    },
@@ -356,82 +517,29 @@
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/product/1",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/9"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/19"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/16"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/18"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/8"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/15"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/11"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/7"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/10"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/6"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/17"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/13"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/12"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/14"
-    }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/14"
    },
+   "@type": [
+    "https://schema.org/Product"
+   ],
    "https://schema.org/keywords": "mortality data, Lisbon County, mortality effect, Lisbon Lisbon Council, temperature trend, health-preserving effect, mortality rhythm, mortality seasonality, en- hances, trend test, mortality time pattern, series trend analysis, xi e mortality, ManneKendall test, mortality distribution, January data, sonal mortality pattern, mortality shift, Summer mortality, mortality variability, Lisbon's council mortality rate, mortality value"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/12",
    "https://schema.org/name": "Carson",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/5334519"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/14",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Coimbra",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/8010483"
@@ -439,7 +547,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/8",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3373405"
    },
@@ -448,7 +558,9 @@
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/2",
    "https://schema.org/name": "Belgium",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2802361"
    }
@@ -458,12 +570,16 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/363196"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Mediterranean Sea"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/10",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Western Europe",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/9408659"
@@ -471,7 +587,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/15",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/8010502"
    },
@@ -482,13 +600,17 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Portugal"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/3",
    "https://schema.org/name": "United Kingdom",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2635167"
    }
@@ -496,7 +618,9 @@
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/13",
    "https://schema.org/name": "Mount Wilson",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/5409932"
    }
@@ -506,7 +630,9 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Lisbon"
   },
   {
@@ -514,12 +640,16 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6691257"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Hulme"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/4",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2643743"
    },
@@ -528,14 +658,18 @@
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/7",
    "https://schema.org/name": "United States of America",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6252001"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/17",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3936456"
    },
@@ -544,7 +678,9 @@
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/1",
    "https://schema.org/name": "British Columbia",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/5909050"
    }
@@ -554,163 +690,634 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3405870"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Belém"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/19",
    "https://schema.org/name": "Estado de Espirito Santo",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3463930"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9077fca9-a396-4f2b-9bf5-2b2940928134",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/2e3b6db6-be3e-4c99-b866-624db057c242",
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.63855421686747",
+   "name": "summer"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/46184419-80a1-457f-8159-bda14c5a17b3",
+   "name": "rhythm",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "8.433734939759036",
+   "https://w3id.org/ro/terms/earth-science#score": "4.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/29db5018-6ec6-464f-80d8-0d3daca3aa1d",
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.752442996742673",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics.",
+   "https://w3id.org/ro/terms/earth-science#score": "10.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/37a6df72-eeb9-45d6-a59c-d79b81ae541c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Academia/ Research Institutions"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aa43cebc-be3c-41fd-bbd2-952fea93cbae",
+   "https://w3id.org/ro/terms/earth-science#score": "18.9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "30.78175895765472",
+   "name": "This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e5021ef2-5910-4a03-88e4-2c14324bef63",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.430877901109989",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.4",
+   "name": "relationship"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5b023d15-753b-4591-b1ed-7dc459764b02",
+   "name": "Geographical Scope",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c16b79e8-f4b2-48a1-b604-9033d97d89ab"
+    "@id": "https://w3id.org/ro-id/enrichment/50fa57ad-9747-42b0-8abf-e30db2df85d4"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d6a4f164-4640-40bf-b3f9-a1b209639ea7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/028ad45d-0698-444f-b192-65c3709eef4f",
+   "https://w3id.org/ro/terms/earth-science#score": "7.7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "ratio",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.769929364278505"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5c3e263b-96f0-4a75-886f-53265ef8680c",
+   "name": "health",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.430877901109989",
+   "https://w3id.org/ro/terms/earth-science#score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f7357bac-1a9b-4a6e-a7fc-c06fbc93fda0",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Weather",
+   "name": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4255e263-a567-4630-a33e-9a88cabd71a1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Not reported/ Unknown"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/37e99259-ed38-4e16-875f-370e2b155430",
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Natural resources/Population growth",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Population growth"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2cc9719b-5314-42a0-bd42-93cfc9ff2f90",
+   "name": "a winter",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/501d01e1-04db-4bc4-a8cb-8374697326c3",
+   "https://w3id.org/ro/terms/earth-science#score": "31.6",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "Weather and climate versus mortality in Lisbon (Portugal) since the 19th century A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships.",
+   "https://w3id.org/ro/terms/earth-science#normScore": "51.465798045602604"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/77710963-0ca9-4e2c-bc63-7c9cbc9d15a7",
+   "name": "summer",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d8c0681d-743a-4d6e-b110-435432ea2cb7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.244979919678716",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.6",
+   "name": "ratio"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/282a3ba5-c38c-493d-875a-63097087b084",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   },
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
+   },
+   "name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/568115f9-413a-4f8f-b099-51bb367bf2fb",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/7608013f-f3b3-471e-8b9e-33e57d54e0a3"
+    "@id": "https://w3id.org/ro-id/enrichment/4b9b1ad8-7c10-49d4-8ea9-1d4bb6930f99"
    },
    "name": "Methodology"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a08f8d23-d571-411f-ab2a-0fc821fcec9c",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/bcf2800e-6ce9-46f5-97fd-e19d508ea5b1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "climate",
+   "https://w3id.org/ro/terms/earth-science#normScore": "22.289156626506024",
+   "https://w3id.org/ro/terms/earth-science#score": "11.1"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/74a0f9c0-20a0-4233-a85d-d8ed13503afa",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/75e97924-44d3-4118-a1c6-b65784ec90d6",
+   "name": "mortality",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "26.305220883534137",
+   "https://w3id.org/ro/terms/earth-science#score": "13.1"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7bdc9280-1337-4ff8-b32c-0147a43b4a49",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9eda42c7-fdd6-4fd6-9e87-611013e4b167"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
+   "@id": "https://w3id.org/ro-id/enrichment/b32dbbae-d023-4767-822f-3ae40217b4e4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Data on climate"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/8b7c4013-a089-4f51-96c1-329ebc251133",
+   "@id": "https://w3id.org/ro-id/enrichment/3016399f-cc6e-4a6c-a06f-b498182b5b11",
    "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e5ffd04d-65cb-4e5b-80ed-8f649fb08105"
+    "@id": "https://w3id.org/ro-id/enrichment/12cef365-0dd4-4b0d-8ef1-34fc3e66412c"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/64056c25-4f12-4564-950c-e0c6287cd391",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/4f4be220-fac2-450d-862f-b0f10a88d090",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "mortality trend",
+   "https://w3id.org/ro/terms/earth-science#normScore": "23.38902147971361",
+   "https://w3id.org/ro/terms/earth-science#score": "9.8"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/711f8ce9-67c3-4f3a-bb1c-6a5787ea7541",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/6b49cfc9-f49d-4490-aa03-f4bd75376516",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Family planning",
+   "https://w3id.org/ro/terms/earth-science#path": "Society/Family/Family planning"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8db70d89-37a5-4e50-ab49-0c0b9f9d525b",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.650857719475276",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "rhythm method",
+   "https://w3id.org/ro/terms/earth-science#score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f1691d6e-706a-40bb-8f83-050ef33638a3",
+   "name": "Weather statistic",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Weather/Weather statistic"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4350129a-5778-4a0d-aea7-0cd9a9f16b9f",
+   "name": "health relationship",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.513126491646778",
+   "https://w3id.org/ro/terms/earth-science#score": "6.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/66b33300-ddb1-4e57-9faa-6ffd6943bfdd",
+   "name": "Climate change impacts, risks and adaptation",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1401335e-1375-4858-ba2a-ae8851040c7d",
+   "name": "Key Type Measures",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/74a0f9c0-20a0-4233-a85d-d8ed13503afa"
+    "@id": "https://w3id.org/ro-id/enrichment/77d87c16-bc1c-4d16-9da0-63f58fff0755"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7ddd07b2-2044-4ddb-9cc8-73be8bbd0695",
+   "https://w3id.org/ro/terms/earth-science#score": "10.3",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "meteorology",
+   "https://w3id.org/ro/terms/earth-science#normScore": "100.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d49f5c37-608d-4493-8dec-897cb445021f",
+   "name": "Geosciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b883fe3-90e8-4698-b091-e9335390ea91",
+   "name": "summer",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.6",
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.659939455095861"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e7a3dec-a987-4618-b9d6-6bd39dc118df",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/66b33300-ddb1-4e57-9faa-6ffd6943bfdd"
    },
-   "name": "Funding"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/dbbcd08b-ec44-48dd-a6f8-c2bdb4e38db7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4a5d33b5-23a5-436b-81f4-0727eb60860d"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/0de83b47-8cb7-47c1-bc1a-539d21b17630",
+   "name": "summer heat waves",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.842482100238664",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c16b79e8-f4b2-48a1-b604-9033d97d89ab",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/ddf661d1-63d5-4580-955a-79b44656acc9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "15.0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.136226034308775",
+   "name": "climate"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c4ecdfab-6572-45fb-9ba8-6da2ac7cee7e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/b04789cd-83e3-4e27-abb2-60bb66cd3dcd"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/086bc711-63e0-470b-84c5-c8973f77be78",
+   "name": "over the last 177 years",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9eda42c7-fdd6-4fd6-9e87-611013e4b167",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/3bbc7240-1943-43ef-909a-c3284cfb2685",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.44578313253012",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "Lisbon",
+   "https://w3id.org/ro/terms/earth-science#score": "5.7"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a7bf57e0-2544-4116-ae14-2d1845b66c9f",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a08f8d23-d571-411f-ab2a-0fc821fcec9c"
+   "@id": "https://w3id.org/ro-id/enrichment/9e9ed8f0-63fa-4f4e-b033-771b9212ab7e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b5fa701-6517-455b-9baf-e51b8f780a3a",
+   "https://w3id.org/ro/terms/earth-science#score": "3.7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "hot weather",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.7336024217961645"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/50fa57ad-9747-42b0-8abf-e30db2df85d4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "City in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c4db9dcd-982d-48fa-b64c-97aac2d7ea48",
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7e0a6d18-550e-432c-8cef-c45beb7735a6",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/012abc87-eb0d-4069-9587-22717321cafb"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/7da45276-f8d8-4763-b857-c162c93e8edb",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6526f2d1-85d5-4600-b2bd-66dd200bf484"
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e5ffd04d-65cb-4e5b-80ed-8f649fb08105",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/7f4b56e6-88c8-48aa-9f8d-73bb1e60c8b7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.9",
+   "name": "descriptive statistics",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.9354187689202815"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/012abc87-eb0d-4069-9587-22717321cafb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/07ee8746-56d7-429a-801b-62598d06ba4e",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "mortality in Lisbon",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.649164677804297"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4a5d33b5-23a5-436b-81f4-0727eb60860d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/73a5fc77-b037-4a07-9dcb-7e42f9ec4789",
+   "name": "Stakeholders",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/37a6df72-eeb9-45d6-a59c-d79b81ae541c"
+   }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/71ac1622-eede-4ce1-a6ee-e1d6ba1e74a6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/58f469e4-1bdd-4e51-bc23-7d5f7551ae9c",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b32dbbae-d023-4767-822f-3ae40217b4e4"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/08556cb9-e852-419d-80e5-1751581027fa",
+   "name": "weather",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.642570281124499",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/103038b0-d2d3-4b62-9833-0502abb63fef",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.641775983854691",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "decade",
+   "https://w3id.org/ro/terms/earth-science#score": "4.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f79a2146-4c41-4453-a063-b8a617cb6afd",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.568113017154388",
+   "name": "Lisbon",
+   "https://w3id.org/ro/terms/earth-science#score": "7.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/59cccfc6-7fc3-49a2-b54d-f0e07b68e8af",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.9354187689202815",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.9",
+   "name": "mortality"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/77d87c16-bc1c-4d16-9da0-63f58fff0755",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge and Behavioural Change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/68a821a5-0759-4dc5-a801-aa621f173a0a",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/4255e263-a567-4630-a33e-9a88cabd71a1"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4b9b1ad8-7c10-49d4-8ea9-1d4bb6930f99",
+   "name": "Case Study",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9323fd17-0d22-48d5-85de-f704b2e45f78",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/12cef365-0dd4-4b0d-8ef1-34fc3e66412c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Local policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/edfb6a55-4bf5-4a79-9e0c-d10d6f8be46d",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed8f6d63-4823-423c-820e-f76f7baf9b49",
+   "https://w3id.org/ro/terms/earth-science#normScore": "34.60620525059666",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "mortality rhythm",
+   "https://w3id.org/ro/terms/earth-science#score": "14.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a57726ab-df44-4dac-920e-4e4bf359ee2a",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2d372ca3-5b28-46ee-ab0b-982e3e34640d"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/407343eb-e9c9-415c-8824-6e3fd6ecc94f",
    "name": "Climate-ADAPT Adaptation Sectors",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/64056c25-4f12-4564-950c-e0c6287cd391"
+    "@id": "https://w3id.org/ro-id/enrichment/306675bc-8e15-4d80-bfe8-2414597eccd4"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/b04789cd-83e3-4e27-abb2-60bb66cd3dcd",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/84f21194-3261-4d53-a5e8-e1438b80db16",
+   "name": "Public Health and Health Services",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/6526f2d1-85d5-4600-b2bd-66dd200bf484",
+   "@id": "https://w3id.org/ro-id/enrichment/08fbeaf2-5c78-4017-83b5-3fd2d273c616",
+   "name": "Climate Hazard",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9e9ed8f0-63fa-4f4e-b033-771b9212ab7e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/19403057-8ae2-4156-8d8e-5a94b9a01d42",
+   "name": "from 1835 until 2012",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e2b871f-7f45-4d05-b8cb-f421abf419c7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.944500504540867",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "name": "evaluation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1299536f-22e0-4eb0-8176-af5cfbc1e991",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/306675bc-8e15-4d80-bfe8-2414597eccd4",
+   "name": "Health",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c3d532f0-7df8-480b-80dd-77124af720dd",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.063572149344095",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.0",
+   "name": "weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d372ca3-5b28-46ee-ab0b-982e3e34640d",
    "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/7608013f-f3b3-471e-8b9e-33e57d54e0a3",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/2de8a145-3231-48a5-bd44-48142c37a3b4",
+   "name": "Medical and Health Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4944b887-ce93-4a96-af5e-c69c9a39f3e2",
+   "https://w3id.org/ro/terms/earth-science#score": "17.8",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.961654894046415",
+   "name": "mortality rate"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/84fe8825-1322-44c1-af47-c3355115d120",
+   "name": "mid-19th",
+   "@type": [
+    "https://w3id.org/contentdesc#Organization"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/97018ad9-dc26-43db-ab68-72c63ffa074e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "in summer"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/515d09bb-b10b-4998-a805-b829e330f4bd",
+   "name": "Portugal",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.137235116044398",
+   "https://w3id.org/ro/terms/earth-science#score": "4.1"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Esteban Gonzalez"
   }
  ]

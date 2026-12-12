@@ -1,9 +1,11 @@
 {
  "@context": [
-  "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/crate/1.1/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
-   "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
    "community": "http://w3id.org/ro-id/rohub/model#community",
    "cdesc": "https://reliance.expertcustomers.ai/vocabulary/cdesc/",
    "creation_mode": "http://w3id.org/ro-id/rohub/model#creation_mode",
@@ -49,134 +51,288 @@
    "DataCubeCollection": "https://w3id.org/ro/terms/earth-science#DataCubeCollection",
    "DataCubeProduct": "https://w3id.org/ro/terms/earth-science#DataCubeProduct",
    "enrichmentSubject": "http://w3id.org/ro-id/rohub/model#enrichmentSubject",
-   "softwareRequirements": "https://schema.org/softwareRequirements",
-   "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
-   "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "softwareRequirements": "https://schema.org/softwareRequirements"
   }
  ],
  "@graph": [
   {
-   "@type": "CreativeWork",
-   "@id": "ro-crate-metadata.json",
-   "conformsTo": [
-    {
-     "@id": "https://w3id.org/ro/crate/1.2"
-    }
-   ],
-   "about": {
-    "@id": "./"
-   }
-  },
-  {
    "@id": "./",
-   "identifier": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db",
-   "hasPart": [
-    {
-     "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/folders/66950c28-00b1-40d6-beb4-94d818f849d2",
-     "@type": "Dataset"
-    },
-    {
-     "@id": "https://doi.org/10.1016/j.cliser.2024.100456",
-     "@type": "File"
-    }
-   ],
    "@type": [
     "Dataset",
     "http://purl.org/wf4ever/ro#ResearchObject",
     "https://w3id.org/ro/terms/earth-science#BibliographyResearchObject",
     "http://purl.org/wf4ever/roevo#LiveRO"
    ],
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "datePublished": "2026-06-17T19:43:02.536281+00:00",
-   "dateCreated": "2026-06-17T19:43:02.536281+00:00",
-   "dateModified": "2026-12-11 08:47:43.865663+00:00",
-   "contributor": [],
-   "name": "Valuation of Climate Services for Viticulturists: Tackling fungal diseases",
-   "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer.",
-   "contentSize": 12277,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/b28b682c-960b-4db6-ad3a-7f2f6e6028db/crate/download/",
-   "citeAs": "Gonzalez, Esteban. \"Valuation of Climate Services for Viticulturists: Tackling fungal diseases.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db.",
-   "license": {
-    "@id": "https://choosealicense.com/no-permission/"
-   },
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentSize": 0,
+   "contentUrl": "https://api.rohub.org/api/ros/b28b682c-960b-4db6-ad3a-7f2f6e6028db/crate/download/",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:43:02.536281+00:00",
+   "dateModified": "2026-06-29 09:11:16.268655+00:00",
+   "datePublished": "2026-06-17 19:43:02.536281+00:00",
+   "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer.",
+   "encodingFormat": "application/ld+json",
+   "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/folders/66950c28-00b1-40d6-beb4-94d818f849d2"
+    },
+    {
+     "@id": "https://doi.org/10.1016/j.cliser.2024.100456"
     }
    ],
-   "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
-   "https://w3id.org/ro/terms/earth-science#hasTemplate": {
-    "@id": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate"
+   "identifier": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
    },
-   "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
+   "name": "Valuation of Climate Services for Viticulturists: Tackling fungal diseases",
+   "creation_mode": "MANUAL",
+   "enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/159b4869-60f4-4e91-8315-10ff490632d9"
+     "@id": "https://w3id.org/ro-id/enrichment/0af556d1-92c0-4a49-862a-e601feddb1e4"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/26a64a35-a272-4160-91d4-dbbee09bd2d2"
+     "@id": "https://w3id.org/ro-id/enrichment/0f84ff93-1c58-4312-9079-3cdac4f94aa7"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/3bd879d7-5181-4a2a-9806-d1d786afd2d4"
+     "@id": "https://w3id.org/ro-id/enrichment/142e0916-49cf-481a-8ff9-ae0c998b363e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/559f7634-71ad-47ee-904f-5667ac2f3b49"
+     "@id": "https://w3id.org/ro-id/enrichment/15921849-10e4-4c04-a33a-6cdf2d844c76"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ae8a3142-5983-4395-ac36-892e8af45f25"
+     "@id": "https://w3id.org/ro-id/enrichment/1e7e389c-75a3-4245-be1e-f3ee4844bd7d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/b553a895-dd50-4e2a-afab-a37282c520b2"
+     "@id": "https://w3id.org/ro-id/enrichment/206bebfa-5b99-4bd8-b07f-2fc16a9c97eb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d1864382-9485-427e-aa2a-408856cd419e"
+     "@id": "https://w3id.org/ro-id/enrichment/218d0205-ba9b-457a-91cf-9d3272617fdb"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e7a1a432-6967-4048-bc50-d580bf1dda53"
+     "@id": "https://w3id.org/ro-id/enrichment/24767f9a-1973-494e-ac87-28f0e0982914"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ea9cc5f8-6161-4fd2-a68c-2e5a103da4d3"
+     "@id": "https://w3id.org/ro-id/enrichment/27b3bc32-b34a-41de-be7a-93035dc4e96c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f87042e0-b6f2-4c6e-a519-cb80f8bb2da5"
+     "@id": "https://w3id.org/ro-id/enrichment/2d3f66ca-114d-4b98-8de5-2151123a2a9d"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/f92a4209-57d6-46ac-afd1-264a5f0ea7f3"
+     "@id": "https://w3id.org/ro-id/enrichment/2fefe9eb-7ab5-4552-92e9-b7f9ca20b72b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/30375529-2ef6-48c9-8e3e-b48708511d35"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3922c18a-6df5-40bc-8d5c-b84446882848"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/40b18f6b-c151-400b-9fe4-b381f9d1de7d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/443b2225-311a-4eda-b48a-e704c62cf57e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/47fff820-abdd-48bd-8d32-cafc9b5995a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4cea7a43-e769-4893-8a50-5a986678189a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4e1ccaa2-9ea9-4460-8f13-71a2527c9c13"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/52ba23ba-c147-417b-b187-58cdd87edeb3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/57778b74-eff5-4c18-8c3d-c70d4227d1b8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5ed5341b-a974-4272-b379-86f4a31eedc8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/633aa5f7-2e5c-4b79-a6e1-7a3f51b6ff88"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/634ff13f-240e-4582-b62e-a519fcbee426"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6a9b45e1-0fef-4c85-b933-766d4f9cb4a5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6f86c891-7646-4d6f-a6fc-3f7abe55ac6e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6fde79ce-5017-4c81-917c-b335a0a8de86"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/707bf3e3-83df-4735-8556-c500776926cc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/74342db4-8ed9-46ac-9cef-11985373972a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/78a7617b-5019-4636-9686-f1e6e0f4f689"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/84b62ac1-e523-49e9-882d-9ff2348bc775"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/87dcc57f-025e-4f0b-9bfa-d2b850f48da2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8c6ec26f-dda1-494c-b50b-7ca1a8893cd3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8e958c00-5cf2-4928-9435-1cf02b3eb1c6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/90fef06b-0227-4af0-b54c-c5d099909525"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/92a1f78a-6820-4dd1-9e7c-d58aea5d12a3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9335a947-af84-4862-bc6b-495af81b36b2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9839b4af-3837-4355-bdd7-95290012de37"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9deca30f-4d8b-4cda-9d05-f69ffec64593"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9df9b937-64c6-44ce-9874-f55c5afd20b7"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a236292e-82fb-414f-b532-a9dfe8c41799"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a3c1fe94-b6f1-430d-95eb-c56f3f0d5f13"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a67e22fb-9184-499e-9588-64c123ec7230"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/aac3b0ba-fb4f-431c-bfc2-f41297092552"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ae9b612f-abfa-4857-a7d1-b510ace5be47"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b41cb1ad-3df2-4cd3-a240-5ca9dbbc716a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bd460964-efda-47c2-ab86-71cb3dbce290"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/bf868686-0ad2-4a5c-8a50-61320c702dec"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6da6fa1-0e5e-464e-a34f-1880d6d031c5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c72bdec9-89dd-4a42-ba59-c703b7796314"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c9a01908-adab-4ae3-96e2-cd9b91e2db2f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ca5c1f0a-2400-492b-a36b-3290bc9bca9e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ce661ec5-5526-400c-9035-2676da094294"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cf78f7c4-5338-44de-8338-efefc13dc294"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d6d90ff3-ed02-4e60-8ff8-63d01448f4c6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/da5429c7-a99f-42e0-8481-8d88547a6c20"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/db62307d-07bf-4bce-90a0-ea26d07152ee"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dfa88258-ec65-4b47-aff2-7c2a0584fccb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e128a9f7-8838-475a-a274-52d2366ab887"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e946e02d-6521-4f14-a47d-01e8d9f7ae23"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fb4bacd5-16e6-4cda-89e6-8650b72df9ae"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fbbc71dc-0796-49ed-a40a-0a9405798018"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8a55c530-b1ca-4d3f-921e-648e0453e963"
     }
    ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/product/1"
-   }
+   },
+   "template": "https://w3id.org/ro/terms/earth-science#BibliographyCentricResearchObjectTemplate",
+   "cite-as": "Gonzalez, Esteban. \"Valuation of Climate Services for Viticulturists: Tackling fungal diseases.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db."
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
-   "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "@type": "s:DefinedTerm",
+   "description": "",
+   "name": "Environmental research"
   },
   {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
+   "@id": "https://doi.org/10.1016/j.cliser.2024.100456",
+   "@type": [
+    "File",
+    "http://purl.org/wf4ever/wf4ever#Resource",
+    "Publication"
+   ],
+   "author": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "contentUrl": "https://doi.org/10.1016/j.cliser.2024.100456",
+   "contributor": [],
+   "creator": {
+    "@id": "mailto:eg.guardia@gmail.com"
+   },
+   "dateCreated": "2026-06-17 19:43:05.386242+00:00",
+   "dateModified": "2026-06-17 19:43:08.758421+00:00",
+   "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer.",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
+   "name": "Valuation of Climate Services for Viticulturists: Tackling fungal diseases",
+   "sdDatePublished": "2026-06-17 19:43:05.386242+00:00"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/alessandro-dellaquila-3mrarncz1rtog",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/antonio-graca-3mrarncz1rtog",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/contributor/laura-teresa-massano-3mrarncz1rtog",
+   "@type": "foaf:Person"
+  },
+  {
+   "@id": "https://id.crossref.org/issn/2405-8807",
+   "@type": "bibo:Journal"
   },
   {
    "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/folders/66950c28-00b1-40d6-beb4-94d818f849d2",
@@ -187,204 +343,9 @@
    "name": "biblio"
   },
   {
-   "@id": "https://doi.org/10.1016/j.cliser.2024.100456",
-   "@type": [
-    "File",
-    "http://purl.org/wf4ever/wf4ever#Resource",
-    "Publication"
-   ],
-   "name": "Valuation of Climate Services for Viticulturists: Tackling fungal diseases",
-   "creator": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "author": [
-    {
-     "@id": "mailto:eg.guardia@gmail.com"
-    }
-   ],
-   "contributor": [],
-   "sdDatePublished": "2026-06-17T19:43:05.386242+00:00",
-   "dateCreated": "2026-06-17T19:43:05.386242+00:00",
-   "dateModified": "2026-06-17T19:43:05.386242+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/b660c0d0-4886-40bf-9495-b238cf3f973b/download/",
-   "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer."
-  },
-  {
-   "@id": "https://id.crossref.org/issn/2405-8807",
-   "@type": [
-    "http://purl.org/ontology/bibo/Journal"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/antonio-graca-3mrarncz1rtog",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/laura-teresa-massano-3mrarncz1rtog",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://id.crossref.org/contributor/alessandro-dellaquila-3mrarncz1rtog",
-   "@type": [
-    "http://xmlns.com/foaf/0.1/Person"
-   ]
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/26a64a35-a272-4160-91d4-dbbee09bd2d2",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/556c5cc9-b785-42ff-80a4-c9817b484722"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e7a1a432-6967-4048-bc50-d580bf1dda53",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/237c2e96-1fa1-4eef-9496-ae639d911991"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/b553a895-dd50-4e2a-afab-a37282c520b2",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/4044a9ed-5e34-4da4-89f0-830de9b34dc9"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/4044a9ed-5e34-4da4-89f0-830de9b34dc9",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/556c5cc9-b785-42ff-80a4-c9817b484722",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/baa454aa-4e39-4f69-9087-eaa21c3edb77",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0e36b7b7-774a-4f14-9aa3-8585cacd9bf9",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/d1864382-9485-427e-aa2a-408856cd419e",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/bdfdce55-b885-4d89-8497-c7ed5e170145"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ea9cc5f8-6161-4fd2-a68c-2e5a103da4d3",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/38162b78-a4da-4140-a822-5869fcaace33"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f92a4209-57d6-46ac-afd1-264a5f0ea7f3",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/baa454aa-4e39-4f69-9087-eaa21c3edb77"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/559f7634-71ad-47ee-904f-5667ac2f3b49",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f98098f5-6835-4b3e-88f8-a5554a025a48"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Stakeholders"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f98098f5-6835-4b3e-88f8-a5554a025a48",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/ae8a3142-5983-4395-ac36-892e8af45f25",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0e36b7b7-774a-4f14-9aa3-8585cacd9bf9"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/46ec47ba-6a23-4b87-9d1d-5a7c33a25262",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e3a6195f-4d42-4893-a83f-1bc01dea2d63",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/408c9a8e-2578-4e90-af28-ba90cc4b577d",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/bdfdce55-b885-4d89-8497-c7ed5e170145",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f87042e0-b6f2-4c6e-a519-cb80f8bb2da5",
-   "name": "Methodology",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e3a6195f-4d42-4893-a83f-1bc01dea2d63"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/3bd879d7-5181-4a2a-9806-d1d786afd2d4",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/46ec47ba-6a23-4b87-9d1d-5a7c33a25262"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Funding"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/38162b78-a4da-4140-a822-5869fcaace33",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/237c2e96-1fa1-4eef-9496-ae639d911991",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/159b4869-60f4-4e91-8315-10ff490632d9",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/408c9a8e-2578-4e90-af28-ba90cc4b577d"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
-  },
-  {
-   "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
-   "name": "Esteban Gonzalez"
-  },
-  {
    "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/product/1",
+   "@type": "https://schema.org/Product",
+   "https://schema.org/keywords": "grape grower, Med-gold pilot climate service, wine sector, Douro wine region, Med-gold dashboard, Med-gold project, wine-quality grape, wine pilot service development, climate service, protection products, access fee, quality grape, wine quality Chou, pilot service development, forecast accuracy, Douro region, Public Cloud, loss margin, gold dashboard user guide, med-gold dashboard, infrastructure cost, cost of the climate service, climate information",
    "https://schema.org/spatialCoverage": [
     {
      "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/8"
@@ -413,60 +374,7 @@
     {
      "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/3"
     }
-   ],
-   "@type": "https://schema.org/Product",
-   "https://schema.org/keywords": "grape grower, Med-gold pilot climate service, wine sector, Douro wine region, Med-gold dashboard, Med-gold project, wine-quality grape, wine pilot service development, climate service, protection products, access fee, quality grape, wine quality Chou, pilot service development, forecast accuracy, Douro region, Public Cloud, loss margin, gold dashboard user guide, med-gold dashboard, infrastructure cost, cost of the climate service, climate information",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/4",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2264397"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Portugal"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/9",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Porto",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6458924"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/3",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/3175395"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Italy"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/5",
-   "https://schema.org/name": "Mediterranean Sea",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/363196"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/8",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/6541854"
-   },
-   "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Pavia"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/2",
-   "https://schema.org/name": "Hamburg",
-   "@type": "https://schema.org/Place",
-   "https://schema.org/url": {
-    "@id": "https://www.geonames.org/2911297;2911298"
-   }
+   ]
   },
   {
    "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/1",
@@ -477,20 +385,566 @@
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/6",
-   "https://schema.org/name": "Vaughan",
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/2",
    "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Hamburg",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2911297;2911298"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/3",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Italy",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/3175395"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/4",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Portugal",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/2264397"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/5",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Mediterranean Sea",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/363196"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/6",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Vaughan",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/6173577"
    }
   },
   {
    "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/7",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Douro",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2740095"
-   },
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/8",
    "@type": "https://schema.org/Place",
-   "https://schema.org/name": "Douro"
+   "https://schema.org/name": "Pavia",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6541854"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/spatial/9",
+   "@type": "https://schema.org/Place",
+   "https://schema.org/name": "Porto",
+   "https://schema.org/url": {
+    "@id": "https://www.geonames.org/6458924"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/04534bf5-5e0e-436f-9246-6abb85379a4f",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Case Study"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0af556d1-92c0-4a49-862a-e601feddb1e4",
+   "@type": "Lemma",
+   "name": "forecast",
+   "normScore": "17.0",
+   "score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0f84ff93-1c58-4312-9079-3cdac4f94aa7",
+   "@type": "Concept",
+   "name": "dashboard",
+   "normScore": "4.33031218529708",
+   "score": "4.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/142e0916-49cf-481a-8ff9-ae0c998b363e",
+   "@type": "NASA",
+   "name": "Geosciences (General)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/15921849-10e4-4c04-a33a-6cdf2d844c76",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1e7e389c-75a3-4245-be1e-f3ee4844bd7d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/04534bf5-5e0e-436f-9246-6abb85379a4f"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/206bebfa-5b99-4bd8-b07f-2fc16a9c97eb",
+   "@type": "Phrase",
+   "name": "climate service",
+   "normScore": "27.317073170731703",
+   "score": "11.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/218d0205-ba9b-457a-91cf-9d3272617fdb",
+   "@type": "Lemma",
+   "name": "grape",
+   "normScore": "11.4",
+   "score": "5.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/24767f9a-1973-494e-ac87-28f0e0982914",
+   "@type": "Place",
+   "name": "Douro",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2740095"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q14299"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/27b3bc32-b34a-41de-be7a-93035dc4e96c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Stakeholders",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/e497a130-2348-403a-a797-509e2c11eb9e"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d3f66ca-114d-4b98-8de5-2151123a2a9d",
+   "@type": "IPTC",
+   "name": "Weather forecast",
+   "path": "Weather/Weather forecast"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2fefe9eb-7ab5-4552-92e9-b7f9ca20b72b",
+   "@type": "Phrase",
+   "name": "wine-quality grape",
+   "normScore": "22.92682926829268",
+   "score": "9.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/30375529-2ef6-48c9-8e3e-b48708511d35",
+   "@type": "Concept",
+   "name": "powdery mildew",
+   "normScore": "4.229607250755287",
+   "score": "4.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3922c18a-6df5-40bc-8d5c-b84446882848",
+   "@type": "Domain",
+   "name": "agriculture",
+   "normScore": "8.163265306122447",
+   "score": "2.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/39591b73-94e2-4b29-94cc-dfa300fe5987",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Economic and Finance"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/40b18f6b-c151-400b-9fe4-b381f9d1de7d",
+   "@type": "Concept",
+   "name": "effects of climate change",
+   "normScore": "3.4239677744209467",
+   "score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/443b2225-311a-4eda-b48a-e704c62cf57e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Knowledge Sector (EEA)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7b186248-9166-483a-b5d4-f176b559739d"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47fff820-abdd-48bd-8d32-cafc9b5995a0",
+   "@type": "Lemma",
+   "name": "fee",
+   "normScore": "15.4",
+   "score": "7.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4cea7a43-e769-4893-8a50-5a986678189a",
+   "@type": "Lemma",
+   "name": "climate",
+   "normScore": "13.4",
+   "score": "6.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4e1ccaa2-9ea9-4460-8f13-71a2527c9c13",
+   "@type": "Concept",
+   "name": "service charge",
+   "normScore": "10.574018126888218",
+   "score": "10.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/52ba23ba-c147-417b-b187-58cdd87edeb3",
+   "@type": "Concept",
+   "name": "indicator",
+   "normScore": "7.754279959718026",
+   "score": "7.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/57778b74-eff5-4c18-8c3d-c70d4227d1b8",
+   "@type": "IPTC",
+   "name": "Weather",
+   "path": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5ed5341b-a974-4272-b379-86f4a31eedc8",
+   "@type": "Lemma",
+   "name": "service fee",
+   "normScore": "16.4",
+   "score": "8.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/633aa5f7-2e5c-4b79-a6e1-7a3f51b6ff88",
+   "@type": "IPTC",
+   "name": "Viniculture",
+   "path": "Economy, business and finance/Economic sector/Agriculture/Viniculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/634ff13f-240e-4582-b62e-a519fcbee426",
+   "@type": "FieldOfResearch",
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6a9b45e1-0fef-4c85-b933-766d4f9cb4a5",
+   "@type": "Lemma",
+   "name": "indicator",
+   "normScore": "11.8",
+   "score": "5.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6f86c891-7646-4d6f-a6fc-3f7abe55ac6e",
+   "@type": "IPTC",
+   "name": "Plant disease",
+   "path": "Health/Non-human diseases/Plant disease"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6fde79ce-5017-4c81-917c-b335a0a8de86",
+   "@type": "IPTC",
+   "name": "Agriculture",
+   "path": "Economy, business and finance/Economic sector/Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/707bf3e3-83df-4735-8556-c500776926cc",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Key Type Measures",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/39591b73-94e2-4b29-94cc-dfa300fe5987"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/74342db4-8ed9-46ac-9cef-11985373972a",
+   "@type": "Concept",
+   "name": "service",
+   "normScore": "4.833836858006042",
+   "score": "4.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7847927c-9db3-473d-9f4a-11c5fb486395",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Industry/ Private sector"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/78a7617b-5019-4636-9686-f1e6e0f4f689",
+   "@type": "Sentence",
+   "name": "Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes.",
+   "normScore": "32.03125",
+   "score": "16.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b186248-9166-483a-b5d4-f176b559739d",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture and food system"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7f7c1f72-0666-4fa8-b59e-12e560e79271",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Institutional: Economic"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/84b62ac1-e523-49e9-882d-9ff2348bc775",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Funding",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7847927c-9db3-473d-9f4a-11c5fb486395"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87dcc57f-025e-4f0b-9bfa-d2b850f48da2",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate Hazard",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cd0c5fb4-0c03-4bab-a194-02c9688bb3e7"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8a55c530-b1ca-4d3f-921e-648e0453e963",
+   "@type": "Concept",
+   "name": "forecast",
+   "normScore": "7.905337361530716",
+   "score": "7.85"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8c6ec26f-dda1-494c-b50b-7ca1a8893cd3",
+   "@type": "Sentence",
+   "name": "Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration.",
+   "normScore": "36.9140625",
+   "score": "18.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e958c00-5cf2-4928-9435-1cf02b3eb1c6",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "User Needs (RAST)",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/c0ebe2b8-acb3-46a7-89d4-93740945b5e3"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8e960f45-0702-4e22-8160-567ced24410c",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Agriculture"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/90fef06b-0227-4af0-b54c-c5d099909525",
+   "@type": "Phrase",
+   "name": "bioclimatic indicator",
+   "normScore": "13.658536585365852",
+   "score": "5.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/92a1f78a-6820-4dd1-9e7c-d58aea5d12a3",
+   "@type": "Sentence",
+   "name": "The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers.",
+   "normScore": "31.054687500000004",
+   "score": "15.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9335a947-af84-4862-bc6b-495af81b36b2",
+   "@type": "Domain",
+   "name": "meteorology",
+   "normScore": "28.163265306122444",
+   "score": "6.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9839b4af-3837-4355-bdd7-95290012de37",
+   "@type": "FieldOfResearch",
+   "name": "Agricultural and Veterinary Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9deca30f-4d8b-4cda-9d05-f69ffec64593",
+   "@type": "Phrase",
+   "name": "wine typicity",
+   "normScore": "17.073170731707314",
+   "score": "7.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9df9b937-64c6-44ce-9874-f55c5afd20b7",
+   "@type": "Lemma",
+   "name": "wine",
+   "normScore": "14.6",
+   "score": "7.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a236292e-82fb-414f-b532-a9dfe8c41799",
+   "@type": "Concept",
+   "name": "grape",
+   "normScore": "7.351460221550856",
+   "score": "7.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3c1fe94-b6f1-430d-95eb-c56f3f0d5f13",
+   "@type": "NASA",
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a67e22fb-9184-499e-9588-64c123ec7230",
+   "@type": "Concept",
+   "name": "wine",
+   "normScore": "9.667673716012084",
+   "score": "9.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a85280a7-a1f5-41c9-b09e-1c12c6d3dfbe",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Region in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aac3b0ba-fb4f-431c-bfc2-f41297092552",
+   "@type": "FieldOfResearch",
+   "name": "Environmental Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ae9b612f-abfa-4857-a7d1-b510ace5be47",
+   "@type": "FieldOfResearch",
+   "name": "Earth Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b41cb1ad-3df2-4cd3-a240-5ca9dbbc716a",
+   "@type": "Domain",
+   "name": "the economy",
+   "normScore": "37.95918367346939",
+   "score": "9.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b47127d0-1e27-4cb6-8746-74f075c8bd92",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Regional policy"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bd460964-efda-47c2-ab86-71cb3dbce290",
+   "@type": "Domain",
+   "name": "finance",
+   "normScore": "22.448979591836732",
+   "score": "5.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bf868686-0ad2-4a5c-8a50-61320c702dec",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Policy Scale",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b47127d0-1e27-4cb6-8746-74f075c8bd92"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c0ebe2b8-acb3-46a7-89d4-93740945b5e3",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Data on climate-relate hazards"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6da6fa1-0e5e-464e-a34f-1880d6d031c5",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Geographical Scope",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a85280a7-a1f5-41c9-b09e-1c12c6d3dfbe"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c72bdec9-89dd-4a42-ba59-c703b7796314",
+   "@type": "FieldOfResearch",
+   "name": "Agriculture, Land and Farm Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c9a01908-adab-4ae3-96e2-cd9b91e2db2f",
+   "@type": "Concept",
+   "name": "viticulturist",
+   "normScore": "3.826787512588117",
+   "score": "3.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ca5c1f0a-2400-492b-a36b-3290bc9bca9e",
+   "@type": "NASA",
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd0c5fb4-0c03-4bab-a194-02c9688bb3e7",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Non specific"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ce661ec5-5526-400c-9035-2676da094294",
+   "@type": "FieldOfResearch",
+   "name": "Ecological Applications"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cf78f7c4-5338-44de-8338-efefc13dc294",
+   "@type": "Concept",
+   "name": "fee",
+   "normScore": "10.070493454179255",
+   "score": "10.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d6d90ff3-ed02-4e60-8ff8-63d01448f4c6",
+   "@type": "Concept",
+   "name": "variable",
+   "normScore": "4.531722054380665",
+   "score": "4.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/da5429c7-a99f-42e0-8481-8d88547a6c20",
+   "@type": "Phrase",
+   "name": "grape grower",
+   "normScore": "19.024390243902435",
+   "score": "7.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/db62307d-07bf-4bce-90a0-ea26d07152ee",
+   "@type": "Place",
+   "name": "Portugal",
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dfa88258-ec65-4b47-aff2-7c2a0584fccb",
+   "@type": "Concept",
+   "name": "climate",
+   "normScore": "8.559919436052366",
+   "score": "8.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e128a9f7-8838-475a-a274-52d2366ab887",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Climate-ADAPT Adaptation Sectors",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/8e960f45-0702-4e22-8160-567ced24410c"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e497a130-2348-403a-a797-509e2c11eb9e",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "Private sector or industry"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e946e02d-6521-4f14-a47d-01e8d9f7ae23",
+   "@type": "Domain",
+   "name": "trade",
+   "normScore": "3.265306122448979",
+   "score": "0.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fb4bacd5-16e6-4cda-89e6-8650b72df9ae",
+   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/7f7c1f72-0666-4fa8-b59e-12e560e79271"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fbbc71dc-0796-49ed-a40a-0a9405798018",
+   "@type": "Concept",
+   "name": "farmer",
+   "normScore": "5.0352467270896275",
+   "score": "5.0"
+  },
+  {
+   "@id": "mailto:eg.guardia@gmail.com",
+   "@type": "foaf:Agent",
+   "name": "Esteban Gonzalez"
+  },
+  {
+   "@id": "ro-crate-metadata.json",
+   "@type": "CreativeWork",
+   "conformsTo": {
+    "@id": "https://w3id.org/ro/crate/1.1"
+   },
+   "about": {
+    "@id": "./"
+   }
   }
  ]
 }

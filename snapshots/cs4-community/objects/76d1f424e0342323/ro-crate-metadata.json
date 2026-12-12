@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -104,13 +104,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-11-03T12:30:45.444894+00:00",
-   "dateCreated": "2026-11-03T12:30:45.444894+00:00",
-   "dateModified": "2026-12-10 22:48:57.297276+00:00",
+   "datePublished": "2026-11-03 12:30:45.444894+00:00",
+   "dateCreated": "2026-11-03 12:30:45.444894+00:00",
+   "dateModified": "2026-11-05 16:32:27.835647+00:00",
    "contributor": [],
    "name": "Setting up a CFD model to evaluate the impact of green infrastructures on local air quality",
    "description": "AbstractGreen infrastructures have been pointed out as innovative solutions to deal with current and future challenges related to air pollution and climate change. Although the potential of green infrastructures, such as green walls and green roofs, to mitigate air pollution has been documented, evidence at a local scale is still limited. This work aims to increase knowledge about the potentialities of green infrastructures in improving local air quality, focusing on particulate matter, nitrogen dioxide and ozone pollutants, and by using a local-scale computational fluid dynamics model. The ENVI-met model was applied to a particular hour of a summer day over a built-up environment centred on a main avenue in the city of Lisbon (Portugal). The dimensions of the computational domain are 618 m × 594 m × 143 m, and it contains 184 buildings, with the tallest building being 56 m. In addition to the baseline simulation, modelling was also done considering the application of green walls and green roofs to specific buildings located near the main avenue, together with a green corridor. The overall results show no disturbances exerted by green walls on the turbulent flow dynamics and on the air quality levels when compared to the baseline scenario (without green walls). The integrated scenario, which includes green walls, green roofs and a green corridor, will lead to potential local benefits of green infrastructures on O3 concentrations, followed by variable impacts on NO2 and particulate matter concentrations.",
-   "contentSize": 13975,
+   "contentSize": 25423,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Setting up a CFD model to evaluate the impact of green infrastructures on local air quality.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9.",
@@ -120,48 +120,184 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/1bb7b88a-ac55-4ef3-8a3d-e59d4398090b"
+     "@id": "https://w3id.org/ro-id/enrichment/019916fe-669d-4a50-95f6-9b28cf0182e6"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/49afdfdd-f8a1-4e11-bd36-e1248f69a713"
+     "@id": "https://w3id.org/ro-id/enrichment/02824165-4863-43a4-9130-7de8955d2db1"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/53ebb70c-5402-4be2-9aea-9c01ef7dc13e"
+     "@id": "https://w3id.org/ro-id/enrichment/03730993-533a-420f-b3a7-a49bb749fa82"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/55df6569-03d0-41f6-9fd9-01dc119bff4f"
+     "@id": "https://w3id.org/ro-id/enrichment/0c2949a9-91b3-46b3-8e16-e8d4076ccc43"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/67f35069-bfdf-40d8-b52a-354842173d22"
+     "@id": "https://w3id.org/ro-id/enrichment/0da29c48-a6e7-44be-b754-6a4afa239642"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6993153a-3ec8-4ea3-86b9-b132d7c7dee8"
+     "@id": "https://w3id.org/ro-id/enrichment/1474420d-633b-4b9a-80ce-5c997e2f7c7c"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/74237548-6233-481b-9c8c-d8fa74af6243"
+     "@id": "https://w3id.org/ro-id/enrichment/16cc87e4-eb77-4a60-945d-c2a24ffc3e4f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bb772d98-a186-4202-b3ce-f03b56111225"
+     "@id": "https://w3id.org/ro-id/enrichment/17863a3d-29ff-4275-8bbd-0b863d4e6d63"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/bf508317-839b-4905-9819-e1bb33eba9e5"
+     "@id": "https://w3id.org/ro-id/enrichment/19a331fd-942e-4e9b-acf4-759e392c3c3f"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/dcf0e21d-8d3d-4588-883e-32c3d4548ba6"
+     "@id": "https://w3id.org/ro-id/enrichment/1a5171dd-7b29-41e8-852e-e24db8872af9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/e0feb221-d2b8-4962-bad8-b71fe5912339"
+     "@id": "https://w3id.org/ro-id/enrichment/21460d17-375e-4e9e-97d1-cf7edecd5fcb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/21a78ba2-467a-43e3-8935-ce02c897b981"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/24d91627-5877-4b2d-b854-2ec183c287ef"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/25af02e6-db60-451b-814d-db748d016641"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2954f9c2-191c-4b19-8ca0-3147faff4cbb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/2d8f3b0c-cccc-4c03-8f8a-699d8ac05108"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3bf9ca65-0b89-4cc3-843b-3381269618a6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3d4487a3-e76c-41e6-95e4-b2ac8eb6a858"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3f78e9d8-665a-42ce-8177-3827d7ce3a96"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/43161fdd-46f4-47d9-a7f1-c1daad2ac455"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4f7e69e0-70fa-4c5c-a433-e528a65465bd"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/57105752-8331-4885-9495-76b7c407080a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5a425af7-3b69-4e2e-8dfe-451cf0a8879b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6c9b6246-ba3c-4c01-8ecc-b11313dd02ff"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6efa00a0-524f-4e30-bf6f-9c41db9da050"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/75e06ce6-2996-45d1-a25f-6206bb89ab2c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7a04666d-ccc8-49a4-a37e-64fdd794ec87"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7b94d5c6-add6-4364-8493-0abc4922caff"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/806feeb9-6191-4bf7-a8f2-c58d80c31c28"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/80e62add-65f7-458d-9fe5-43cd900bb658"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/813ea11c-65c4-43be-9b93-dd5bc6ee54e9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/82601daa-77af-4365-b6c9-ef4a9b91b7b2"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/87f2689c-48b0-4c0f-a7f1-c04129efcdf0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8af9b5a7-ed90-412d-b9e7-3f94f6698b63"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8ca2652e-bc42-4e1d-b5d1-d22d453c25ab"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/90f73d17-979c-4096-8187-b4bdc3355372"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9af38a05-952d-4543-9f7e-9942e92c9845"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a3a02979-7e4b-47af-8f93-c5545ef63786"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a5cfe6b5-15d6-4d4a-bdc7-af2c4918b12d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b63a5cbc-f561-45d4-b956-47af2bd62309"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b7b89a1d-25d0-4489-a24a-84567f15a062"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b9caff79-d933-42bc-a00c-620769ddc4a5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c1425148-d938-47e6-a604-f9a6fd77fa87"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c575e31a-05c5-4387-a897-d53529101f7a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/cd1665b5-c75e-4a97-bca3-dac71570c13e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d7d45295-5666-4f84-8733-a7ac78575717"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d85cf627-fc3c-4424-8137-09bff5a3caf6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/db8b88eb-2094-472c-b931-f79eca84daf8"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dfb810f5-3e7a-4d01-8f42-8de4f97f1075"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e17880b2-2f3d-49b3-88c9-bce4462014c5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e3c1a9ca-0147-4cb4-8993-210a51176262"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e52ff580-a729-4d59-b297-ea53f97dc115"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e578ad3b-a22f-42bd-a57e-6e304efa0585"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e86f8822-3432-45cb-9766-b842fbf70557"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eae7dd10-f955-4618-a5e8-59cbcf0b990c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ee3227f7-68ad-435b-9687-ef160452a925"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/efa12426-ae9e-4de4-9c98-b4ca5e3891b1"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/fa308fa2-9876-4d60-86d4-61e96c79b5ad"
     }
    ]
   },
@@ -170,14 +306,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.1007/s11869-024-01567-6",
@@ -194,20 +322,25 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/a-ascenso-u7wbwnrdxepy"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:30:50.032359+00:00",
-   "dateCreated": "2026-11-03T12:30:50.032359+00:00",
-   "dateModified": "2026-11-03T12:30:50.032359+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/03fb6c77-abe2-4c88-809a-43dedd4d3aec/download/",
+   "sdDatePublished": "2026-11-03 12:30:50.032359+00:00",
+   "dateCreated": "2026-11-03 12:30:50.032359+00:00",
+   "dateModified": "2026-11-03 12:30:54.490923+00:00",
+   "contentUrl": "https://doi.org/10.1007/s11869-024-01567-6",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "AbstractGreen infrastructures have been pointed out as innovative solutions to deal with current and future challenges related to air pollution and climate change. Although the potential of green infrastructures, such as green walls and green roofs, to mitigate air pollution has been documented, evidence at a local scale is still limited. This work aims to increase knowledge about the potentialities of green infrastructures in improving local air quality, focusing on particulate matter, nitrogen dioxide and ozone pollutants, and by using a local-scale computational fluid dynamics model. The ENVI-met model was applied to a particular hour of a summer day over a built-up environment centred on a main avenue in the city of Lisbon (Portugal). The dimensions of the computational domain are 618 m × 594 m × 143 m, and it contains 184 buildings, with the tallest building being 56 m. In addition to the baseline simulation, modelling was also done considering the application of green walls and green roofs to specific buildings located near the main avenue, together with a green corridor. The overall results show no disturbances exerted by green walls on the turbulent flow dynamics and on the air quality levels when compared to the baseline scenario (without green walls). The integrated scenario, which includes green walls, green roofs and a green corridor, will lead to potential local benefits of green infrastructures on O3 concentrations, followed by variable impacts on NO2 and particulate matter concentrations."
   },
   {
    "@id": "https://id.crossref.org/contributor/v-rodrigues-u7wbwnrdxepy",
    "foaf:givenName": "V.",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:familyName": "Rodrigues",
    "name": "V. Rodrigues",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -219,14 +352,18 @@
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-6559-4802"
    },
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "S.",
    "name": "S. Rafael",
    "foaf:familyName": "Rafael"
   },
   {
    "@id": "https://id.crossref.org/contributor/b-augusto-u7wbwnrdxepy",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "name": "B. Augusto",
    "foaf:familyName": "Augusto",
    "foaf:givenName": "B.",
@@ -237,7 +374,9 @@
   {
    "@id": "https://id.crossref.org/contributor/k-oliveira-u7wbwnrdxepy",
    "foaf:familyName": "Oliveira",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0001-5582-2747"
    },
@@ -247,7 +386,9 @@
   {
    "@id": "https://id.crossref.org/contributor/d-nascimento-u7wbwnrdxepy",
    "foaf:givenName": "D.",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-2705-2244"
    },
@@ -256,25 +397,20 @@
   },
   {
    "@id": "https://id.crossref.org/issn/1873-9318",
-   "bibo:issn": [
-    "1873-9326",
-    "1873-9318"
+   "bibo:issn": "1873-9318",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
    ],
-   "@type": "http://purl.org/ontology/bibo/Journal",
    "name": "Air Quality, Atmosphere &amp; Health",
-   "http://www.w3.org/2002/07/owl#sameAs": [
-    "urn:issn:1873-9326",
-    "urn:issn:1873-9318"
-   ],
-   "http://prismstandard.org/namespaces/basic/2.1/issn": [
-    "1873-9318",
-    "1873-9326"
-   ]
+   "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:1873-9318",
+   "http://prismstandard.org/namespaces/basic/2.1/issn": "1873-9326"
   },
   {
    "@id": "https://id.crossref.org/contributor/a-i-miranda-u7wbwnrdxepy",
    "foaf:familyName": "Miranda",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:givenName": "A. I.",
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0001-5807-5820"
@@ -284,7 +420,9 @@
   {
    "@id": "https://id.crossref.org/contributor/a-ascenso-u7wbwnrdxepy",
    "foaf:givenName": "A.",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-0244-7231"
    },
@@ -310,10 +448,13 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:30:52.470461+00:00",
-   "dateCreated": "2026-11-03T12:30:52.470461+00:00",
-   "dateModified": "2026-11-03T12:30:52.470461+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/66d6b54b-12ea-4b9a-a33e-61a28029e454/download/"
+   "sdDatePublished": "2026-11-03 12:30:52.470461+00:00",
+   "dateCreated": "2026-11-03 12:30:52.470461+00:00",
+   "dateModified": "2026-11-03 12:30:52.850555+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAcFQ912urAJCeQiM6CXRCmuqfrlLLwqtA1RW37C2zpUA",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0",
@@ -334,39 +475,21 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-11-03T12:30:53.255488+00:00",
-   "dateCreated": "2026-11-03T12:30:53.255488+00:00",
-   "dateModified": "2026-11-03T12:30:53.255488+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/636045d5-4b53-45f7-9169-ea9121e3e5ce/download/"
+   "sdDatePublished": "2026-11-03 12:30:53.255488+00:00",
+   "dateCreated": "2026-11-03 12:30:53.255488+00:00",
+   "dateModified": "2026-11-03 12:30:53.639605+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/product/1",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/6"
    },
-   "@type": "https://schema.org/Product",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/4"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/7"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/6"
-    }
+   "@type": [
+    "https://schema.org/Product"
    ],
    "https://schema.org/keywords": "cfd model, Gi benefit, green roofs, CFD model, ozone pollutant, hot spots, effectiveness of Gi, disposal method, pollutant dispersion module, modelling setup, isoprene-induced reactions, surface resistance, diffusion equation, chemistry module, deposition velocity, layer resistance, default pavement, tree characteristic, aviation emission, surface parameter, emission source"
   },
@@ -375,12 +498,16 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3128760"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Barcelona"
   },
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/2",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Portugal",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
@@ -388,7 +515,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/6",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Rodrigues",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/1547449"
@@ -397,7 +526,9 @@
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/7",
    "https://schema.org/name": "Aveiro",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/8010417"
    }
@@ -405,7 +536,9 @@
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/1",
    "https://schema.org/name": "Santiago",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3871336"
    }
@@ -415,163 +548,629 @@
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2036119"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Liao"
   },
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/spatial/3",
    "https://schema.org/name": "Lisbon",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ceea0301-5001-4afd-8e50-27b384e6ffbc",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/75e06ce6-2996-45d1-a25f-6206bb89ab2c",
+   "name": "potential",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.080536912751677"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/53ebb70c-5402-4be2-9aea-9c01ef7dc13e",
-   "name": "Climate Hazard",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/dfb810f5-3e7a-4d01-8f42-8de4f97f1075",
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Environmental pollution/Air pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Air pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25af02e6-db60-451b-814d-db748d016641",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.21271076523995",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "In addition to the baseline simulation, modelling was also done considering the application of green walls and green roofs to specific buildings located near the main avenue, together with a green corridor.",
+   "https://w3id.org/ro/terms/earth-science#score": "12.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/21460d17-375e-4e9e-97d1-cf7edecd5fcb",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/e3849d76-f1a0-4b3c-ad64-30669503fdda"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/55df6569-03d0-41f6-9fd9-01dc119bff4f",
-   "name": "Funding",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/6b9255cb-babc-4628-9d26-099aadb88b84"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/43f8005e-3653-4601-89da-3e3d0d137d39",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/74237548-6233-481b-9c8c-d8fa74af6243",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Policy Scale",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/0dd2dcc8-79a4-4193-84b9-b5d873c2935a"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/34e189c3-02bb-43c4-b898-aa8ade4cbc47",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6993153a-3ec8-4ea3-86b9-b132d7c7dee8",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9b577878-24ba-45e1-a9f0-33e5e496a544"
+    "@id": "https://w3id.org/ro-id/enrichment/f6afe705-5b4e-4e73-8593-0d810476eb86"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/82601daa-77af-4365-b6c9-ef4a9b91b7b2",
+   "name": "Earth Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a3a02979-7e4b-47af-8f93-c5545ef63786",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/ed566801-137c-44a6-a8b5-597217d99957"
+   },
+   "name": "IPCC"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/19a331fd-942e-4e9b-acf4-759e392c3c3f",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/aeca4ef3-cc5e-4515-aae4-8deda7e13140"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Geographical Scope"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3f78e9d8-665a-42ce-8177-3827d7ce3a96",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "8.9",
+   "name": "roof",
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.478168264110758"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8af9b5a7-ed90-412d-b9e7-3f94f6698b63",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Climate change",
+   "name": "Climate change"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e17880b2-2f3d-49b3-88c9-bce4462014c5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.756123535676254",
+   "https://w3id.org/ro/terms/earth-science#score": "10.1",
+   "name": "pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f6afe705-5b4e-4e73-8593-0d810476eb86",
+   "name": "none",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/24d91627-5877-4b2d-b854-2ec183c287ef",
+   "name": "User Needs (RAST)",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/261f6c72-64a9-48ea-b644-37901dba0274"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/18833b16-5f6d-449e-9aef-4f1954f1d588",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Modeling/ Simulation"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e3c1a9ca-0147-4cb4-8993-210a51176262",
+   "https://w3id.org/ro/terms/earth-science#path": "Environment",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Environment"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1a5171dd-7b29-41e8-852e-e24db8872af9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Meteorology and climatology"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/21a78ba2-467a-43e3-8935-ce02c897b981",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.080536912751677",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.4",
+   "name": "air pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ed566801-137c-44a6-a8b5-597217d99957",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Structural/physical: Ecosystem-based"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/57105752-8331-4885-9495-76b7c407080a",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.88366890380313",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "air quality",
+   "https://w3id.org/ro/terms/earth-science#score": "7.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/43161fdd-46f4-47d9-a7f1-c1daad2ac455",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.1",
+   "name": "model",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.5612353567625155"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2954f9c2-191c-4b19-8ca0-3147faff4cbb",
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q45"
+   },
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2264397"
+   },
+   "name": "Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0c2949a9-91b3-46b3-8e16-e8d4076ccc43",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Fluid mechanics and thermodynamics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2ff75e9f-63b0-4d4a-97a5-6020c6923573",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Urban"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8ca2652e-bc42-4e1d-b5d1-d22d453c25ab",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.176783812566562",
+   "name": "climate change",
+   "https://w3id.org/ro/terms/earth-science#score": "5.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5a425af7-3b69-4e2e-8dfe-451cf0a8879b",
+   "name": "pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.3",
+   "https://w3id.org/ro/terms/earth-science#normScore": "14.093959731543624"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c575e31a-05c5-4387-a897-d53529101f7a",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/2ff75e9f-63b0-4d4a-97a5-6020c6923573"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Climate-ADAPT Adaptation Sectors"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/49afdfdd-f8a1-4e11-bd36-e1248f69a713",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/80e62add-65f7-458d-9fe5-43cd900bb658",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.20754716981132",
+   "name": "particulate matter concentration"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a1bfff5b-4940-40f5-8372-da126e5b3c64",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Not reported/ Unknown"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b9caff79-d933-42bc-a00c-620769ddc4a5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.00223713646532",
+   "https://w3id.org/ro/terms/earth-science#score": "7.6",
+   "name": "wall"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/fa308fa2-9876-4d60-86d4-61e96c79b5ad",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.436241610738254",
+   "name": "roof"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4f7e69e0-70fa-4c5c-a433-e528a65465bd",
+   "name": "Climate Hazard",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/43f8005e-3653-4601-89da-3e3d0d137d39"
+    "@id": "https://w3id.org/ro-id/enrichment/165ac892-6257-4c3f-aea6-f65a28731c60"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/e3849d76-f1a0-4b3c-ad64-30669503fdda",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/813ea11c-65c4-43be-9b93-dd5bc6ee54e9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environment pollution"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/1bb7b88a-ac55-4ef3-8a3d-e59d4398090b",
+   "@id": "https://w3id.org/ro-id/enrichment/e52ff580-a729-4d59-b297-ea53f97dc115",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "ozone pollutant",
+   "https://w3id.org/ro/terms/earth-science#score": "9.0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "16.9811320754717"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/533814ec-2661-489d-a428-8a28e4edea0a",
+   "name": "Air pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7b94d5c6-add6-4364-8493-0abc4922caff",
+   "name": "Environmental pollution",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Environmental pollution"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/db8b88eb-2094-472c-b931-f79eca84daf8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "43.54838709677419",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "construction industry",
+   "https://w3id.org/ro/terms/earth-science#score": "5.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6efa00a0-524f-4e30-bf6f-9c41db9da050",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Key Type Measures",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/f0bd9753-b5ce-4efb-8727-08a074583bea"
+    "@id": "https://w3id.org/ro-id/enrichment/6c359be8-5aa6-43bd-90f3-39a24cd6dcad"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3d4487a3-e76c-41e6-95e4-b2ac8eb6a858",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "1.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.096774193548386",
+   "name": "physics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ee3227f7-68ad-435b-9687-ef160452a925",
+   "https://w3id.org/ro/terms/earth-science#score": "8.7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "air quality",
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.265175718849841"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d85cf627-fc3c-4424-8137-09bff5a3caf6",
+   "name": "a summer day",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9af38a05-952d-4543-9f7e-9942e92c9845",
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.547169811320757",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.3",
+   "name": "green corridor"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2d8f3b0c-cccc-4c03-8f8a-699d8ac05108",
+   "name": "CFD model",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "26.60377358490566",
+   "https://w3id.org/ro/terms/earth-science#score": "14.1"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/efa12426-ae9e-4de4-9c98-b4ca5e3891b1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.135250266240683",
+   "name": "potential",
+   "https://w3id.org/ro/terms/earth-science#score": "6.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/019916fe-669d-4a50-95f6-9b28cf0182e6",
+   "name": "Atmospheric Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/87f2689c-48b0-4c0f-a7f1-c04129efcdf0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "42.15304798962387",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "Although the potential of green infrastructures, such as green walls and green roofs, to mitigate air pollution has been documented, evidence at a local scale is still limited.",
+   "https://w3id.org/ro/terms/earth-science#score": "32.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7a04666d-ccc8-49a4-a37e-64fdd794ec87",
+   "https://w3id.org/ro/terms/earth-science#score": "9.5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.117145899893506",
+   "name": "wall"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eae7dd10-f955-4618-a5e8-59cbcf0b990c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "evidence",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.644302449414272",
+   "https://w3id.org/ro/terms/earth-science#score": "5.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/bd411c68-6f76-463b-b30b-113154e340b2",
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.4313099041533555",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "5.1",
+   "name": "building"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/1a00ffdf-bbe1-4f90-a639-3eb28a0b6641",
+   "name": "Local policy",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/aeca4ef3-cc5e-4515-aae4-8deda7e13140",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/03730993-533a-420f-b3a7-a49bb749fa82",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "particulate matter",
+   "https://w3id.org/ro/terms/earth-science#normScore": "13.422818791946307",
+   "https://w3id.org/ro/terms/earth-science#score": "6.0"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/90f73d17-979c-4096-8187-b4bdc3355372",
+   "name": "Lisbon",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Key Type Measures"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/67f35069-bfdf-40d8-b52a-354842173d22",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ceea0301-5001-4afd-8e50-27b384e6ffbc"
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0dd2dcc8-79a4-4193-84b9-b5d873c2935a",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/e0feb221-d2b8-4962-bad8-b71fe5912339",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology",
+   "@id": "https://w3id.org/ro-id/enrichment/b7b89a1d-25d0-4489-a24a-84567f15a062",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Policy Scale",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d91fb41c-e8af-4b37-aa6f-a9d38842cd14"
+    "@id": "https://w3id.org/ro-id/enrichment/1a00ffdf-bbe1-4f90-a639-3eb28a0b6641"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d91fb41c-e8af-4b37-aa6f-a9d38842cd14",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/1474420d-633b-4b9a-80ce-5c997e2f7c7c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.324813631522898",
+   "name": "infrastructure",
+   "https://w3id.org/ro/terms/earth-science#score": "5.0"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/dcf0e21d-8d3d-4588-883e-32c3d4548ba6",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/165ac892-6257-4c3f-aea6-f65a28731c60",
+   "name": "Non specific",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d7d45295-5666-4f84-8733-a7ac78575717",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
+   "name": "Geosciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/17863a3d-29ff-4275-8bbd-0b863d4e6d63",
+   "name": "Funding",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/a1bfff5b-4940-40f5-8372-da126e5b3c64"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/806feeb9-6191-4bf7-a8f2-c58d80c31c28",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.028753993610225",
+   "name": "air pollution",
+   "https://w3id.org/ro/terms/earth-science#score": "6.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3bf9ca65-0b89-4cc3-843b-3381269618a6",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "44.354838709677416",
+   "name": "ecology",
+   "https://w3id.org/ro/terms/earth-science#score": "5.5"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/261f6c72-64a9-48ea-b644-37901dba0274",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Identification of adaptation options"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/02824165-4863-43a4-9130-7de8955d2db1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Knowledge Sector (EEA)",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/a89f0ad1-ecf1-4c71-9dca-2c16e816b63b"
+    "@id": "https://w3id.org/ro-id/enrichment/533814ec-2661-489d-a428-8a28e4edea0a"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/bf508317-839b-4905-9819-e1bb33eba9e5",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "User Needs (RAST)",
+   "@id": "https://w3id.org/ro-id/enrichment/16cc87e4-eb77-4a60-945d-c2a24ffc3e4f",
+   "https://w3id.org/ro/terms/earth-science#score": "32.1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "41.63424124513619",
+   "name": "Setting up a CFD model to evaluate the impact of green infrastructures on local air quality AbstractGreen infrastructures have been pointed out as innovative solutions to deal with current and future challenges related to air pollution and climate change."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cd1665b5-c75e-4a97-bca3-dac71570c13e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "25.660377358490567",
+   "name": "AbstractGreen infrastructure",
+   "https://w3id.org/ro/terms/earth-science#score": "13.6"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e86f8822-3432-45cb-9766-b842fbf70557",
+   "https://w3id.org/ro/terms/earth-science#score": "3.1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "work",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.301384451544197"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/0da29c48-a6e7-44be-b754-6a4afa239642",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.880724174653889",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.4",
+   "name": "particulate"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b63a5cbc-f561-45d4-b956-47af2bd62309",
+   "https://w3id.org/ro/terms/earth-science#score": "4.6",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "corridor",
+   "https://w3id.org/ro/terms/earth-science#normScore": "4.898828541001065"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6c9b6246-ba3c-4c01-8ecc-b11313dd02ff",
+   "name": "Methodology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/34e189c3-02bb-43c4-b898-aa8ade4cbc47"
+    "@id": "https://w3id.org/ro-id/enrichment/18833b16-5f6d-449e-9aef-4f1954f1d588"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/98696401-b3ca-4b7a-9f7b-6b795a519865",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/c1425148-d938-47e6-a604-f9a6fd77fa87",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ],
+   "name": "Engineering"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/6b9255cb-babc-4628-9d26-099aadb88b84",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/a5cfe6b5-15d6-4d4a-bdc7-af2c4918b12d",
+   "name": "Environmental Science and Management",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/a89f0ad1-ecf1-4c71-9dca-2c16e816b63b",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/e578ad3b-a22f-42bd-a57e-6e304efa0585",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Environmental Sciences"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/bb772d98-a186-4202-b3ce-f03b56111225",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/98696401-b3ca-4b7a-9f7b-6b795a519865"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/9b577878-24ba-45e1-a9f0-33e5e496a544",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/f0bd9753-b5ce-4efb-8727-08a074583bea",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/6c359be8-5aa6-43bd-90f3-39a24cd6dcad",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Nature-based Solutions and Ecosystem-based Approach"
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
-   "@type": "http://xmlns.com/foaf/0.1/Agent",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ],
    "name": "Esteban Gonzalez"
   }
  ]

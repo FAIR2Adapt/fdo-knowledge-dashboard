@@ -1,6 +1,9 @@
 {
  "@context": [
   "https://w3id.org/ro/crate/1.2/context",
+  "https://w3id.org/ro/terms/earth-science#",
+  "https://w3id.org/ro/terms/workflow-run#",
+  "https://w3id.org/ro/terms/test#",
   {
    "citeAs": "https://www.w3.org/ns/iana/link-relations/relation#cite-as",
    "citeAs2": "http://www.iana.org/assignments/relation/cite-as",
@@ -52,10 +55,7 @@
    "softwareRequirements": "https://schema.org/softwareRequirements",
    "geonames": "https://w3id.org/ro/terms/earth-science#geonames",
    "value": "https://w3id.org/ro/terms/earth-science#value",
-   "accountablePerson": "https://schema.org/accountablePerson",
-   "earth-science": "https://w3id.org/ro/terms/earth-science#",
-   "workflow-run": "https://w3id.org/ro/terms/workflow-run#",
-   "test": "https://w3id.org/ro/terms/test#"
+   "accountablePerson": "https://schema.org/accountablePerson"
   }
  ],
  "@graph": [
@@ -100,13 +100,13 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "datePublished": "2026-10-28T14:56:26.000258+00:00",
-   "dateCreated": "2026-10-28T14:56:26.000258+00:00",
-   "dateModified": "2026-12-11 09:00:34.590000+00:00",
+   "datePublished": "2026-10-28 14:56:26.000258+00:00",
+   "dateCreated": "2026-10-28 14:56:26.000258+00:00",
+   "dateModified": "2026-11-06 16:13:39.828919+00:00",
    "contributor": [],
    "name": "Evaluating the Cooling Potential of Urban Green Spaces to Tackle Urban Climate Change in Lisbon",
    "description": "The increase and optimization of urban vegetation has been considered an effective mitigation measure of an urban heat island (UHI), with positive effects on human thermal comfort. In this study, the cooling potential of all green spaces in Lisbon was estimated. For that, several mobile measurements of air temperature data were made in a single park (Gulbenkian’s Garden). These measurements were used for the interpolation of air temperature. Furthermore, urban biomass was estimated using remote sensing products, namely Landsat satellite images. Ultimately, a linear regression model was built from the relation between vegetation density and air temperature. Results regarding the estimation of biomass (AGB) in the city of Lisbon were higher in winter than in summer. The urban green spaces cooling potential model showed that for every decrease of 1 °C in air temperature between a measuring point and a reference station we need to increase the area covered by vegetation by 50 m2 (planar measure). This methodology can be applied in other urban areas for the quantification of the cooling effect provided by vegetation in order to improve urban climate thermal conditions and human well-being and, consequently, to mitigate some consequences of future climate change.",
-   "contentSize": 12565,
+   "contentSize": 22893,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/a2181b38-54e0-4393-8839-591145a10cc8/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Evaluating the Cooling Potential of Urban Green Spaces to Tackle Urban Climate Change in Lisbon.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8.",
@@ -116,48 +116,181 @@
    "about": {
     "@id": "http://eurovoc.europa.eu/2919"
    },
-   "http://w3id.org/ro-id/rohub/model#community": [
-    {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
-    }
-   ],
    "https://schema.org/isRelatedTo": {
     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/product/1"
    },
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
    "http://w3id.org/ro-id/rohub/model#enrichmentSubject": [
     {
-     "@id": "https://w3id.org/ro-id/enrichment/071b7bf5-2d28-479b-92ed-6d7efe600c00"
+     "@id": "https://w3id.org/ro-id/enrichment/05c4a9f4-600d-45f1-9195-90fe11705917"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0ac60337-f73d-4cac-86b9-3ade6570db2b"
+     "@id": "https://w3id.org/ro-id/enrichment/072afcd0-a56a-4c20-809c-5f3f806c4155"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/0ac64186-f204-4e2e-8120-9d2a3a8d2d1f"
+     "@id": "https://w3id.org/ro-id/enrichment/10354ad4-8737-4bc7-be9c-50ae9cad163b"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/25a362cf-7d05-4e73-b3f6-8be068d62d9d"
+     "@id": "https://w3id.org/ro-id/enrichment/199eb664-03f2-4d48-b8e5-18657930ceb9"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/4bdc42c7-3b56-4006-8088-44eeb96dc7c7"
+     "@id": "https://w3id.org/ro-id/enrichment/20b9c436-b22e-40ce-a56c-24dffacd4923"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/6a77c25c-30eb-42d0-b855-6fe1e906bacb"
+     "@id": "https://w3id.org/ro-id/enrichment/2260849e-2f2d-4893-abb4-36be8e315534"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/888b6b44-fe9e-4091-8372-833157c6f367"
+     "@id": "https://w3id.org/ro-id/enrichment/252c965d-78af-4136-ba5d-d6732ccd4431"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/96dd6033-fd22-4457-82fa-799fcf18595e"
+     "@id": "https://w3id.org/ro-id/enrichment/2c4a2ab5-1601-4afc-8bcc-95d5525c3b33"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/ac9ffcda-9e5c-477e-8563-bdb1e4d42856"
+     "@id": "https://w3id.org/ro-id/enrichment/32618e2b-b029-4cc3-a256-a710756fb4e3"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/c4750f04-540d-4dd9-be95-e324c7b44b75"
+     "@id": "https://w3id.org/ro-id/enrichment/32a9998e-aa94-47be-8215-97475887c24e"
     },
     {
-     "@id": "https://w3id.org/ro-id/enrichment/d1f24675-224b-4647-8a08-b1b63ae7b104"
+     "@id": "https://w3id.org/ro-id/enrichment/33b1820c-ca41-4363-bedd-72f6384eafba"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3b64964c-06b4-44ce-a89a-e12856f3b331"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/3d524e87-b3b0-4cdf-bd99-9e71838af16f"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/40c22633-edaa-44b5-9773-ba16e05a97ea"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/42e95e95-5bc6-4c01-ba3e-bf6fc906539e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/46d590a4-ea0e-4ae0-bea0-9cbc39545076"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/47b080ee-582a-49ff-9dbe-f66de763e193"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4b68979e-c0ce-4b62-946a-8abc8ee09997"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/4da79a71-f01a-400c-87a6-40a6b9a7a9a5"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/500e626b-0af2-46a8-ad02-c84ee90cb085"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/57cdbebe-aa4c-44ad-86b2-fc33e4720e57"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5828cd8d-e8ac-4591-81e8-207f96d5ecbc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/5ed3b2bb-8982-4bfb-bf34-b6b80d88d0c0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/648d974c-b58a-4d9a-b8a5-b760a504d477"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/68a658d4-b05e-4daa-a4db-9ccd26f0ff0c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/696b0bc9-530d-48ce-87bb-b09ebe85b135"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6ccc3db1-a9b6-4e19-ad40-a1ccdf6d12fb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/6e673735-22a9-4fb1-bca0-78ee8cec31dc"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/74861f54-c011-4da2-9722-89be18170c8d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7b1ba6ce-4f71-43ea-9c2a-26592f80b29a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/7bcf23f2-0f3b-44d8-b697-e348b565f702"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/88c765cb-47ff-44e2-874f-8f4d4f2554f6"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/88d1e224-847a-4e28-9816-45c3a342a3d3"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/896801cf-f943-4d9e-a4c9-d4bef180ca51"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/8f90aacd-f19e-4655-a94a-2f199587cf9d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/906886fd-5c39-43b8-8199-fa81e58e1afa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9c02fd54-ec42-483b-97b7-dc36ab687134"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9d199596-1f1d-49c1-bb9a-f82d90d619cf"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/9e329f25-90fb-4c52-8a39-3748f33f5d5a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a0b0cd61-c3f6-4d42-bbcd-92f6dac7c06a"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a53b07b4-bea6-4ff4-941b-d2d1ed650c8c"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a628ad94-503f-407e-bb27-3de94fed0a9d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/a8af2712-57b8-4ea7-990e-47de78776578"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b5536bfa-417e-4449-a623-08c9cf3862a0"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/b62331f7-3b75-42af-b804-702dd500306b"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c50d8ca2-2359-4b7d-a089-54c1fb8e8eec"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/c6889b1e-662b-497a-93df-646f311ee6b9"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/d59706a7-57e3-4f82-9ef8-12ada77220f4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/da0c1dc7-52e9-4926-9914-43182ae5f8cb"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/dfd6a595-8758-45ba-a4dc-dbfaf544297d"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e1f66633-400d-4721-95a2-1de521b46ae4"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/e82fa750-f097-4837-9a20-a8b921b0e68e"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/eed8c870-b2e4-45b2-8417-76089fd2cbfa"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f59bf7c8-8485-4def-8eb1-0215caa4e9ed"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f753a361-d055-4f71-ac8c-8a46dbb0b601"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/f7b5e7f2-bfda-48b5-b483-849b34c7b591"
+    },
+    {
+     "@id": "https://w3id.org/ro-id/enrichment/ff918a55-78da-4d57-8669-d3375d78653b"
     }
    ]
   },
@@ -166,14 +299,6 @@
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
    "description": ""
-  },
-  {
-   "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
-   "@type": "http://w3id.org/ro-id/rohub/model#community",
-   "name": "Climate Adaptation Hub Portugal",
-   "description": "FAIR2Adapt Case study 4 -  Developing and testing a FAIR-by-design national adaptation hub, with the aim to find, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.",
-   "email": "igmarques@fc.ul.pt",
-   "url": "https://fair2adapt-eosc.eu/index.php/case-study-4-developing-and-testing-a-fair-by-design-national-adaptation-hub/"
   },
   {
    "@id": "https://doi.org/10.3390/su11092480",
@@ -190,14 +315,17 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/antonio-lopes-3qlmtxlf0l0cj"
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:56:35.122656+00:00",
-   "dateCreated": "2026-10-28T14:56:35.122656+00:00",
-   "dateModified": "2026-10-28T14:56:35.122656+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/522f7b57-3763-4aa7-bcfb-de9e6790d5fe/download/",
+   "sdDatePublished": "2026-10-28 14:56:35.122656+00:00",
+   "dateCreated": "2026-10-28 14:56:35.122656+00:00",
+   "dateModified": "2026-10-28 14:56:43.103196+00:00",
+   "contentUrl": "https://doi.org/10.3390/su11092480",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   },
    "description": "The increase and optimization of urban vegetation has been considered an effective mitigation measure of an urban heat island (UHI), with positive effects on human thermal comfort. In this study, the cooling potential of all green spaces in Lisbon was estimated. For that, several mobile measurements of air temperature data were made in a single park (Gulbenkian’s Garden). These measurements were used for the interpolation of air temperature. Furthermore, urban biomass was estimated using remote sensing products, namely Landsat satellite images. Ultimately, a linear regression model was built from the relation between vegetation density and air temperature. Results regarding the estimation of biomass (AGB) in the city of Lisbon were higher in winter than in summer. The urban green spaces cooling potential model showed that for every decrease of 1 °C in air temperature between a measuring point and a reference station we need to increase the area covered by vegetation by 50 m2 (planar measure). This methodology can be applied in other urban areas for the quantification of the cooling effect provided by vegetation in order to improve urban climate thermal conditions and human well-being and, consequently, to mitigate some consequences of future climate change."
   },
   {
@@ -205,7 +333,9 @@
    "http://www.w3.org/2002/07/owl#sameAs": {
     "@id": "https://orcid.org/0000-0002-0829-2402"
    },
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:familyName": "Reis",
    "foaf:givenName": "ClÃ¡udia",
    "name": "ClÃ¡udia Reis"
@@ -213,7 +343,9 @@
   {
    "@id": "https://id.crossref.org/contributor/antonio-lopes-3qlmtxlf0l0cj",
    "foaf:givenName": "AntÃ³nio",
-   "@type": "http://xmlns.com/foaf/0.1/Person",
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Person"
+   ],
    "foaf:familyName": "Lopes",
    "name": "AntÃ³nio Lopes",
    "http://www.w3.org/2002/07/owl#sameAs": {
@@ -223,7 +355,9 @@
   {
    "@id": "https://id.crossref.org/issn/2071-1050",
    "name": "Sustainability",
-   "@type": "http://purl.org/ontology/bibo/Journal",
+   "@type": [
+    "http://purl.org/ontology/bibo/Journal"
+   ],
    "http://prismstandard.org/namespaces/basic/2.1/issn": "2071-1050",
    "bibo:issn": "2071-1050",
    "http://www.w3.org/2002/07/owl#sameAs": "urn:issn:2071-1050"
@@ -247,14 +381,19 @@
     }
    ],
    "contributor": [],
-   "sdDatePublished": "2026-10-28T14:56:39.994524+00:00",
-   "dateCreated": "2026-10-28T14:56:39.994524+00:00",
-   "dateModified": "2026-10-28T14:56:39.994524+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/6579608f-1eb9-4179-8203-0dc06d0f2881/download/"
+   "sdDatePublished": "2026-10-28 14:56:39.994524+00:00",
+   "dateCreated": "2026-10-28 14:56:39.994524+00:00",
+   "dateModified": "2026-10-28 14:56:41.480821+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAD_buUDt_YXDo8Oc0FJHTqdmn2G9LsaXNXjOolerIg4Q",
+   "license": {
+    "@id": "https://choosealicense.com/no-permission/"
+   }
   },
   {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/1",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2264397"
    },
@@ -262,7 +401,9 @@
   },
   {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/3",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Atlantic Ocean",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/3373405"
@@ -270,200 +411,639 @@
   },
   {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/2",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Lisbon",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2267057"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/product/1",
-   "https://schema.org/license": {
-    "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
-   },
-   "@type": "https://schema.org/Product",
-   "https://schema.org/spatialCoverage": [
-    {
-     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/1"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/3"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/5"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/2"
-    },
-    {
-     "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/4"
-    }
-   ],
-   "https://schema.org/keywords": "remote sensing method, Universidade de Lisboa, ground biomass, Normalized Difference Vegetation Index, UHI effect, remote sensing products, Lisbon City Hall, air temperature data, air temperature anomaly, air temperature datum, Lisbon population, Gulbenkian's garden, green space, relative humidity value, city of Lisbon, Monsanto hill"
-  },
-  {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/5",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2737506;8011710"
    },
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Monsanto"
   },
   {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/4",
-   "@type": "https://schema.org/Place",
+   "@type": [
+    "https://schema.org/Place"
+   ],
    "https://schema.org/name": "Tagus River",
    "https://schema.org/url": {
     "@id": "https://www.geonames.org/2262787"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/071b7bf5-2d28-479b-92ed-6d7efe600c00",
-   "name": "Key Type Measures",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/ca1e3038-ca5a-47d0-b8b8-c155f49f2511"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/0ac64186-f204-4e2e-8120-9d2a3a8d2d1f",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/d5584717-33b3-4aed-b765-880c80ac9cc1"
+   "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/product/1",
+   "https://schema.org/spatialCoverage": {
+    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/4"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate Hazard"
+   "@type": [
+    "https://schema.org/Product"
+   ],
+   "https://schema.org/keywords": "remote sensing method, Universidade de Lisboa, ground biomass, Normalized Difference Vegetation Index, UHI effect, remote sensing products, Lisbon City Hall, air temperature data, air temperature anomaly, air temperature datum, Lisbon population, Gulbenkian's garden, green space, relative humidity value, city of Lisbon, Monsanto hill"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/0ac60337-f73d-4cac-86b9-3ade6570db2b",
-   "name": "Stakeholders",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/9e952cb0-d803-4aef-953d-9e69cdd8f8f0"
-   }
+   "@id": "https://w3id.org/ro-id/enrichment/3d524e87-b3b0-4cdf-bd99-9e71838af16f",
+   "name": "Plant",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "https://w3id.org/ro/terms/earth-science#path": "Human interest/Plant"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/82f7b2ee-9665-47cd-8a54-207d4969eb4f",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/b62331f7-3b75-42af-b804-702dd500306b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.7",
+   "name": "consequence",
+   "https://w3id.org/ro/terms/earth-science#normScore": "9.853249475890983"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/21a05894-da53-45ac-8f44-b821bf054d80",
+   "name": "Monitoring, evaluating and learning",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5828cd8d-e8ac-4591-81e8-207f96d5ecbc",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "in summer"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/696b0bc9-530d-48ce-87bb-b09ebe85b135",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.939745075318655",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "urban area",
+   "https://w3id.org/ro/terms/earth-science#score": "3.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/268ba6f7-a706-4a4c-8ff8-5de2e115bf54",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d5584717-33b3-4aed-b765-880c80ac9cc1",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/f59bf7c8-8485-4def-8eb1-0215caa4e9ed",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "Tackle Urban climate change",
+   "https://w3id.org/ro/terms/earth-science#score": "8.5",
+   "https://w3id.org/ro/terms/earth-science#normScore": "22.8494623655914"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ca1e3038-ca5a-47d0-b8b8-c155f49f2511",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/68a658d4-b05e-4daa-a4db-9ccd26f0ff0c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Climate change",
+   "https://w3id.org/ro/terms/earth-science#path": "Environment/Climate change"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/4bdc42c7-3b56-4006-8088-44eeb96dc7c7",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Knowledge Sector (EEA)",
+   "@id": "https://w3id.org/ro-id/enrichment/921355de-132c-4299-8961-935c6e3653d1",
+   "name": "Extreme heat",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/42e95e95-5bc6-4c01-ba3e-bf6fc906539e",
+   "https://w3id.org/ro/terms/earth-science#normScore": "20.6989247311828",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "name": "linear regression model",
+   "https://w3id.org/ro/terms/earth-science#score": "7.7"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2260849e-2f2d-4893-abb4-36be8e315534",
+   "name": "Climate Hazard",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/488e2646-bedd-4f9b-bf0a-7d160d4a17e3"
+    "@id": "https://w3id.org/ro-id/enrichment/921355de-132c-4299-8961-935c6e3653d1"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/25c6b1ad-3882-4172-8cad-8ffb24cd91d4",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/a0b0cd61-c3f6-4d42-bbcd-92f6dac7c06a",
+   "name": "climate change",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.578616352201255",
+   "https://w3id.org/ro/terms/earth-science#score": "6.0"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/888b6b44-fe9e-4091-8372-833157c6f367",
-   "name": "User Needs (RAST)",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/33b1820c-ca41-4363-bedd-72f6384eafba",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "result",
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.61297798377752",
+   "https://w3id.org/ro/terms/earth-science#score": "15.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/40c22633-edaa-44b5-9773-ba16e05a97ea",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/41835425-d2ab-4659-ae9c-cebec5a183d2"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/aec3ecfe-e661-4865-b7b6-6d03c24b2b70",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/c4750f04-540d-4dd9-be95-e324c7b44b75",
-   "name": "Policy Scale",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/2df37954-57f2-4e6a-add6-7a2d5d198194"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/96dd6033-fd22-4457-82fa-799fcf18595e",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/82f7b2ee-9665-47cd-8a54-207d4969eb4f"
+    "@id": "https://w3id.org/ro-id/enrichment/6307b287-b44d-4f23-a931-9a5cead899b5"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "IPCC"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/488e2646-bedd-4f9b-bf0a-7d160d4a17e3",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/6a77c25c-30eb-42d0-b855-6fe1e906bacb",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Climate-ADAPT Adaptation Sectors",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/cacd911b-c5f3-4ea9-8799-13491ab9813c"
-   }
-  },
-  {
-   "@id": "https://w3id.org/ro-id/enrichment/25a362cf-7d05-4e73-b3f6-8be068d62d9d",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/aec3ecfe-e661-4865-b7b6-6d03c24b2b70"
-   },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "Funding"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/cacd911b-c5f3-4ea9-8799-13491ab9813c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "none"
+   "@id": "https://w3id.org/ro-id/enrichment/9c02fd54-ec42-483b-97b7-dc36ab687134",
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.677867902665121",
+   "name": "linear regression"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/ac9ffcda-9e5c-477e-8563-bdb1e4d42856",
-   "name": "Geographical Scope",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/7b1ba6ce-4f71-43ea-9c2a-26592f80b29a",
+   "https://w3id.org/ro/terms/earth-science#score": "2.5",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "32.89473684210527",
+   "name": "physics"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/20b9c436-b22e-40ce-a56c-24dffacd4923",
+   "name": "estimation of biomass",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.903225806451614"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/57cdbebe-aa4c-44ad-86b2-fc33e4720e57",
+   "name": "Earth Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9e329f25-90fb-4c52-8a39-3748f33f5d5a",
+   "name": "Urban and Regional Planning",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/10354ad4-8737-4bc7-be9c-50ae9cad163b",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Environmental Science and Management"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/7bcf23f2-0f3b-44d8-b697-e348b565f702",
    "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/c01ac923-e172-4d91-82fe-21666e99105c"
+    "@id": "https://w3id.org/ro-id/enrichment/268ba6f7-a706-4a4c-8ff8-5de2e115bf54"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Policy Scale"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/32618e2b-b029-4cc3-a256-a710756fb4e3",
+   "https://w3id.org/ro/terms/earth-science#score": "7.6",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "vegetation",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.93291404612159"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/05c4a9f4-600d-45f1-9195-90fe11705917",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "30.645161290322584",
+   "https://w3id.org/ro/terms/earth-science#score": "11.4",
+   "name": "air temperature data"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c50d8ca2-2359-4b7d-a089-54c1fb8e8eec",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Phrase"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "name": "city of Lisbon",
+   "https://w3id.org/ro/terms/earth-science#normScore": "12.903225806451614"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/648d974c-b58a-4d9a-b8a5-b760a504d477",
+   "https://w3id.org/ro/terms/earth-science#score": "3.2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "optimisation",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.707995365005793"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/f753a361-d055-4f71-ac8c-8a46dbb0b601",
+   "name": "Meteorology and climatology",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b1e0c533-825d-4855-9214-81d96fca3caf",
+   "name": "Academia/ Research Institutions",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/3b64964c-06b4-44ce-a89a-e12856f3b331",
+   "name": "Key Type Measures",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/75ccfac4-aa7a-47fd-978b-118f02a77b72"
    }
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/2df37954-57f2-4e6a-add6-7a2d5d198194",
-   "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@id": "https://w3id.org/ro-id/enrichment/6e673735-22a9-4fb1-bca0-78ee8cec31dc",
+   "https://w3id.org/ro/terms/earth-science#score": "4.9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.677867902665121",
+   "name": "blank"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/d1f24675-224b-4647-8a08-b1b63ae7b104",
-   "https://w3id.org/ro/terms/earth-science#value": {
-    "@id": "https://w3id.org/ro-id/enrichment/25c6b1ad-3882-4172-8cad-8ffb24cd91d4"
+   "@id": "https://w3id.org/ro-id/enrichment/f7b5e7f2-bfda-48b5-b483-849b34c7b591",
+   "@type": [
+    "https://w3id.org/contentdesc#Place"
+   ],
+   "https://w3id.org/ro/terms/earth-science#geonames": {
+    "@id": "https://www.geonames.org/2267057"
    },
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
-   "name": "Methodology"
+   "https://w3id.org/ro/terms/earth-science#wikidata": {
+    "@id": "https://www.wikidata.org/wiki/Q597"
+   },
+   "name": "Lisbon"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/41835425-d2ab-4659-ae9c-cebec5a183d2",
+   "@id": "https://w3id.org/ro-id/enrichment/5ed3b2bb-8982-4bfb-bf34-b6b80d88d0c0",
+   "https://w3id.org/ro/terms/earth-science#score": "3.2",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "estimate",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.707995365005793"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/ff918a55-78da-4d57-8669-d3375d78653b",
+   "https://w3id.org/ro/terms/earth-science#path": "Weather",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#IPTC"
+   ],
+   "name": "Weather"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/477f45e2-e9a2-4016-9172-f425bd1d2084",
+   "name": "Structural/physical: Ecosystem-based",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/75ccfac4-aa7a-47fd-978b-118f02a77b72",
    "name": "none",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID"
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/9e952cb0-d803-4aef-953d-9e69cdd8f8f0",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/88c765cb-47ff-44e2-874f-8f4d4f2554f6",
+   "https://w3id.org/ro/terms/earth-science#score": "8.7",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "name": "vegetation",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.081112398609498"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/2c4a2ab5-1601-4afc-8bcc-95d5525c3b33",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ],
+   "name": "Built Environment and Design"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4fb8a776-89dd-40c0-9683-731839ca2dbb",
+   "name": "heat island",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.1",
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.5921205098493623"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/d59706a7-57e3-4f82-9ef8-12ada77220f4",
+   "https://w3id.org/ro/terms/earth-science#normScore": "15.93291404612159",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "7.6",
+   "name": "air temperature"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/b5536bfa-417e-4449-a623-08c9cf3862a0",
+   "https://w3id.org/ro/terms/earth-science#normScore": "18.42105263157895",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "name": "city planning",
+   "https://w3id.org/ro/terms/earth-science#score": "1.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e1f66633-400d-4721-95a2-1de521b46ae4",
+   "name": "Evaluating the Cooling Potential of Urban Green Spaces to Tackle Urban Climate Change in Lisbon The increase and optimization of urban vegetation has been considered an effective mitigation measure of an urban heat island (UHI), with positive effects on human thermal comfort.",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "20.3",
+   "https://w3id.org/ro/terms/earth-science#normScore": "33.169934640522875"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/500e626b-0af2-46a8-ad02-c84ee90cb085",
+   "name": "Lisbon",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.40041928721174",
+   "https://w3id.org/ro/terms/earth-science#score": "8.3"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/199eb664-03f2-4d48-b8e5-18657930ceb9",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "IPCC",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/477f45e2-e9a2-4016-9172-f425bd1d2084"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/c6889b1e-662b-497a-93df-646f311ee6b9",
+   "https://w3id.org/ro/terms/earth-science#normScore": "31.20915032679739",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "19.1",
+   "name": "In this study, the cooling potential of all green spaces in Lisbon was estimated."
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/eed8c870-b2e4-45b2-8417-76089fd2cbfa",
+   "https://w3id.org/ro/terms/earth-science#normScore": "11.23986095017381",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "9.7",
+   "name": "measure"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/47b080ee-582a-49ff-9dbe-f66de763e193",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/21a05894-da53-45ac-8f44-b821bf054d80"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "User Needs (RAST)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/072afcd0-a56a-4c20-809c-5f3f806c4155",
+   "name": "meteorology",
+   "@type": [
+    "https://w3id.org/contentdesc#Domain"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "3.7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "48.684210526315795"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/5bdd3f04-746a-4ec4-b3d9-90ef5014d8a5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "none"
   },
   {
-   "@id": "https://w3id.org/ro-id/enrichment/c01ac923-e172-4d91-82fe-21666e99105c",
-   "@type": "https://w3id.org/ro/terms/earth-science#FCID",
+   "@id": "https://w3id.org/ro-id/enrichment/6ccc3db1-a9b6-4e19-ad40-a1ccdf6d12fb",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/5bdd3f04-746a-4ec4-b3d9-90ef5014d8a5"
+   },
+   "name": "Climate-ADAPT Adaptation Sectors"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/88d1e224-847a-4e28-9816-45c3a342a3d3",
+   "name": "Geosciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#NASA"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/e82fa750-f097-4837-9a20-a8b921b0e68e",
+   "https://w3id.org/ro/terms/earth-science#score": "5.1",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "quantification",
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.691823899371066"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a628ad94-503f-407e-bb27-3de94fed0a9d",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Sentence"
+   ],
+   "name": "For that, several mobile measurements of air temperature data were made in a single park (Gulbenkian’s Garden). These measurements were used for the interpolation of air temperature.",
+   "https://w3id.org/ro/terms/earth-science#normScore": "35.62091503267974",
+   "https://w3id.org/ro/terms/earth-science#score": "21.8"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9d199596-1f1d-49c1-bb9a-f82d90d619cf",
+   "name": "Geographical Scope",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/cb04ad28-97d8-4c54-8671-a99511059335"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/dfd6a595-8758-45ba-a4dc-dbfaf544297d",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "6.836616454229431",
+   "name": "quantification",
+   "https://w3id.org/ro/terms/earth-science#score": "5.9"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/25b62ac8-df54-4b2a-a290-e497c17a96af",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Urban sustainability"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/da0c1dc7-52e9-4926-9914-43182ae5f8cb",
+   "name": "climate change",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#score": "6.7",
+   "https://w3id.org/ro/terms/earth-science#normScore": "7.7636152954808795"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/46d590a4-ea0e-4ae0-bea0-9cbc39545076",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/b1e0c533-825d-4855-9214-81d96fca3caf"
+   },
+   "name": "Stakeholders"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/906886fd-5c39-43b8-8199-fa81e58e1afa",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "3.707995365005793",
+   "name": "biomass",
+   "https://w3id.org/ro/terms/earth-science#score": "3.2"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/cb04ad28-97d8-4c54-8671-a99511059335",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "City in Portugal"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a8af2712-57b8-4ea7-990e-47de78776578",
+   "https://w3id.org/ro/terms/earth-science#normScore": "17.610062893081757",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Lemma"
+   ],
+   "name": "measurement",
+   "https://w3id.org/ro/terms/earth-science#score": "8.4"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/896801cf-f943-4d9e-a4c9-d4bef180ca51",
+   "https://w3id.org/ro/terms/earth-science#score": "9.4",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "10.892236384704518",
+   "name": "Lisbon"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/a53b07b4-bea6-4ff4-941b-d2d1ed650c8c",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ],
+   "name": "Atmospheric Sciences"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/252c965d-78af-4136-ba5d-d6732ccd4431",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Methodology",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/9b0cdb7d-5515-4a41-96bb-873bb551c687"
+   }
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/8f90aacd-f19e-4655-a94a-2f199587cf9d",
+   "https://w3id.org/ro/terms/earth-science#value": {
+    "@id": "https://w3id.org/ro-id/enrichment/25b62ac8-df54-4b2a-a290-e497c17a96af"
+   },
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
+   "name": "Knowledge Sector (EEA)"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/9b0cdb7d-5515-4a41-96bb-873bb551c687",
+   "name": "Case Study",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/6307b287-b44d-4f23-a931-9a5cead899b5",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FCID"
+   ],
    "name": "none"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/74861f54-c011-4da2-9722-89be18170c8d",
+   "name": "Physical Geography and Environmental Geoscience",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#SUBTOPIC"
+   ]
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4da79a71-f01a-400c-87a6-40a6b9a7a9a5",
+   "https://w3id.org/ro/terms/earth-science#score": "4.8",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#Concept"
+   ],
+   "https://w3id.org/ro/terms/earth-science#normScore": "5.56199304750869",
+   "name": "information"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/32a9998e-aa94-47be-8215-97475887c24e",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#TimeReference"
+   ],
+   "name": "in winter"
+  },
+  {
+   "@id": "https://w3id.org/ro-id/enrichment/4b68979e-c0ce-4b62-946a-8abc8ee09997",
+   "name": "Environmental Sciences",
+   "@type": [
+    "https://w3id.org/ro/terms/earth-science#FieldOfResearch"
+   ]
   },
   {
    "@id": "mailto:eg.guardia@gmail.com",
    "name": "Esteban Gonzalez",
-   "@type": "http://xmlns.com/foaf/0.1/Agent"
+   "@type": [
+    "http://xmlns.com/foaf/0.1/Agent"
+   ]
   }
  ]
 }

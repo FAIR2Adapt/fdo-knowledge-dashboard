@@ -107,15 +107,15 @@
    ],
    "creator": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "0000-0002-2104-3187"
     }
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "datePublished": "2025-06-26T14:52:46.125018+00:00",
@@ -126,7 +126,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "name": "FAIR data and Open Science in support of climate change adaptation",
@@ -134,7 +134,7 @@
    "contentSize": 6889463,
    "encodingFormat": "application/ld+json",
    "contentUrl": "https://api.rohub.org/api/ros/2f432569-3648-4885-bb84-bc9507c5187a/crate/download/",
-   "citeAs": "Gomes Marques, Ines, Tiago Capela Lourenço, Francisca Simões, and Bishwajit Roy. \"FAIR data and Open Science in support of climate change adaptation.\" ROHub. Jun 26 ,2025. https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a.",
+   "citeAs": ". \"FAIR data and Open Science in support of climate change adaptation.\" ROHub. Jun 26 ,2025. https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a.",
    "license": {
     "@id": "https://creativecommons.org/licenses/by/4.0/legalcode"
    },
@@ -143,11 +143,11 @@
    },
    "contentLocation": [
     {
-     "@id": "#3c5113d7-999f-4c33-a177-dcc766bb7717",
-     "identifier": "3c5113d7-999f-4c33-a177-dcc766bb7717",
+     "@id": "#2677e3f8-410d-4666-881f-0f99a2b63cee",
+     "identifier": "2677e3f8-410d-4666-881f-0f99a2b63cee",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#e873c9ad-67dc-4a50-9e4e-f9cb2258dd0c"
+      "@id": "#da9bca32-ad14-4cf9-b9bd-1b709fd29ed3"
      },
      "name": "POINT (12.57989480160177 44.068643068110674)"
     }
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "@id": "#e873c9ad-67dc-4a50-9e4e-f9cb2258dd0c",
+   "@id": "#da9bca32-ad14-4cf9-b9bd-1b709fd29ed3",
    "@type": "http://schema.org/GeoCoordinates",
    "latitude": "12.57989480160177",
    "longitude": "44.068643068110674",
@@ -259,10 +259,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -270,7 +270,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2025-06-27T07:17:05.338354+00:00",
@@ -295,10 +295,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -306,7 +306,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2025-06-27T10:52:58.253656+00:00",
@@ -331,10 +331,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -342,7 +342,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2025-06-27T10:56:43.364977+00:00",
@@ -369,10 +369,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -380,7 +380,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2025-07-03T12:04:42.527283+00:00",
@@ -410,10 +410,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -421,7 +421,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2025-10-31T11:37:39.814835+00:00",
@@ -446,10 +446,10 @@
    ],
    "author": [
     {
-     "@id": "https://orcid.org/0000-0002-2104-3187"
+     "@id": "mailto:igmarques@fc.ul.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0002-8796-5993"
+     "@id": "mailto:tcapela@fc.ul.pt"
     }
    ],
    "contributor": [
@@ -457,7 +457,7 @@
      "@id": "mailto:francisca.simoes@edu.ulisboa.pt"
     },
     {
-     "@id": "https://orcid.org/0000-0001-6976-9297"
+     "@id": "mailto:biroy@ciencias.ulisboa.pt"
     }
    ],
    "sdDatePublished": "2026-11-11T11:41:38.591633+00:00",
@@ -467,10 +467,10 @@
    "description": "This is a nanopublication generated automatically by rohub2020 from Extended Analytics claim /'Effective FAIR tooling for climate change adaptation requires alignment with the specific knowledge domains and data production methods utilized by stakeholders./'."
   },
   {
-   "@id": "https://orcid.org/0000-0002-8796-5993",
+   "@id": "0000-0002-8796-5993",
    "@type": [
-    "http://xmlns.com/foaf/0.1/Agent",
-    "http://schema.org/Person"
+    "http://schema.org/Person",
+    "http://xmlns.com/foaf/0.1/Agent"
    ],
    "email": "tcapela@fc.ul.pt",
    "name": "Tiago Capela Lourenço",
@@ -490,28 +490,28 @@
    "@id": "mailto:francisca.simoes@edu.ulisboa.pt",
    "email": "francisca.simoes@edu.ulisboa.pt",
    "@type": [
-    "http://xmlns.com/foaf/0.1/Agent",
-    "http://schema.org/Person"
+    "http://schema.org/Person",
+    "http://xmlns.com/foaf/0.1/Agent"
    ],
    "name": "Francisca Simões"
   },
   {
-   "@id": "https://orcid.org/0000-0001-6976-9297",
+   "@id": "0000-0001-6976-9297",
    "https://w3id.org/dingo#orcid": "0000-0001-6976-9297",
    "@type": [
-    "http://xmlns.com/foaf/0.1/Agent",
-    "http://schema.org/Person"
+    "http://schema.org/Person",
+    "http://xmlns.com/foaf/0.1/Agent"
    ],
    "email": "biroy@ciencias.ulisboa.pt",
    "name": "Bishwajit Roy",
    "affiliation": "Scientific Researcher"
   },
   {
-   "@id": "https://orcid.org/0000-0002-2104-3187",
+   "@id": "0000-0002-2104-3187",
    "email": "igmarques@fc.ul.pt",
    "@type": [
-    "http://xmlns.com/foaf/0.1/Agent",
-    "http://schema.org/Person"
+    "http://schema.org/Person",
+    "http://xmlns.com/foaf/0.1/Agent"
    ],
    "name": "Ines Gomes Marques",
    "https://w3id.org/dingo#orcid": "0000-0002-2104-3187",

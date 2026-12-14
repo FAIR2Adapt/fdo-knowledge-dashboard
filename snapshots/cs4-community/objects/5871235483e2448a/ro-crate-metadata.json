@@ -143,11 +143,11 @@
    },
    "contentLocation": [
     {
-     "@id": "#ca651f01-c2c6-42fb-82c4-34451c4827e4",
-     "identifier": "ca651f01-c2c6-42fb-82c4-34451c4827e4",
+     "@id": "#a19216c6-1d7b-4768-a7a5-50143e9e2da4",
+     "identifier": "a19216c6-1d7b-4768-a7a5-50143e9e2da4",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#0eee03a7-0ac8-497d-8942-b2622de9e5d5"
+      "@id": "#96e9b105-5a60-4e5d-9f20-ef1f78cbbc2b"
      },
      "name": "POINT (12.57989480160177 44.068643068110674)"
     }
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "@id": "#0eee03a7-0ac8-497d-8942-b2622de9e5d5",
+   "@id": "#96e9b105-5a60-4e5d-9f20-ef1f78cbbc2b",
    "@type": "http://schema.org/GeoCoordinates",
    "latitude": "12.57989480160177",
    "longitude": "44.068643068110674",

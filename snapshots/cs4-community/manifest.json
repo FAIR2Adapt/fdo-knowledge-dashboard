@@ -1,9 +1,9 @@
 {
  "schema": "fdo-knowledge-dashboard/snapshot-manifest/1",
- "taken": "2026-12-14T09:56:20+00:00",
+ "taken": "2026-12-14T10:06:34+00:00",
  "crate_url": "https://api.rohub.org/api/ros/{uuid}/crate/download/",
  "promoted": true,
- "generation": "3c8f218c3bea78b2",
+ "generation": "b3da329a13d6c6dd",
  "policy": {
   "accept_partial": false,
   "attempts": 3,
@@ -21,7 +21,7 @@
    "outcome": "recorded",
    "bytes": 35960,
    "sha256": "170c68e993b7fa0f70e7533e1e00544c5ca40070bc2e3135b2d4118fb043cab3",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "b737a23592baef03",
    "changed": false
   },
@@ -33,7 +33,7 @@
    "outcome": "recorded",
    "bytes": 40590,
    "sha256": "c60410bfce4b6de5d40fcdfefc5a7893a30d10c94905a0ff4cac388fa1f2b55c",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "937930edc0a2fb9e",
    "changed": false
   },
@@ -45,7 +45,7 @@
    "outcome": "recorded",
    "bytes": 44253,
    "sha256": "0a162943da3924ad341c351c87b763185c5ad5a6efd2a23c8a1334297125ff6f",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "732d9478548109fa",
    "changed": false
   },
@@ -57,7 +57,7 @@
    "outcome": "recorded",
    "bytes": 42283,
    "sha256": "e6467fdf4855c77e2765d15a3f6e3c1912ad41b474d21383e633698de8c7fd71",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "f68591ce3c1f0f5c",
    "changed": false
   },
@@ -69,7 +69,7 @@
    "outcome": "recorded",
    "bytes": 42653,
    "sha256": "b0b39f50f6f28b34c82fbeb5b234a615223ecad75b1e1dc936db99e2f83f2ec7",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "2bface27c4c1bcfd",
    "changed": false
   },
@@ -81,7 +81,7 @@
    "outcome": "recorded",
    "bytes": 40130,
    "sha256": "6b36bcbbe4ea5e8980335a63b29e90e497c1c54903e349930c7990f33acca48e",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "e12ede3c8ba5cca2",
    "changed": false
   },
@@ -93,7 +93,7 @@
    "outcome": "recorded",
    "bytes": 42237,
    "sha256": "244a961366b873801f612e47ee01a9560a0652e21c0ce88dfb7aa6d46f3445be",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "38294313a0d6b234",
    "changed": false
   },
@@ -105,7 +105,7 @@
    "outcome": "recorded",
    "bytes": 43033,
    "sha256": "e6ef0cbee8f27193bf63a563a0b5ee133cd0b397aa9c8a5fb9a4bf8f03e3c3e8",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "57af4370756e8814",
    "changed": false
   },
@@ -117,7 +117,7 @@
    "outcome": "recorded",
    "bytes": 42515,
    "sha256": "fff582fdd799945dc2d46771cc1ffbbfd12bd8f967d129231b3c221b452e0cb4",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "3f15d3842e63178b",
    "changed": false
   },
@@ -129,7 +129,7 @@
    "outcome": "recorded",
    "bytes": 47057,
    "sha256": "d8d7035b7529687e4e2683a0912d8ec22cdf6c83ff7a6f6fdd40dcdbd345a7c8",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "b658591ab466caef",
    "changed": false
   },
@@ -141,7 +141,7 @@
    "outcome": "recorded",
    "bytes": 41851,
    "sha256": "bea1dde1a9d2726ae0de16f81d78e3f0565e6e84f595d406a37c4f709c590dbd",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "fe245c74ea015927",
    "changed": false
   },
@@ -153,7 +153,7 @@
    "outcome": "recorded",
    "bytes": 32769,
    "sha256": "2b9e63e292f48144eee48d7d3e0925081ec31f4b4c5617499c509be3c218e1d5",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "4dcee2a44ad90769",
    "changed": false
   },
@@ -165,7 +165,7 @@
    "outcome": "recorded",
    "bytes": 33494,
    "sha256": "52f32964a2b517cac59974e675565c8c31746cc00c0acf793861c2ab99fff1ca",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "4cf9b50274420765",
    "changed": false
   },
@@ -177,7 +177,7 @@
    "outcome": "recorded",
    "bytes": 39504,
    "sha256": "12639ca00ac0881d5203ab68702c8aa8c2511eea69d832f803a253d44159e9e0",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "1abda69ef56d3c27",
    "changed": false
   },
@@ -189,7 +189,7 @@
    "outcome": "recorded",
    "bytes": 35272,
    "sha256": "ac6c34a7f094fd2816eefb5d7baa9388a7adb24017e73d6a5385b2195c46f2b0",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "7f41adc1ed377a4e",
    "changed": false
   },
@@ -201,7 +201,7 @@
    "outcome": "recorded",
    "bytes": 37979,
    "sha256": "9b405746e96aa760a5b59454d5c3bca2e5b49b927006c70b9c08fb61751fea4a",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "4fea806358a65f4d",
    "changed": false
   },
@@ -213,7 +213,7 @@
    "outcome": "recorded",
    "bytes": 31687,
    "sha256": "ac0e4eb974d75e7400a4638d8e64b3845026567df93b568b28ab63a948117089",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "f1244a5eafa33b32",
    "changed": false
   },
@@ -225,7 +225,7 @@
    "outcome": "recorded",
    "bytes": 33232,
    "sha256": "4c7d4ac769c423c2d7fd045f2bc0b97f9c815eaced590e69a682708ba7fb3a20",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "6db0fe41453e7772",
    "changed": false
   },
@@ -237,7 +237,7 @@
    "outcome": "recorded",
    "bytes": 60400,
    "sha256": "8c71e57fcf755be7dd135364ce580bef3bdadfab5cc488904f6f0f97c315a853",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "97e16e6e64edaca8",
    "changed": false
   },
@@ -249,7 +249,7 @@
    "outcome": "recorded",
    "bytes": 47239,
    "sha256": "dd21156309bf4e6554b16a7990e3652a5bfdf2734815329c9c35063d96b995f8",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "59063fa493a2d693",
    "changed": false
   },
@@ -261,7 +261,7 @@
    "outcome": "recorded",
    "bytes": 41878,
    "sha256": "40d83b32fb2fd524ac8a567a09e1fbc6e7dc8a4c650eb4eec3b0b39135caa27a",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "848e388a4a7b8187",
    "changed": false
   },
@@ -273,7 +273,7 @@
    "outcome": "recorded",
    "bytes": 40901,
    "sha256": "633f9448d69c1f30169649297324992ee226a7317c331eadd3c2cf4e6079220b",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "77760fb709f94e78",
    "changed": false
   },
@@ -285,7 +285,7 @@
    "outcome": "recorded",
    "bytes": 43288,
    "sha256": "3eac014d83c27b46efe2db514149d8e4cb6255b14bdd066f63ef83772f904aa4",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "76d1f424e0342323",
    "changed": false
   },
@@ -297,7 +297,7 @@
    "outcome": "recorded",
    "bytes": 48118,
    "sha256": "d24c8ac5f9e42886370383389297053c68fe33eff77f3909d088f3a9a01b5704",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "7182052e6832ed78",
    "changed": false
   },
@@ -309,7 +309,7 @@
    "outcome": "recorded",
    "bytes": 45548,
    "sha256": "3709ea94409e74c14e2f1320097509db75fbfda0e622d7c9c88a9704eddd0a35",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "928c9e4c1ae07289",
    "changed": false
   },
@@ -321,7 +321,7 @@
    "outcome": "recorded",
    "bytes": 43851,
    "sha256": "60824d2d0db89655c0648f5100ae3019c997fe29a3bad52650e3f986ad8bb6a9",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "c790913ff02d3bd6",
    "changed": false
   },
@@ -333,7 +333,7 @@
    "outcome": "recorded",
    "bytes": 42658,
    "sha256": "b499f6fe64cb87832d8b47e35a4e4c981d764f8014e4acff1c439d88c2f92302",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "ea29d41e840a9100",
    "changed": false
   },
@@ -345,7 +345,7 @@
    "outcome": "recorded",
    "bytes": 38641,
    "sha256": "db53cf1f37541512253dfd06d2c9bbb2581090dde3f8b71d3730002fc678cf62",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "79599c9e8c933b4a",
    "changed": false
   },
@@ -357,7 +357,7 @@
    "outcome": "recorded",
    "bytes": 42747,
    "sha256": "65df6ae6e6793732e697f2214f6566892211b39c8ef9c19e6d8ac017c55de925",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "e8fbcb08ec8cc236",
    "changed": false
   },
@@ -369,7 +369,7 @@
    "outcome": "recorded",
    "bytes": 39097,
    "sha256": "9041ac629ca3d8a25896d55b5025f3a1af559ff45f27521152b33ad56d6b46c6",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "82fbe516e6a3f6aa",
    "changed": false
   },
@@ -381,7 +381,7 @@
    "outcome": "recorded",
    "bytes": 38898,
    "sha256": "2d2a0858d29f488bcfa88f4c147bc7280d789a8b330d5386e0195e80da93761e",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "d0f4dcc369160e77",
    "changed": false
   },
@@ -393,7 +393,7 @@
    "outcome": "recorded",
    "bytes": 42340,
    "sha256": "ae33c091c3f78ea2f26ba3026693656d6000a41148f00b848e2cc22b34c1d031",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "5337528d3c6bc660",
    "changed": false
   },
@@ -405,7 +405,7 @@
    "outcome": "recorded",
    "bytes": 40301,
    "sha256": "48e00965aeec4fcf4077d41f44396e0acf49884c31661af37be528d2b865c2f6",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "bb33e31876e4281d",
    "changed": false
   },
@@ -417,7 +417,7 @@
    "outcome": "recorded",
    "bytes": 35981,
    "sha256": "070576f4220dac1656275a9bb8f49f4a4112b56f7270dc748e5398a81305187f",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "8b00d13f533feec4",
    "changed": false
   },
@@ -429,7 +429,7 @@
    "outcome": "recorded",
    "bytes": 35610,
    "sha256": "966fdabc4a13a576c59766bf978f39f8b4f98a4622775d6be1394b534f708c1c",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "9f1050140a3ecb3d",
    "changed": false
   },
@@ -441,7 +441,7 @@
    "outcome": "recorded",
    "bytes": 37585,
    "sha256": "af707a918a5697c112e1dbd4d82c76865728056e2283a405a51f3444e598132a",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "103fddb1ab2a39ab",
    "changed": false
   },
@@ -453,7 +453,7 @@
    "outcome": "recorded",
    "bytes": 38335,
    "sha256": "a65cdd97a30f6d52ed016c197b03519e6c66c6a0a44387a33f845c579b9c3925",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "0ac9a5d44e861c92",
    "changed": false
   },
@@ -465,7 +465,7 @@
    "outcome": "recorded",
    "bytes": 40107,
    "sha256": "e3c63235f3d15e4bb9efb5962992c6ca491a12580fc31b1838ace9a312df0102",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "7c87c73a589e363b",
    "changed": false
   },
@@ -477,7 +477,7 @@
    "outcome": "recorded",
    "bytes": 41407,
    "sha256": "6e0d7956443afc178bfcaec1252a88de10d740a6c9f5fc3a0d48d6571c1c82c7",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "4fca53c6335c3f75",
    "changed": false
   },
@@ -488,8 +488,8 @@
    "attempts": 1,
    "outcome": "recorded",
    "bytes": 25451,
-   "sha256": "3cfdfbf1a55a06068d168d3802b469006605c1667ca2350ada3a5feb0a1c749c",
-   "taken": "2026-12-14T09:56:20+00:00",
+   "sha256": "910f1e1c40785f30c9d04c9bc5d5fffe0a9712b6a0eced42730041ea18d44e42",
+   "taken": "2026-12-14T10:06:34+00:00",
    "fixture": "5871235483e2448a",
    "changed": true
   }

@@ -143,11 +143,11 @@
    },
    "contentLocation": [
     {
-     "@id": "#252478fc-d85a-41db-ae5b-708efab064b7",
-     "identifier": "252478fc-d85a-41db-ae5b-708efab064b7",
+     "@id": "#c85dcd52-b267-4227-bbdf-c67c49e5785f",
+     "identifier": "c85dcd52-b267-4227-bbdf-c67c49e5785f",
      "@type": "http://schema.org/Place",
      "geo": {
-      "@id": "#c77301a4-396d-49f1-b898-e4fe73daa193"
+      "@id": "#fe4ebedf-f7ee-4ba3-bfc4-6c33d3713f96"
      },
      "name": "POINT (12.57989480160177 44.068643068110674)"
     }
@@ -162,10 +162,10 @@
    ],
    "http://w3id.org/ro-id/rohub/model#community": [
     {
-     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     },
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
@@ -210,7 +210,7 @@
    ]
   },
   {
-   "@id": "#c77301a4-396d-49f1-b898-e4fe73daa193",
+   "@id": "#fe4ebedf-f7ee-4ba3-bfc4-6c33d3713f96",
    "@type": "http://schema.org/GeoCoordinates",
    "latitude": "12.57989480160177",
    "longitude": "44.068643068110674",

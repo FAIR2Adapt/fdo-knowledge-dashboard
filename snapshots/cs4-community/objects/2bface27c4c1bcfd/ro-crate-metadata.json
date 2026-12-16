@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.3390/atmos14050775",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/atmos14050775"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA7o9scQt89dda-Lf1S9x_gMnsPGQ5DMR4tEuoKPAFaSQ",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA7o9scQt89dda-Lf1S9x_gMnsPGQ5DMR4tEuoKPAFaSQ"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-11-03T12:24:58.668983+00:00",
    "dateCreated": "2026-11-03T12:24:58.668983+00:00",
-   "dateModified": "2026-12-10 16:48:13.520148+00:00",
+   "dateModified": "2026-12-10T16:48:13.520148+00:00",
    "contributor": [],
    "name": "Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework",
    "description": "Climate change and related events, such as rising temperatures and extreme weather, threaten population health and well-being. This study quantified the impact of climate change on temperature-related, cause-specific mortality while considering adaptations and future demographic changes in Lisbon Metropolitan Area, Portugal. A distributed lag non-linear model (DLNM) was applied to quantify the burden of temperature-related mortality during the present (or reference, 1986–2005) scenario and a future scenario (2046–2065). There was an increase of 0.33% in temperature-related excess mortality (95% CI: 0.02 to 0.59) and significantly lower all-cause deaths in the future. These measurements were attributable to extreme cold and considered an adaptation threshold of 1 °C with no population changes, resulting in an estimated net difference of −0.15% (95% CI: −0.26 to −0.02), a threshold of 1 °C with a high population scenario of −0.15% (95% CI: −0.26 to −0.01), and a threshold of 1 °C with a low population scenario of −0.15% (95% CI: −0.26 to −0.01). Moderate cold exposure under a threshold of 1 °C and a high population scenario reduced future temperature-related deaths and diabetes mellitus (−1.32, 95% CI: −2.65 to 0.23). Similarly, moderate heat exposure under a threshold of 4 °C and a high population scenario had the highest increase in net changes (6.75, 95% CI: −5.06 to 15.32). The net difference in AF% was due to ischemic heart disease, which was the highest for moderate heat exposure with an adaptation threshold of 4 °C only. It decreased slightly with increasing adaptation levels. The most significant increase in net differences for temperature-related excess deaths occurred in respiratory diseases and was associated with heat. A significant decline in net differences was also observed in excess cold-related deaths due to respiratory disease. These findings contribute to the discussion of how climate change impacts human health. Furthermore, they can help guide and monitor adaptation policies in response to climate change.",
-   "contentSize": 13638,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/b53518d0-4f23-4ec5-acc3-786eab53b32f/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f.",
+   "contentSize": 13638,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/b53518d0-4f23-4ec5-acc3-786eab53b32f/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -170,6 +166,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -198,14 +199,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/monica-rodrigues-l2w3npyus99a"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:04.383060+00:00",
    "dateCreated": "2026-11-03T12:25:04.383060+00:00",
-   "dateModified": "2026-11-03T12:25:04.383060+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/e1022408-9ce3-4f59-8886-f3e156c05586/download/",
+   "dateModified": "2026-11-03T12:25:09.402305+00:00",
+   "contentUrl": "https://doi.org/10.3390/atmos14050775",
    "description": "Climate change and related events, such as rising temperatures and extreme weather, threaten population health and well-being. This study quantified the impact of climate change on temperature-related, cause-specific mortality while considering adaptations and future demographic changes in Lisbon Metropolitan Area, Portugal. A distributed lag non-linear model (DLNM) was applied to quantify the burden of temperature-related mortality during the present (or reference, 1986–2005) scenario and a future scenario (2046–2065). There was an increase of 0.33% in temperature-related excess mortality (95% CI: 0.02 to 0.59) and significantly lower all-cause deaths in the future. These measurements were attributable to extreme cold and considered an adaptation threshold of 1 °C with no population changes, resulting in an estimated net difference of −0.15% (95% CI: −0.26 to −0.02), a threshold of 1 °C with a high population scenario of −0.15% (95% CI: −0.26 to −0.01), and a threshold of 1 °C with a low population scenario of −0.15% (95% CI: −0.26 to −0.01). Moderate cold exposure under a threshold of 1 °C and a high population scenario reduced future temperature-related deaths and diabetes mellitus (−1.32, 95% CI: −2.65 to 0.23). Similarly, moderate heat exposure under a threshold of 4 °C and a high population scenario had the highest increase in net changes (6.75, 95% CI: −5.06 to 15.32). The net difference in AF% was due to ischemic heart disease, which was the highest for moderate heat exposure with an adaptation threshold of 4 °C only. It decreased slightly with increasing adaptation levels. The most significant increase in net differences for temperature-related excess deaths occurred in respiratory diseases and was associated with heat. A significant decline in net differences was also observed in excess cold-related deaths due to respiratory disease. These findings contribute to the discussion of how climate change impacts human health. Furthermore, they can help guide and monitor adaptation policies in response to climate change."
   },
   {
@@ -244,8 +245,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:06.407181+00:00",
    "dateCreated": "2026-11-03T12:25:06.407181+00:00",
-   "dateModified": "2026-11-03T12:25:06.407181+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/dc28a159-7168-4d04-9b7a-80f44ae2a36c/download/"
+   "dateModified": "2026-11-03T12:25:06.793226+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA7o9scQt89dda-Lf1S9x_gMnsPGQ5DMR4tEuoKPAFaSQ"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA",
@@ -268,8 +269,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:07.202548+00:00",
    "dateCreated": "2026-11-03T12:25:07.202548+00:00",
-   "dateModified": "2026-11-03T12:25:07.202548+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/eebfe0d2-7b51-4581-857a-8aa7918fd090/download/"
+   "dateModified": "2026-11-03T12:25:07.581340+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA2MAB0CqtlDrvWfkX787Yy74IT9BLYU7s7BYXd3RrbRA"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o",
@@ -292,8 +293,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:08.035709+00:00",
    "dateCreated": "2026-11-03T12:25:08.035709+00:00",
-   "dateModified": "2026-11-03T12:25:08.035709+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/4160fe59-0c5b-42ea-b65d-d5b4d3d9f3ee/download/"
+   "dateModified": "2026-11-03T12:25:08.434315+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA4QLvmUiCYnocIVkPipviRpYoONkZ0O7ulTDQgRykB5o"
   },
   {
    "@id": "https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f/product/1",

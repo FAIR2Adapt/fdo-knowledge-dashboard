@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/folders/66950c28-00b1-40d6-beb4-94d818f849d2",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db/folders/66950c28-00b1-40d6-beb4-94d818f849d2"
     },
     {
-     "@id": "https://doi.org/10.1016/j.cliser.2024.100456",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.cliser.2024.100456"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-06-17T19:43:02.536281+00:00",
    "dateCreated": "2026-06-17T19:43:02.536281+00:00",
-   "dateModified": "2026-12-11 08:47:43.865663+00:00",
+   "dateModified": "2026-12-11T08:47:43.865663+00:00",
    "contributor": [],
    "name": "Valuation of Climate Services for Viticulturists: Tackling fungal diseases",
    "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer.",
-   "contentSize": 12277,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/b28b682c-960b-4db6-ad3a-7f2f6e6028db/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Valuation of Climate Services for Viticulturists: Tackling fungal diseases.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/b28b682c-960b-4db6-ad3a-7f2f6e6028db.",
+   "contentSize": 12277,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/b28b682c-960b-4db6-ad3a-7f2f6e6028db/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -165,6 +163,11 @@
    }
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -207,8 +210,8 @@
    "contributor": [],
    "sdDatePublished": "2026-06-17T19:43:05.386242+00:00",
    "dateCreated": "2026-06-17T19:43:05.386242+00:00",
-   "dateModified": "2026-06-17T19:43:05.386242+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/b660c0d0-4886-40bf-9495-b238cf3f973b/download/",
+   "dateModified": "2026-06-17T19:43:08.758421+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.cliser.2024.100456",
    "description": "Viticulturists developing adaptation strategies to mitigate the impact of climate change, which affects a grapevine’s physiology and wine typicity, can benefit from climate services. Climate services translate physically based variables, such as temperature and precipitation, into actionable, decision relevant bioclimatic indicators, such as Spring Rain, Heat Stress Days, and Warm Spell Duration. These bioclimatic indicators enable the mitigation of fungal diseases, specifically downy and powdery mildew, as well as sunburn. Accurate seasonal forecasts of these bioclimatic indicators can help farmers with viticulture, labor, and stock management, as well as improve the yield and value of wine-quality grapes. Seasonal forecasts of these indicators are available on the MED-GOLD project’s dashboard. This study determines an annual service fee to access these forecasts on the dashboard. The annual fee accounts for the seasonal forecast accuracy over part of the Douro wine region of Portugal, as well as the potential savings and losses of micro ( 1 ha) holding grape growers. The revenue generated from this climate service fee exceeds the cost of dashboard maintenance by nearly 10 times, even with a fee which is less than half of the potential savings of the micro holding farmer."
   },
   {

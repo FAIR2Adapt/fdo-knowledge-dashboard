@@ -76,8 +76,7 @@
    "identifier": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/folders/b636cd4e-f014-4e5f-9402-357136108136",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8/folders/b636cd4e-f014-4e5f-9402-357136108136"
     }
    ],
    "@type": [
@@ -98,14 +97,14 @@
    ],
    "datePublished": "2026-06-17T19:53:17.883016+00:00",
    "dateCreated": "2026-06-17T19:53:17.883016+00:00",
-   "dateModified": "2026-12-11 09:00:14.044358+00:00",
+   "dateModified": "2026-12-11T09:00:14.044358+00:00",
    "contributor": [],
    "name": "Are Land Use Options in Viticulture and Oliviculture in Agreement with Bioclimatic Shifts in Portugal?",
    "description": "Land and climate are strongly connected through multiple interface processes and climate change may lead to significant changes in land use. In this study, high-resolution observational gridded datasets are used to assess modifications in the Köppen–Geiger and Worldwide Bioclimatic (WBCS) Classification Systems, from 1950–1979 to 1990–2019 in Portugal. A compound bioclimatic-shift exposure index (BSEI) is also defined to identify the most exposed regions to recent climatic changes. The temporal evolution of land cover with vineyards and olive groves between 1990 and 2018, as well as correlations with areas with bioclimatic shifts, are analyzed. Results show an increase of CSa Warm Mediterranean climate with hot summer of 18.1%, followed by a decrease in CSb (warm summer) climate of −17.8%. The WBCS Temperate areas also reveal a decrease of −5.11%. Arid and semi-arid ombrotypes areas increased, conversely humid to sub-humid ombrotypes decreased. Thermotypic horizons depict a shift towards warmer classes. BSEI highlights the most significant shifts in northwestern Portugal. Vineyards have been displaced towards regions that are either the coolest/humid, in the northwest, or the warmest/driest, in the south. For oliviculture, the general trend for a relative shift towards cool/humid areas suggests an attempt of the sector to adapt, despite the cover area growth in the south. As vineyards and olive groves in southern Portugal are commonly irrigated, options for the intensification of these crops in this region may threaten the already scarce water resources and challenge the future sustainability of these sectors.",
-   "contentSize": 12017,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/90a6f702-d94d-433a-90ce-337bfed66cb8/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Are Land Use Options in Viticulture and Oliviculture in Agreement with Bioclimatic Shifts in Portugal?.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/90a6f702-d94d-433a-90ce-337bfed66cb8.",
+   "contentSize": 12017,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/90a6f702-d94d-433a-90ce-337bfed66cb8/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -159,6 +158,11 @@
      "@id": "https://w3id.org/ro-id/enrichment/e996f05f-02f0-4251-82f1-7094a9fbbc74"
     }
    ]
+  },
+  {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",

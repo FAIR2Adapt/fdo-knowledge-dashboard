@@ -76,8 +76,7 @@
    "identifier": "https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1016/j.buildenv.2017.10.027",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.buildenv.2017.10.027"
     }
    ],
    "@type": [
@@ -98,14 +97,14 @@
    ],
    "datePublished": "2026-11-02T09:58:44.446084+00:00",
    "dateCreated": "2026-11-02T09:58:44.446084+00:00",
-   "dateModified": "2026-12-11 09:00:40.333704+00:00",
+   "dateModified": "2026-12-11T09:00:40.333704+00:00",
    "contributor": [],
    "name": "Examining default urban-aspect-ratios and sky-view-factors to identify priorities for thermal-sensitive public space design in hot-summer Mediterranean climates: The Lisbon case",
    "description": "This study evaluates Lisbon's bioclimatic risk factors, and how such microclimatic considerations can be transferred into priorities for thermal sensitive Public Space Design (PSD) during periods of accentuated thermal stimuli. The examination was structured into three sequential stages to address how the often lack of meteorological information can be overcome to assess pedestrian thermal comfort thresholds within specific morphological configurations within the historical district of the city. Firstly, through the application of the human-biometeorological model RayMan, the monthly variations of diurnal Physiologically Equivalent Temperature (PET) and corresponding Physiological Stress (PS) fluctuations were examined to obtain an overall comprehension of annual thermal bioclimate conditions within Lisbon. Secondly, diurnal variations were analysed in more detail through hourly oscillations for July in order to obtain an understanding of how thermal comfort thresholds were influenced during one of the hottest months of the year. Thirdly, such results was subsequently cross examined within the constructed default urban Aspect Ratios (AR) and Sky-View-Factors (SVF) within the SkyHelios model to evaluate concrete hourly PSD priority for urban canyons with diverse morphological compositions. Based upon the results obtained from the study, adaptations of the thermo-physiological index were tested/used, namely the modified PET (mPET), PET Load (PETL), and the cumulative PETL (cPETL) in order identify Thermal Attenuation Priorities (TAP) for PSD within concrete locations of the identified canyons during specific periods of the day.",
-   "contentSize": 13153,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/bbae2c35-b739-4ff0-b387-e7097ff46928/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Examining default urban-aspect-ratios and sky-view-factors to identify priorities for thermal-sensitive public space design in hot-summer Mediterranean climates: The Lisbon case.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/bbae2c35-b739-4ff0-b387-e7097ff46928.",
+   "contentSize": 13153,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/bbae2c35-b739-4ff0-b387-e7097ff46928/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -158,6 +157,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -186,14 +190,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/a-matzarakis-vrvmtr1rr2tg"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-02T09:59:05.155647+00:00",
    "dateCreated": "2026-11-02T09:59:05.155647+00:00",
-   "dateModified": "2026-11-02T09:59:05.155647+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/cf2d01e2-4f32-4dcc-aae6-06cd86230dd7/download/",
+   "dateModified": "2026-11-02T09:59:15.328759+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.buildenv.2017.10.027",
    "description": "This study evaluates Lisbon's bioclimatic risk factors, and how such microclimatic considerations can be transferred into priorities for thermal sensitive Public Space Design (PSD) during periods of accentuated thermal stimuli. The examination was structured into three sequential stages to address how the often lack of meteorological information can be overcome to assess pedestrian thermal comfort thresholds within specific morphological configurations within the historical district of the city. Firstly, through the application of the human-biometeorological model RayMan, the monthly variations of diurnal Physiologically Equivalent Temperature (PET) and corresponding Physiological Stress (PS) fluctuations were examined to obtain an overall comprehension of annual thermal bioclimate conditions within Lisbon. Secondly, diurnal variations were analysed in more detail through hourly oscillations for July in order to obtain an understanding of how thermal comfort thresholds were influenced during one of the hottest months of the year. Thirdly, such results was subsequently cross examined within the constructed default urban Aspect Ratios (AR) and Sky-View-Factors (SVF) within the SkyHelios model to evaluate concrete hourly PSD priority for urban canyons with diverse morphological compositions. Based upon the results obtained from the study, adaptations of the thermo-physiological index were tested/used, namely the modified PET (mPET), PET Load (PETL), and the cumulative PETL (cPETL) in order identify Thermal Attenuation Priorities (TAP) for PSD within concrete locations of the identified canyons during specific periods of the day."
   },
   {

@@ -76,24 +76,19 @@
    "identifier": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.3390/su15021064",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/su15021064"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8"
     }
    ],
    "@type": [
@@ -114,14 +109,14 @@
    ],
    "datePublished": "2026-11-02T16:18:46.028977+00:00",
    "dateCreated": "2026-11-02T16:18:46.028977+00:00",
-   "dateModified": "2026-12-10 22:39:46.653439+00:00",
+   "dateModified": "2026-12-10T22:39:46.653439+00:00",
    "contributor": [],
    "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal",
    "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance.",
-   "contentSize": 14042,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7.",
+   "contentSize": 14042,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -174,6 +169,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -202,14 +202,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:50.524828+00:00",
    "dateCreated": "2026-11-02T16:18:50.524828+00:00",
-   "dateModified": "2026-11-02T16:18:50.524828+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/14617fb7-2f85-43b6-90c8-5b7ad882dd66/download/",
+   "dateModified": "2026-11-02T16:18:56.461901+00:00",
+   "contentUrl": "https://doi.org/10.3390/su15021064",
    "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance."
   },
   {
@@ -278,8 +278,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:52.883009+00:00",
    "dateCreated": "2026-11-02T16:18:52.883009+00:00",
-   "dateModified": "2026-11-02T16:18:52.883009+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/5ce960ff-b77c-4025-9136-c966595e6349/download/"
+   "dateModified": "2026-11-02T16:18:53.186176+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAFkJU3ONBKjmnULBCIWY6uDho5KJlP7VBKF8G6pk61fQ"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o",
@@ -302,8 +302,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:53.549732+00:00",
    "dateCreated": "2026-11-02T16:18:53.549732+00:00",
-   "dateModified": "2026-11-02T16:18:53.549732+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/dc33f4ff-d172-4daf-a755-3b2939d97b2b/download/"
+   "dateModified": "2026-11-02T16:18:53.951783+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAX1p_Xax-wQEdVYjoaZ3pqVMQGBTGiFE5nwGqeSq932o"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM",
@@ -326,8 +326,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:54.345368+00:00",
    "dateCreated": "2026-11-02T16:18:54.345368+00:00",
-   "dateModified": "2026-11-02T16:18:54.345368+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/e21c6aa7-7fb1-45bf-bb00-e5197f039e02/download/"
+   "dateModified": "2026-11-02T16:18:54.740553+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAkmS7ZQfIyuh1gdYwdddBcJCYfhAHHv9zhb-AQBY6_TM"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8",
@@ -350,8 +350,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:55.137833+00:00",
    "dateCreated": "2026-11-02T16:18:55.137833+00:00",
-   "dateModified": "2026-11-02T16:18:55.137833+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/3b54c10e-0bbe-4c13-b573-b0d17b599012/download/"
+   "dateModified": "2026-11-02T16:18:55.526917+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAIIgrR8j1fWthcba3ReK87b_H0wDIRBZWpKmnV55a5K8"
   },
   {
    "@id": "https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/product/1",

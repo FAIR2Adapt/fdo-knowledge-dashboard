@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/folders/b6e379c3-c50f-498b-8149-ea0440dc0718",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252/folders/b6e379c3-c50f-498b-8149-ea0440dc0718"
     },
     {
-     "@id": "https://doi.org/10.1016/j.ecolind.2023.111206",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.ecolind.2023.111206"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-06-17T19:39:53.062019+00:00",
    "dateCreated": "2026-06-17T19:39:53.062019+00:00",
-   "dateModified": "2026-12-11 08:47:34.064598+00:00",
+   "dateModified": "2026-12-11T08:47:34.064598+00:00",
    "contributor": [],
    "name": "Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments",
    "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent.",
-   "contentSize": 13594,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/89619e92-1dc7-4047-a810-12fda7545252/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Unveiling the future of relict Mediterranean mountain peatlands by integrating the potential response of ecological indicators with environmental suitability assessments.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/89619e92-1dc7-4047-a810-12fda7545252.",
+   "contentSize": 13594,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/89619e92-1dc7-4047-a810-12fda7545252/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -165,6 +163,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -201,14 +204,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/andre-fonseca-14s2g94fcw0yr"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-06-17T19:39:55.971438+00:00",
    "dateCreated": "2026-06-17T19:39:55.971438+00:00",
-   "dateModified": "2026-06-17T19:39:55.971438+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/b28d2242-bddd-4279-9e2a-6521b8a8adf4/download/",
+   "dateModified": "2026-06-17T19:40:00.036038+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.ecolind.2023.111206",
    "description": "Mediterranean mountain peatlands are unique ecosystems because of their distinct hydrology and environmental conditions, as well as being home to a vast array of rare and endemic species. Due to anthropogenic activities and ongoing climate change, mountain peatlands are one of the most endangered ecosystems in Mediterranean areas. Climate scenarios for the western Mediterranean area estimate a sharp decrease in annual precipitation and an upsurge in temperature, which may disrupt the structure and functioning of ground-water-dependent ecosystems. To predict how the environmental suitability of Mediterranean mountain peatlands would be impacted by climate-induced changes, a microscale climatic model was used to downscale 2 m hourly air temperature to a high spatial resolution of 100 m in protected area of North Portugal. The environmental suitability was assessed based on bioclimatic indices associated with mountain peatland indicator species. Climate change projections envisage a decline in the environmental suitability of Mediterranean mountain peatlands and their indicator species, which could compromise this relict ecosystem probability of occurrence. Specifically, environmental suitability was considered highly sensitive to increases in temperature, namely when coupled with decreases in precipitation, resulting in significant reshaping of potential evaporation, evapotranspiration, and soil water content of the areas where peatlands actually occur. Also, the importance of microclimatic information for detecting change in ecosystems that are more vulnerable to climate change and in defining the best management options and conservation priorities is highlighted. Considering their vital role in the conservation of biodiversity and provider of ecosystem services, actions to mitigate and restore Mediterranean mountain peatlands are urgent."
   },
   {

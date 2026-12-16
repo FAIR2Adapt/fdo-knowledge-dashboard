@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.18055/Finis6466",
-     "@type": "File"
+     "@id": "https://doi.org/10.18055/Finis6466"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAXjHp0-4sYTcYiqYaJSCdhgtepC0_QsQ50c13s5nakuk",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAXjHp0-4sYTcYiqYaJSCdhgtepC0_QsQ50c13s5nakuk"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-11-03T14:08:31.752043+00:00",
    "dateCreated": "2026-11-03T14:08:31.752043+00:00",
-   "dateModified": "2026-12-11 08:47:16.762967+00:00",
+   "dateModified": "2026-12-11T08:47:16.762967+00:00",
    "contributor": [],
    "name": "TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES",
    "description": "Although climate is perceived as an essential part of tourism, influencing touristic regional and seasonal distribution patterns, ideal climate conditions for tourism are often assumed, rather than demonstrated. After reviewing the distinct tools that have been applied in order to evaluate climate potential for tourism, as well as tourists’ preferences, Besancenots’ weather-types method was chosen. This model was adapted and applied to Lisbon, evaluating the suitability of the summer season for tourism activities. The resulting weather type pattern was then crossed with the seasonal tourist demands (visitation sta\u0002tistics), allowing to conclude that even when the weather is categorized as extremely hot (type 7) or unfavourable for tourism (type 8) it does not reflect in the room occupation rates of the city of Lisbon, reinforcing recent advances in tourism climatology, that defy expert based thresholds of thermal preferences and comfort. A reformulation of the weather type model with our findings can be a useful tool for future assessments of tourist potential under projected climate changes",
-   "contentSize": 14335,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/37d74c43-c75a-4aab-a134-64bf4fe9a360/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360.",
+   "contentSize": 14335,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/37d74c43-c75a-4aab-a134-64bf4fe9a360/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -170,6 +166,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -199,14 +200,23 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "http://w3id.org/ro-id/rohub/model#N3fc62c3812b64360aa778ea0aaf503b9"
+    },
+    {
+     "@id": "http://w3id.org/ro-id/rohub/model#N5c9791c0970a40b8af91fb1b6de49eae"
+    },
+    {
+     "@id": "http://w3id.org/ro-id/rohub/model#N9c1d5a7941e84396a1e4f15077229a73"
+    },
+    {
+     "@id": "http://w3id.org/ro-id/rohub/model#Na66b318a2c334b7595e9efe00f885e7a"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:36.697228+00:00",
    "dateCreated": "2026-11-03T14:08:36.697228+00:00",
-   "dateModified": "2026-11-03T14:08:36.697228+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/e5bcb192-0d20-4024-9b3a-d9c89f89a6f7/download/",
+   "dateModified": "2026-11-23T13:14:10.849572+00:00",
+   "contentUrl": "https://doi.org/10.18055/Finis6466",
    "license": {
     "@id": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode"
    },
@@ -298,8 +308,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:40.142319+00:00",
    "dateCreated": "2026-11-03T14:08:40.142319+00:00",
-   "dateModified": "2026-11-03T14:08:40.142319+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/c4d94b40-eb2b-4f16-a478-96406c90ba15/download/"
+   "dateModified": "2026-11-03T14:08:40.521688+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAXjHp0-4sYTcYiqYaJSCdhgtepC0_QsQ50c13s5nakuk"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M",
@@ -322,8 +332,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:43.118126+00:00",
    "dateCreated": "2026-11-03T14:08:43.118126+00:00",
-   "dateModified": "2026-11-03T14:08:43.118126+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/3cf84df9-d915-4cfe-9acf-a440887a95f0/download/"
+   "dateModified": "2026-11-03T14:08:43.495676+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAWi6V2dg_1cU9GW184G-GRW56IiYvKoeqbOwJZr7J76M"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0",
@@ -346,8 +356,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:47.317444+00:00",
    "dateCreated": "2026-11-03T14:08:47.317444+00:00",
-   "dateModified": "2026-11-03T14:08:47.317444+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/b48a953e-3489-405a-bd97-ea15df841a92/download/"
+   "dateModified": "2026-11-03T14:08:47.917077+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAwk9EcAcmMvsAWvX52p8QQ5ugi8rgSmVyJbRATMLTmY0"
   },
   {
    "@id": "https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360/spatial/2",

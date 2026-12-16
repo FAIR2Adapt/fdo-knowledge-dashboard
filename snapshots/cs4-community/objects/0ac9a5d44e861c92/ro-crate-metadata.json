@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989/folders/9bb479f2-c998-488a-865e-d180df5c0cfc",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989/folders/9bb479f2-c998-488a-865e-d180df5c0cfc"
     },
     {
-     "@id": "https://doi.org/10.1016/j.envres.2020.109998",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.envres.2020.109998"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-06-17T19:24:55.646319+00:00",
    "dateCreated": "2026-06-17T19:24:55.646319+00:00",
-   "dateModified": "2026-12-11 02:40:56.459417+00:00",
+   "dateModified": "2026-12-11T02:40:56.459417+00:00",
    "contributor": [],
    "name": "Modelling climate change impacts on attributable-related deaths and demographic changes in the largest metropolitan area in Portugal: A time-series analysis",
    "description": "Previous studies have consistently analyzed the impact that extreme temperatures will have on human health. However, there are very few data on temperature-related mortality burden considering future demographic changes in a context of climate change in Portugal. This study aims to quantify the impact of climate change on heat-, cold-, and net change mortality burdens, taking into account the future demographic changes in Lisbon Metropolitan Area, Portugal. We applied a time-series generalized linear model with a quasi-Poisson model via a distributed lag nonlinear model to project temperature-related mortality burden for two climatological scenarios: a present (or reference, 1986–2005) scenario and a future scenario (2046–2065), in this case the Representative Concentration Pathway RCP8.5, which reflects the worst set of expectations (with the most onerous impacts). The results show that the total attributable fraction due to temperature, extreme and moderate cold, is statistically significant in the historical period and the future projected scenarios, while extreme and moderate heat were only significant in the projected future summer period. Net differences were attributed to moderate cold in the future winter months. Projections show a consistent and significant increase in future heat-related mortality burden. The attributable fraction due to heat in the future period, compared to the historical period, ranges from 0 to 1.5% for moderate heat and from 0 to 0.5% for extreme heat. Adaptation should be implemented at the local level, so as to prevent and diminish the effects on citizens and healthcare services, in a context of climate change.",
-   "contentSize": 13162,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/57100c25-e50a-4274-9d57-a426b33e3989/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Modelling climate change impacts on attributable-related deaths and demographic changes in the largest metropolitan area in Portugal: A time-series analysis.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/57100c25-e50a-4274-9d57-a426b33e3989.",
+   "contentSize": 13162,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/57100c25-e50a-4274-9d57-a426b33e3989/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -165,6 +163,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -201,14 +204,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/alfredo-rocha-31dwjy4glkfh1"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-06-17T19:24:58.588249+00:00",
    "dateCreated": "2026-06-17T19:24:58.588249+00:00",
-   "dateModified": "2026-06-17T19:24:58.588249+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/3b00809d-b39f-4a88-8c94-12d6188b6f09/download/",
+   "dateModified": "2026-06-17T19:25:02.202844+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.envres.2020.109998",
    "description": "Previous studies have consistently analyzed the impact that extreme temperatures will have on human health. However, there are very few data on temperature-related mortality burden considering future demographic changes in a context of climate change in Portugal. This study aims to quantify the impact of climate change on heat-, cold-, and net change mortality burdens, taking into account the future demographic changes in Lisbon Metropolitan Area, Portugal. We applied a time-series generalized linear model with a quasi-Poisson model via a distributed lag nonlinear model to project temperature-related mortality burden for two climatological scenarios: a present (or reference, 1986–2005) scenario and a future scenario (2046–2065), in this case the Representative Concentration Pathway RCP8.5, which reflects the worst set of expectations (with the most onerous impacts). The results show that the total attributable fraction due to temperature, extreme and moderate cold, is statistically significant in the historical period and the future projected scenarios, while extreme and moderate heat were only significant in the projected future summer period. Net differences were attributed to moderate cold in the future winter months. Projections show a consistent and significant increase in future heat-related mortality burden. The attributable fraction due to heat in the future period, compared to the historical period, ranges from 0 to 1.5% for moderate heat and from 0 to 0.5% for extreme heat. Adaptation should be implemented at the local level, so as to prevent and diminish the effects on citizens and healthcare services, in a context of climate change."
   },
   {

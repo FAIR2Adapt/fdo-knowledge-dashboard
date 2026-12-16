@@ -76,24 +76,19 @@
    "identifier": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1016/j.jclepro.2018.07.084",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.jclepro.2018.07.084"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y"
     }
    ],
    "@type": [
@@ -114,14 +109,14 @@
    ],
    "datePublished": "2026-10-28T14:52:39.573084+00:00",
    "dateCreated": "2026-10-28T14:52:39.573084+00:00",
-   "dateModified": "2026-12-11 09:00:29.195449+00:00",
+   "dateModified": "2026-12-11T09:00:29.195449+00:00",
    "contributor": [],
    "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs",
    "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value.",
-   "contentSize": 14074,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Eco-solutions for urban environments regeneration: The economic value of green roofs.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb.",
+   "contentSize": 14074,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -174,6 +169,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -202,14 +202,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:52:54.634364+00:00",
    "dateCreated": "2026-10-28T14:52:54.634364+00:00",
-   "dateModified": "2026-10-28T14:52:54.634364+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/2b211e33-5972-4d87-b458-301aa046b519/download/",
+   "dateModified": "2026-10-28T14:53:11.566578+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.jclepro.2018.07.084",
    "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value."
   },
   {
@@ -262,8 +262,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:02.160940+00:00",
    "dateCreated": "2026-10-28T14:53:02.160940+00:00",
-   "dateModified": "2026-10-28T14:53:02.160940+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/19262740-02eb-41ce-865e-f212e0035fce/download/"
+   "dateModified": "2026-10-28T14:53:03.731199+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAWtkTlVxrlet7ifD4GzVl5dvzXg8-Xjl48I1W6_drngU"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc",
@@ -286,8 +286,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:04.288087+00:00",
    "dateCreated": "2026-10-28T14:53:04.288087+00:00",
-   "dateModified": "2026-10-28T14:53:04.288087+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/ea6dad25-60e8-4afd-80db-37cb810a68ca/download/"
+   "dateModified": "2026-10-28T14:53:05.966953+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAzBXWXidrzAGQernqCNzUz-8r82joZWgzOJSfWlOeGtc"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU",
@@ -310,8 +310,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:06.451994+00:00",
    "dateCreated": "2026-10-28T14:53:06.451994+00:00",
-   "dateModified": "2026-10-28T14:53:06.451994+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/66581498-cf6d-4d58-b04d-cbd844bbd01c/download/"
+   "dateModified": "2026-10-28T14:53:08.104132+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAq3Y0seiCrLGNM6MKTssTfxQ9J4aWNhQLATMo4R1OGjU"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y",
@@ -334,8 +334,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:08.623546+00:00",
    "dateCreated": "2026-10-28T14:53:08.623546+00:00",
-   "dateModified": "2026-10-28T14:53:08.623546+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/13bc2808-b3e9-4ac0-9c26-6035311da7b9/download/"
+   "dateModified": "2026-10-28T14:53:09.680044+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAnjgbhyMPYZqAmZNEqRl4Y9PAtpx6yJRKiKKG1UnvV5Y"
   },
   {
    "@id": "https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/product/1",

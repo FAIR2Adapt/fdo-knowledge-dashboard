@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.3390/app10062193",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/app10062193"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-11-03T12:39:51.327414+00:00",
    "dateCreated": "2026-11-03T12:39:51.327414+00:00",
-   "dateModified": "2026-12-11 08:46:25.278762+00:00",
+   "dateModified": "2026-12-11T08:46:25.278762+00:00",
    "contributor": [],
    "name": "Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal",
    "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2).",
-   "contentSize": 14174,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/6707937e-4d37-41d6-bc15-32289858a7f1/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Surface Radiation Balance of Urban Materials and Their Impact on Air Temperature of an Urban Canyon in Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1.",
+   "contentSize": 14174,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/6707937e-4d37-41d6-bc15-32289858a7f1/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -170,6 +166,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -198,14 +199,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/antonio-lopes-6gw0ccsv1z56"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:39:56.153493+00:00",
    "dateCreated": "2026-11-03T12:39:56.153493+00:00",
-   "dateModified": "2026-11-03T12:39:56.153493+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/177a0e7d-d7a2-42ac-859c-488dea657559/download/",
+   "dateModified": "2026-11-03T12:40:01.135747+00:00",
+   "contentUrl": "https://doi.org/10.3390/app10062193",
    "description": "Urban climate results from the modifications caused by the characteristics of cities, which modifies the regional climatic conditions of a city. When urban areas are warmer than the surrounding areas, the urban heat island (UHI) phenomenon occurs. Being a major phenomenon and a global topic of interest for all affected cities, there are already numerous studies that address this subject. However, most studies are only focused on the macro and mesoscales. This study looks at the micrometeorological scale in a neighborhood of Lisbon (Telheiras). Having as a main objective to evaluate how the radiation balance of urban materials influences air temperature in an urban canyon, thermal images of different urban materials were obtained using infrared thermography, a technique that allowed understanding how the temperatures registered in the facades and other urban surfaces can affect the air temperature of the urban canyon. The components of the radiation budget were obtained by using a pyranometer and a pyrgeometer. Moreover, a microclimatic network to monitor air temperature and relative humidity was installed in the study area. The results show that, when the streets are less exposed to the prevailing wind direction in Lisbon (north and northwest), air temperatures are slightly higher than those found in opposite conditions. Both the temperature and the radiative balance of the facades and other surfaces (asphalt, light Portuguese sidewalk, and tile floor) respond directly to incident solar radiation. As expected, it was found that south facades have the highest temperatures of the four exposures under study (&gt;4 °C when compared to the opposite facade), and the highest radiative balance was always registered on asphalt when compared to the sidewalk (at 9:00 a.m. + 30 W∙m−2, at 1:00 p.m. + 149 W∙m−2, and at 7:00 p.m. + 66 W∙m−2)."
   },
   {
@@ -257,8 +258,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:39:58.216687+00:00",
    "dateCreated": "2026-11-03T12:39:58.216687+00:00",
-   "dateModified": "2026-11-03T12:39:58.216687+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/fb693698-5991-443a-96a1-6b6bf5904c3f/download/"
+   "dateModified": "2026-11-03T12:39:58.597615+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAz9Q3OLQdCrbRqlwgyY7KmCu5qHlvpKGbntiPL3CzJMQ"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM",
@@ -281,8 +282,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:39:59.036697+00:00",
    "dateCreated": "2026-11-03T12:39:59.036697+00:00",
-   "dateModified": "2026-11-03T12:39:59.036697+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/f5f7e187-3e5d-47ac-b6bc-2c50ddbc921a/download/"
+   "dateModified": "2026-11-03T12:39:59.433598+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAoSmoMFBhoOEL6jMxUvY1mStIPlgw53ChfJvkrSji6uM"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10",
@@ -305,8 +306,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:39:59.864553+00:00",
    "dateCreated": "2026-11-03T12:39:59.864553+00:00",
-   "dateModified": "2026-11-03T12:39:59.864553+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/c24faeaf-3409-4d8e-9dc2-28a3838056c7/download/"
+   "dateModified": "2026-11-03T12:40:00.265277+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA_y9Com_kIQKnv5iUcYlvgC6dwQCdoi5kmC6kJHflt10"
   },
   {
    "@id": "https://w3id.org/ro-id/6707937e-4d37-41d6-bc15-32289858a7f1/spatial/2",

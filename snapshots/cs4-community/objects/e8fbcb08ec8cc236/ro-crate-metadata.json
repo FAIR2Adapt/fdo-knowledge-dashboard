@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.3390/atmos12030292",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/atmos12030292"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAkM3PDIv3v8pRwBJTvb85J3MsNPCUKxXC0uo_K3QwbV8",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAkM3PDIv3v8pRwBJTvb85J3MsNPCUKxXC0uo_K3QwbV8"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-11-02T14:25:00.854459+00:00",
    "dateCreated": "2026-11-02T14:25:00.854459+00:00",
-   "dateModified": "2026-12-11 09:00:54.938576+00:00",
+   "dateModified": "2026-12-11T09:00:54.938576+00:00",
    "contributor": [],
    "name": "Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal",
    "description": "Lisbon is a European Mediterranean city, greatly exposed to heatwaves (HW), according to recent trends and climate change prospects. Considering the Atlantic influence, air temperature observations from Lisbon’s mesoscale network are used to investigate the interactions between background weather and the urban thermal signal (UTS) in summer. Days are classified according to the prevailing regional wind direction, and hourly UTS is compared between HW and non-HW conditions. Northern-wind days predominate, revealing greater maximum air temperatures (up to 40 °C) and greater thermal amplitudes (approximately 10 °C), and account for 37 out of 49 HW days; southern-wind days have milder temperatures, and no HWs occur. Results show that the wind direction groups are significantly different. While southern-wind days have minor UTS variations, northern-wind days have a consistent UTS daily cycle: a diurnal urban cooling island (UCI) (often lower than –1.0 °C), a late afternoon peak urban heat island (UHI) (occasionally surpassing 4.0 °C), and a stable nocturnal UHI (1.5 °C median intensity). UHI/UCI intensities are not significantly different between HW and non-HW conditions, although the synoptic influence is noted. Results indicate that, in Lisbon, the UHI intensity does not increase during HW events, although it is significantly affected by wind. As such, local climate change adaptation strategies must be based on scenarios that account for the synergies between potential changes in regional air temperature and wind.",
-   "contentSize": 14654,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/94f71ad0-eef9-4568-bc36-9383e08b3cac/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac.",
+   "contentSize": 14654,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/94f71ad0-eef9-4568-bc36-9383e08b3cac/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -170,6 +166,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -198,14 +199,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/amilcar-soares-26jsy3oh9zczh"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:05.314395+00:00",
    "dateCreated": "2026-11-02T14:25:05.314395+00:00",
-   "dateModified": "2026-11-02T14:25:05.314395+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/f15aef95-714c-41aa-80da-2f38755397c5/download/",
+   "dateModified": "2026-11-02T14:25:10.382299+00:00",
+   "contentUrl": "https://doi.org/10.3390/atmos12030292",
    "description": "Lisbon is a European Mediterranean city, greatly exposed to heatwaves (HW), according to recent trends and climate change prospects. Considering the Atlantic influence, air temperature observations from Lisbon’s mesoscale network are used to investigate the interactions between background weather and the urban thermal signal (UTS) in summer. Days are classified according to the prevailing regional wind direction, and hourly UTS is compared between HW and non-HW conditions. Northern-wind days predominate, revealing greater maximum air temperatures (up to 40 °C) and greater thermal amplitudes (approximately 10 °C), and account for 37 out of 49 HW days; southern-wind days have milder temperatures, and no HWs occur. Results show that the wind direction groups are significantly different. While southern-wind days have minor UTS variations, northern-wind days have a consistent UTS daily cycle: a diurnal urban cooling island (UCI) (often lower than –1.0 °C), a late afternoon peak urban heat island (UHI) (occasionally surpassing 4.0 °C), and a stable nocturnal UHI (1.5 °C median intensity). UHI/UCI intensities are not significantly different between HW and non-HW conditions, although the synoptic influence is noted. Results indicate that, in Lisbon, the UHI intensity does not increase during HW events, although it is significantly affected by wind. As such, local climate change adaptation strategies must be based on scenarios that account for the synergies between potential changes in regional air temperature and wind."
   },
   {
@@ -287,8 +288,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:07.538958+00:00",
    "dateCreated": "2026-11-02T14:25:07.538958+00:00",
-   "dateModified": "2026-11-02T14:25:07.538958+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/41e68e3e-6db3-40e6-8b01-65b7c9d5e9aa/download/"
+   "dateModified": "2026-11-02T14:25:07.954952+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAkM3PDIv3v8pRwBJTvb85J3MsNPCUKxXC0uo_K3QwbV8"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q",
@@ -311,8 +312,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:08.352387+00:00",
    "dateCreated": "2026-11-02T14:25:08.352387+00:00",
-   "dateModified": "2026-11-02T14:25:08.352387+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/0dccc98a-2202-4384-a6c3-6f5cad475019/download/"
+   "dateModified": "2026-11-02T14:25:08.742026+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAU9sRR4qwphMveP2A6OWm-9xDv2TPkDimjTBVtfJTR1Q"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE",
@@ -335,8 +336,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:09.152384+00:00",
    "dateCreated": "2026-11-02T14:25:09.152384+00:00",
-   "dateModified": "2026-11-02T14:25:09.152384+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/95a4e3ec-beb8-4126-b50f-d7fe34426795/download/"
+   "dateModified": "2026-11-02T14:25:09.540277+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAwVtXHlZx57vrsXTTLYL-IquZGX7Edpoc8jGRDmtDSWE"
   },
   {
    "@id": "https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac/product/1",

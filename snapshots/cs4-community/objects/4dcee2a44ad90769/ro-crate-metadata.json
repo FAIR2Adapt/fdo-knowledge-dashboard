@@ -76,8 +76,7 @@
    "identifier": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/folders/027db685-3e5e-48df-94c7-fe1c8490d991",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87/folders/027db685-3e5e-48df-94c7-fe1c8490d991"
     }
    ],
    "@type": [
@@ -98,14 +97,14 @@
    ],
    "datePublished": "2026-06-17T19:57:59.724497+00:00",
    "dateCreated": "2026-06-17T19:57:59.724497+00:00",
-   "dateModified": "2026-12-11 09:00:09.533788+00:00",
+   "dateModified": "2026-12-11T09:00:09.533788+00:00",
    "contributor": [],
    "name": "A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices",
    "description": "Climate indices are developed to determine climate impacts on different socioeconomic sectors, providing a comprehensive communication of complex information arising from climate change assessments. These may be used by decision-makers to properly and timely implement climate change adaptation measures in different sectors of human activity, such as agriculture and crop selection, forest, and coastal management, among others. Here, we present a comprehensive analysis of climate indices estimated for Portugal, known to be in a climate change hotspot. A multi-variable 13-member ensemble of EURO-CORDEX Regional Climate Model simulations is used to assess future climate change projections of climate indices, exploring three future scenarios until 2100, and considering three different emission scenarios, namely the RCP2.6, RCP4.5 and RCP8.5. Aligned with warming and drying projected conditions, an increase in the number of summer days to very hot days is expected to become more frequent and intense, with more impact over interior regions. Tropical nights are projected to become more common, affecting the thermal comfort conditions and threatening future human health. Although the future projections show an overall reduction in the number of wet days, the amount of precipitation during short-time wet periods will increase leading to an intensification of moderate/heavy rainfall. These results corroborate that Portugal is in a climate change hotspot, calling for efficient policymaking by the relevant authorities. Indeed, such projections call for an urgent planning and development of adaptation measures to safeguard critical sectors of the Portuguese society, such as agriculture, forests, coastal management, among others.",
-   "contentSize": 11938,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/63565a3d-a1c3-4131-bcb7-77a5ff429a87/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"A multi-variable constrained ensemble of regional climate projections under multi-scenarios for Portugal – Part II: Sectoral climate indices.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/63565a3d-a1c3-4131-bcb7-77a5ff429a87.",
+   "contentSize": 11938,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/63565a3d-a1c3-4131-bcb7-77a5ff429a87/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -159,6 +158,11 @@
      "@id": "https://w3id.org/ro-id/enrichment/fa0521e1-c1d1-4284-be60-2c276dceccf0"
     }
    ]
+  },
+  {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",

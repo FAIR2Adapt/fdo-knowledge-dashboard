@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/folders/74fb5366-7b43-4eee-bcb8-b0c0dfcfd1ef",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/folders/74fb5366-7b43-4eee-bcb8-b0c0dfcfd1ef"
     },
     {
-     "@id": "https://doi.org/10.1016/j.buildenv.2015.05.019",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.buildenv.2015.05.019"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-10-21T14:15:42.060497+00:00",
    "dateCreated": "2026-10-21T14:15:42.060497+00:00",
-   "dateModified": "2026-12-10 20:32:45.451181+00:00",
+   "dateModified": "2026-12-10T20:32:45.451181+00:00",
    "contributor": [],
    "name": "Climate change and thermal comfort in Southern Europe housing: A case study from Lisbon",
    "description": "The world has been experiencing a significant increase in daily average temperatures per decade and climate change scenarios are projecting high probability of more frequent heat waves. In vulnerable regions, like Southern Europe, where most of the residential buildings still rely on natural ventilation for cooling, impact on thermal comfort can be significant in terms of health, well-being and also energy consumption. The question is particularly important for the existing building stock, which was not designed considering the projected future climate conditions and is prone to be subjected to interventions with the purpose of improving thermal performance. The study presents a vulnerability framework and methodology for the assessment of thermal comfort in existing dwellings in the context of climate change. Results relating to a 1960s typical building case study in Lisbon, Portugal, suggest that specific dwelling characteristics, such as orientation, and occupancy profiles are relevant when assessing vulnerability, suggesting significant differences, of up to 91% in discomfort hours on an annual basis. Furthermore, increased insulation seems to be effective in decreasing discomfort, as the best results (48% in discomfort hours decrease) stem from a context of external insulation for a heatwave situation. The methodology can be useful for assessing vulnerability in existing dwellings and its specific conditions. It can also contribute to understanding the effect of energy retrofitting measures in future climate conditions, assisting energy efficiency policies and decision-making regarding retrofit interventions.",
-   "contentSize": 13660,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/1bffc87b-d080-41ec-96b5-5f46ecbd76db/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Climate change and thermal comfort in Southern Europe housing: A case study from Lisbon.\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db.",
+   "contentSize": 13660,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/1bffc87b-d080-41ec-96b5-5f46ecbd76db/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -173,6 +169,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -209,14 +210,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/ricardo-barbosa-1zx9nbq6f0qkq"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-10-21T14:15:46.961204+00:00",
    "dateCreated": "2026-10-21T14:15:46.961204+00:00",
-   "dateModified": "2026-10-21T14:15:46.961204+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/c74bc1e6-2c19-49cd-8926-ee8a9acd0132/download/",
+   "dateModified": "2026-10-21T14:15:51.446919+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.buildenv.2015.05.019",
    "description": "The world has been experiencing a significant increase in daily average temperatures per decade and climate change scenarios are projecting high probability of more frequent heat waves. In vulnerable regions, like Southern Europe, where most of the residential buildings still rely on natural ventilation for cooling, impact on thermal comfort can be significant in terms of health, well-being and also energy consumption. The question is particularly important for the existing building stock, which was not designed considering the projected future climate conditions and is prone to be subjected to interventions with the purpose of improving thermal performance. The study presents a vulnerability framework and methodology for the assessment of thermal comfort in existing dwellings in the context of climate change. Results relating to a 1960s typical building case study in Lisbon, Portugal, suggest that specific dwelling characteristics, such as orientation, and occupancy profiles are relevant when assessing vulnerability, suggesting significant differences, of up to 91% in discomfort hours on an annual basis. Furthermore, increased insulation seems to be effective in decreasing discomfort, as the best results (48% in discomfort hours decrease) stem from a context of external insulation for a heatwave situation. The methodology can be useful for assessing vulnerability in existing dwellings and its specific conditions. It can also contribute to understanding the effect of energy retrofitting measures in future climate conditions, assisting energy efficiency policies and decision-making regarding retrofit interventions."
   },
   {
@@ -269,8 +270,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-21T14:15:49.357239+00:00",
    "dateCreated": "2026-10-21T14:15:49.357239+00:00",
-   "dateModified": "2026-10-21T14:15:49.357239+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/dd0ca834-5f31-4ae8-b7b8-e7d25fb72b43/download/"
+   "dateModified": "2026-10-21T14:15:49.751296+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA6qAKGQuUGkUFkgqUn2mrovjHV-nm3Zq3umGQqILb2Bw"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og",
@@ -293,8 +294,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-21T14:15:50.170800+00:00",
    "dateCreated": "2026-10-21T14:15:50.170800+00:00",
-   "dateModified": "2026-10-21T14:15:50.170800+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/9529f3c2-fe4d-4173-8233-3132a2a2cd3d/download/"
+   "dateModified": "2026-10-21T14:15:50.559533+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RARnp1x0ixvxqpIUnmvhd4R5tj3D8U_czJviSGw5j56og"
   },
   {
    "@id": "https://w3id.org/ro-id/1bffc87b-d080-41ec-96b5-5f46ecbd76db/spatial/5",

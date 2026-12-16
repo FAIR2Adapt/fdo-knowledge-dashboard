@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/folders/05d915ab-e0c9-447f-81a4-6fc09bfcda9d",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/folders/05d915ab-e0c9-447f-81a4-6fc09bfcda9d"
     },
     {
-     "@id": "https://doi.org/10.1016/j.uclim.2022.101333",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.uclim.2022.101333"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-06-17T19:28:22.754641+00:00",
    "dateCreated": "2026-06-17T19:28:22.754641+00:00",
-   "dateModified": "2026-12-10 22:42:34.791294+00:00",
+   "dateModified": "2026-12-10T22:42:34.791294+00:00",
    "contributor": [],
    "name": "Navigating urban heat – Assessing the potential of a pedestrian routing tool",
    "description": "Cities are experiencing unprecedented climate impacts related to increasing temperatures, which vary within a city due to the heterogenous nature of urban environments. Adapting urban areas to heat requires efforts on multiple levels from urban governance, spatial planning and design to adapting everyday activities. This paper presents the prototype of a pedestrian routing tool to support citizens in navigating urban heat, and the results of tests and interviews with 24 practitioners and experts in Portugal and Sweden. The study aims to assess how and to what extent a navigation tool on urban heat could support urban climate risk management, and to evaluate the potential of the tool to support everyday adaptation and increase citizen engagement. We explore what functionality and additional information would be required to make the tool useful and relevant for different user groups. Results indicate that (i) climate services that fit in your pocket increase access to climate information and have potential to guide everyday adaptation practices; and (ii) applications need to be contextualized and tailored to match the needs and decision contexts of the user through integration of relevant information or tools.",
-   "contentSize": 13253,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Navigating urban heat – Assessing the potential of a pedestrian routing tool.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/946b5c73-a3f8-4cc7-a1b2-18942d130cc8.",
+   "contentSize": 13253,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/946b5c73-a3f8-4cc7-a1b2-18942d130cc8/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -165,6 +163,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -201,14 +204,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/a-monteiro-3qevppdpc1qx2"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-06-17T19:28:25.797557+00:00",
    "dateCreated": "2026-06-17T19:28:25.797557+00:00",
-   "dateModified": "2026-06-17T19:28:25.797557+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/32122d01-712e-409f-88a8-61e6018376d2/download/",
+   "dateModified": "2026-06-17T19:28:29.799791+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.uclim.2022.101333",
    "description": "Cities are experiencing unprecedented climate impacts related to increasing temperatures, which vary within a city due to the heterogenous nature of urban environments. Adapting urban areas to heat requires efforts on multiple levels from urban governance, spatial planning and design to adapting everyday activities. This paper presents the prototype of a pedestrian routing tool to support citizens in navigating urban heat, and the results of tests and interviews with 24 practitioners and experts in Portugal and Sweden. The study aims to assess how and to what extent a navigation tool on urban heat could support urban climate risk management, and to evaluate the potential of the tool to support everyday adaptation and increase citizen engagement. We explore what functionality and additional information would be required to make the tool useful and relevant for different user groups. Results indicate that (i) climate services that fit in your pocket increase access to climate information and have potential to guide everyday adaptation practices; and (ii) applications need to be contextualized and tailored to match the needs and decision contexts of the user through integration of relevant information or tools."
   },
   {

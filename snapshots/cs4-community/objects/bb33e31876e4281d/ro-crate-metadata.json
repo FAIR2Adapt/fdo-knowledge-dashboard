@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1016/j.cities.2023.104295",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.cities.2023.104295"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-10-21T13:56:20.882246+00:00",
    "dateCreated": "2026-10-21T13:56:20.882246+00:00",
-   "dateModified": "2026-12-11 09:00:19.628018+00:00",
+   "dateModified": "2026-12-11T09:00:19.628018+00:00",
    "contributor": [],
    "name": "Assessing financial subsidies for green roofs: A micro-scale analysis of Lisbon (Portugal)",
    "description": "Green roofs (GR) provide ecological, economic, and socio-environmental benefits reducing the negative effects of urbanization and improving cities' resilience to tackle climate change. However, from the private investors' perspective, GR are economic unfeasible making necessary the development of public incentive policies. The study aims to assess adequate methodologies to design GR financial subsidies at the city scale, considering the influence of green roofs' ecosystem services (ES). The initial hypothesis is that constant financial subsidies are suboptimal, and it is necessary to develop more granular approaches. A cumulative and incremental 3-level cost-benefit analysis (CBA) was performed at an urban micro-scale to allow the incorporation of environmental features in the monetary conversion of ES. Results confirm that positive ES provided by green roofs vary across the city. Consequently, constant values of financial subsidies at the city scale do not optimize public financial resources management, confirming the initial hypothesis. Moreover, findings reinforce the need to review the procedures for developing and granting public incentives at the municipal and/or macro-scale level for GR, especially as these solutions provide ES that are strongly influenced by environmental surrounding characteristics.",
-   "contentSize": 12582,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/10f2756e-a221-4754-8b90-d088ab4409e5/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Assessing financial subsidies for green roofs: A micro-scale analysis of Lisbon (Portugal).\" ROHub. Oct 21 ,2026. https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5.",
+   "contentSize": 12582,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/10f2756e-a221-4754-8b90-d088ab4409e5/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -162,6 +160,11 @@
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL"
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -190,14 +193,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-1jvhgbb50hqhd"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-10-21T13:56:25.405051+00:00",
    "dateCreated": "2026-10-21T13:56:25.405051+00:00",
-   "dateModified": "2026-10-21T13:56:25.405051+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/90b1e412-6b32-4eaf-995a-206ae24741eb/download/",
+   "dateModified": "2026-10-21T13:56:35.110506+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.cities.2023.104295",
    "description": "Green roofs (GR) provide ecological, economic, and socio-environmental benefits reducing the negative effects of urbanization and improving cities' resilience to tackle climate change. However, from the private investors' perspective, GR are economic unfeasible making necessary the development of public incentive policies. The study aims to assess adequate methodologies to design GR financial subsidies at the city scale, considering the influence of green roofs' ecosystem services (ES). The initial hypothesis is that constant financial subsidies are suboptimal, and it is necessary to develop more granular approaches. A cumulative and incremental 3-level cost-benefit analysis (CBA) was performed at an urban micro-scale to allow the incorporation of environmental features in the monetary conversion of ES. Results confirm that positive ES provided by green roofs vary across the city. Consequently, constant values of financial subsidies at the city scale do not optimize public financial resources management, confirming the initial hypothesis. Moreover, findings reinforce the need to review the procedures for developing and granting public incentives at the municipal and/or macro-scale level for GR, especially as these solutions provide ES that are strongly influenced by environmental surrounding characteristics."
   },
   {
@@ -250,8 +253,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-21T13:56:33.810581+00:00",
    "dateCreated": "2026-10-21T13:56:33.810581+00:00",
-   "dateModified": "2026-10-21T13:56:33.810581+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/79f81623-2152-411a-bd59-785fa60dcca0/download/"
+   "dateModified": "2026-10-21T13:56:34.193024+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAPnlRzYagjvCtRVtyyCmqkuzrv8Nyor5H-HKZFRTNf20"
   },
   {
    "@id": "https://w3id.org/ro-id/10f2756e-a221-4754-8b90-d088ab4409e5/spatial/2",

@@ -76,20 +76,16 @@
    "identifier": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1016/j.apgeog.2014.12.017",
-     "@type": "File"
+     "@id": "https://doi.org/10.1016/j.apgeog.2014.12.017"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RACdcqiPR75vekwoV-8lL9d6dQNI4UYi2B7A6fuhgAwlQ",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RACdcqiPR75vekwoV-8lL9d6dQNI4UYi2B7A6fuhgAwlQ"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY"
     }
    ],
    "@type": [
@@ -110,14 +106,14 @@
    ],
    "datePublished": "2026-11-03T14:19:58.578427+00:00",
    "dateCreated": "2026-11-03T14:19:58.578427+00:00",
-   "dateModified": "2026-12-11 08:47:56.966461+00:00",
+   "dateModified": "2026-12-11T08:47:56.966461+00:00",
    "contributor": [],
    "name": "Weather and climate versus mortality in Lisbon (Portugal) since the 19th century",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures.",
-   "contentSize": 15281,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Weather and climate versus mortality in Lisbon (Portugal) since the 19th century.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a.",
+   "contentSize": 15281,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -170,6 +166,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -198,14 +199,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/ana-cravosa-2683qhif6l5eu"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:03.466508+00:00",
    "dateCreated": "2026-11-03T14:20:03.466508+00:00",
-   "dateModified": "2026-11-03T14:20:03.466508+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/0d5ecf32-d814-4c6b-8cdc-31f7e25c81bb/download/",
+   "dateModified": "2026-11-03T14:20:09.693074+00:00",
+   "contentUrl": "https://doi.org/10.1016/j.apgeog.2014.12.017",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures."
   },
   {
@@ -295,8 +296,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:05.836279+00:00",
    "dateCreated": "2026-11-03T14:20:05.836279+00:00",
-   "dateModified": "2026-11-03T14:20:05.836279+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/31931bd8-0d31-4e93-953c-58b9182947d0/download/"
+   "dateModified": "2026-11-03T14:20:06.144905+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RACdcqiPR75vekwoV-8lL9d6dQNI4UYi2B7A6fuhgAwlQ"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w",
@@ -319,8 +320,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:06.709352+00:00",
    "dateCreated": "2026-11-03T14:20:06.709352+00:00",
-   "dateModified": "2026-11-03T14:20:06.709352+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/79532173-2bd3-4611-aba4-6735cb563e90/download/"
+   "dateModified": "2026-11-03T14:20:07.095967+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAciuVab9Fcd8z5iXbpXuen22VByWKtbE_PEA3xfEP55w"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY",
@@ -343,8 +344,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:07.504839+00:00",
    "dateCreated": "2026-11-03T14:20:07.504839+00:00",
-   "dateModified": "2026-11-03T14:20:07.504839+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/a7f5deb6-f81f-4960-9a1e-4fffaeeff88a/download/"
+   "dateModified": "2026-11-03T14:20:08.084212+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAq4nE9YOdJsAc28mINnAMyh7XQgx8QGLJIy-Sb0a6tsY"
   },
   {
    "@id": "https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a/spatial/9",

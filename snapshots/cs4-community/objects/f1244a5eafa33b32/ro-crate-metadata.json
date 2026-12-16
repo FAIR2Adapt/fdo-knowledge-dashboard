@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f",
    "hasPart": [
     {
-     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/folders/71893459-db35-4d68-bbf5-f82b76678e04",
-     "@type": "Dataset"
+     "@id": "https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f/folders/71893459-db35-4d68-bbf5-f82b76678e04"
     },
     {
-     "@id": "https://doi.org/10.3390/rs15225373",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/rs15225373"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-06-17T19:31:58.125803+00:00",
    "dateCreated": "2026-06-17T19:31:58.125803+00:00",
-   "dateModified": "2026-12-11 02:50:48.580757+00:00",
+   "dateModified": "2026-12-11T02:50:48.580757+00:00",
    "contributor": [],
    "name": "The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal",
    "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer.",
-   "contentSize": 12586,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"The Relationship between Land Surface Temperature and Air Temperature in the Douro Demarcated Region, Portugal.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/d356e257-6335-462d-8897-1285f14de16f.",
+   "contentSize": 12586,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/d356e257-6335-462d-8897-1285f14de16f/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -165,6 +163,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -201,14 +204,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/andre-fonseca-l5byvht6wbjw"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-06-17T19:32:00.971231+00:00",
    "dateCreated": "2026-06-17T19:32:00.971231+00:00",
-   "dateModified": "2026-06-17T19:32:00.971231+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/863b1933-49b1-42cf-9505-1129a098d8db/download/",
+   "dateModified": "2026-06-17T19:32:05.101917+00:00",
+   "contentUrl": "https://doi.org/10.3390/rs15225373",
    "description": "Climatic studies of agricultural regions normally use gauge-based air temperature datasets, which are produced with interpolation methods. The informative quality of these datasets varies depending on the density of the weather stations in a particular region. A way to overcome this limitation is to use the land surface temperature calculated from satellite imagery. To show this, the MODIS land surface temperature was compared with the PTHRES gridded dataset for air temperature in the Douro Demarcated Region (Portugal) between the years 2002 and 2020. The MODIS land surface temperature was able to detect a more pronounced maritime–continental gradient, a higher lapse rate, and thermal inversions in valley areas in winter. This information could prove to be crucial for farmers looking to adapt their practices and crops to extreme events, such as heat waves or heavy frost. However, the use of land surface temperature in climate studies should consider the differences in air temperature, which, on some occasions and locations, can be up to ten degrees in the summer."
   },
   {

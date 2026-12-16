@@ -76,16 +76,13 @@
    "identifier": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1007/s11869-024-01567-6",
-     "@type": "File"
+     "@id": "https://doi.org/10.1007/s11869-024-01567-6"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAcFQ912urAJCeQiM6CXRCmuqfrlLLwqtA1RW37C2zpUA",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAcFQ912urAJCeQiM6CXRCmuqfrlLLwqtA1RW37C2zpUA"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0"
     }
    ],
    "@type": [
@@ -106,14 +103,14 @@
    ],
    "datePublished": "2026-11-03T12:30:45.444894+00:00",
    "dateCreated": "2026-11-03T12:30:45.444894+00:00",
-   "dateModified": "2026-12-10 22:48:57.297276+00:00",
+   "dateModified": "2026-12-10T22:48:57.297276+00:00",
    "contributor": [],
    "name": "Setting up a CFD model to evaluate the impact of green infrastructures on local air quality",
    "description": "AbstractGreen infrastructures have been pointed out as innovative solutions to deal with current and future challenges related to air pollution and climate change. Although the potential of green infrastructures, such as green walls and green roofs, to mitigate air pollution has been documented, evidence at a local scale is still limited. This work aims to increase knowledge about the potentialities of green infrastructures in improving local air quality, focusing on particulate matter, nitrogen dioxide and ozone pollutants, and by using a local-scale computational fluid dynamics model. The ENVI-met model was applied to a particular hour of a summer day over a built-up environment centred on a main avenue in the city of Lisbon (Portugal). The dimensions of the computational domain are 618 m × 594 m × 143 m, and it contains 184 buildings, with the tallest building being 56 m. In addition to the baseline simulation, modelling was also done considering the application of green walls and green roofs to specific buildings located near the main avenue, together with a green corridor. The overall results show no disturbances exerted by green walls on the turbulent flow dynamics and on the air quality levels when compared to the baseline scenario (without green walls). The integrated scenario, which includes green walls, green roofs and a green corridor, will lead to potential local benefits of green infrastructures on O3 concentrations, followed by variable impacts on NO2 and particulate matter concentrations.",
-   "contentSize": 13975,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Setting up a CFD model to evaluate the impact of green infrastructures on local air quality.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9.",
+   "contentSize": 13975,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -166,6 +163,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -194,14 +196,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/a-ascenso-u7wbwnrdxepy"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:30:50.032359+00:00",
    "dateCreated": "2026-11-03T12:30:50.032359+00:00",
-   "dateModified": "2026-11-03T12:30:50.032359+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/03fb6c77-abe2-4c88-809a-43dedd4d3aec/download/",
+   "dateModified": "2026-11-03T12:30:54.490923+00:00",
+   "contentUrl": "https://doi.org/10.1007/s11869-024-01567-6",
    "description": "AbstractGreen infrastructures have been pointed out as innovative solutions to deal with current and future challenges related to air pollution and climate change. Although the potential of green infrastructures, such as green walls and green roofs, to mitigate air pollution has been documented, evidence at a local scale is still limited. This work aims to increase knowledge about the potentialities of green infrastructures in improving local air quality, focusing on particulate matter, nitrogen dioxide and ozone pollutants, and by using a local-scale computational fluid dynamics model. The ENVI-met model was applied to a particular hour of a summer day over a built-up environment centred on a main avenue in the city of Lisbon (Portugal). The dimensions of the computational domain are 618 m × 594 m × 143 m, and it contains 184 buildings, with the tallest building being 56 m. In addition to the baseline simulation, modelling was also done considering the application of green walls and green roofs to specific buildings located near the main avenue, together with a green corridor. The overall results show no disturbances exerted by green walls on the turbulent flow dynamics and on the air quality levels when compared to the baseline scenario (without green walls). The integrated scenario, which includes green walls, green roofs and a green corridor, will lead to potential local benefits of green infrastructures on O3 concentrations, followed by variable impacts on NO2 and particulate matter concentrations."
   },
   {
@@ -312,8 +314,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:30:52.470461+00:00",
    "dateCreated": "2026-11-03T12:30:52.470461+00:00",
-   "dateModified": "2026-11-03T12:30:52.470461+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/66d6b54b-12ea-4b9a-a33e-61a28029e454/download/"
+   "dateModified": "2026-11-03T12:30:52.850555+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAcFQ912urAJCeQiM6CXRCmuqfrlLLwqtA1RW37C2zpUA"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0",
@@ -336,8 +338,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:30:53.255488+00:00",
    "dateCreated": "2026-11-03T12:30:53.255488+00:00",
-   "dateModified": "2026-11-03T12:30:53.255488+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/636045d5-4b53-45f7-9169-ea9121e3e5ce/download/"
+   "dateModified": "2026-11-03T12:30:53.639605+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RA-xMg-gdBoIEvDS5pkq7_oNZOyY2Xm0l5ReguY0PwKz0"
   },
   {
    "@id": "https://w3id.org/ro-id/d3b4f5b7-22b6-4946-ac95-a90b50c584b9/product/1",

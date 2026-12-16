@@ -76,24 +76,19 @@
    "identifier": "https://w3id.org/ro-id/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.1007/s11524-021-00536-z",
-     "@type": "File"
+     "@id": "https://doi.org/10.1007/s11524-021-00536-z"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAP8igSxp118NrcXU1_flN8scDVonoXhmHYwTx51B-Q8A",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAP8igSxp118NrcXU1_flN8scDVonoXhmHYwTx51B-Q8A"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAWTe9WkDfah5Sh2mdY0L2w9TrZKs5RdF0mTvCIMXBULU",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAWTe9WkDfah5Sh2mdY0L2w9TrZKs5RdF0mTvCIMXBULU"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAez3Un9NV0zzGG4hbhiy17COH5Fz8ogmn_IIemF2-KhQ",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAez3Un9NV0zzGG4hbhiy17COH5Fz8ogmn_IIemF2-KhQ"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAkJYlZaUlclGIbJdDQbujfIgfoDrm30ZVnzynH1lYuUo",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAkJYlZaUlclGIbJdDQbujfIgfoDrm30ZVnzynH1lYuUo"
     }
    ],
    "@type": [
@@ -114,14 +109,14 @@
    ],
    "datePublished": "2026-11-03T12:05:04.154170+00:00",
    "dateCreated": "2026-11-03T12:05:04.154170+00:00",
-   "dateModified": "2026-12-11 09:01:29.031544+00:00",
+   "dateModified": "2026-12-11T09:01:29.031544+00:00",
    "contributor": [],
    "name": "Modelling of Temperature-Attributable Mortality among the Elderly in Lisbon Metropolitan Area, Portugal: A Contribution to Local Strategy for Effective Prevention Plans",
    "description": "Epidemiological studies on the impact of determining environmental factors on human health have proved that temperature extremes and variability constitute mortality risk factors. However, few studies focus specifically on susceptible individuals living in Portuguese urban areas. This study aimed to estimate and assess the health burden of temperature-attributable mortality among age groups (0-64 years; 65-74 years; 75-84 years; and 85+ years) in Lisbon Metropolitan Area, from 1986-2015. Non-linear and delayed exposure-lag-response relationships between temperature and mortality were fitted with a distributed lag non-linear model (DLNM). In general, the adverse effects of cold and hot temperatures on mortality were greater in the older age groups, presenting a higher risk during the winter season. We found that, for all ages, 10.7% (95% CI: 9.3-12.1%) deaths were attributed to cold temperatures in the winter, and mostly due to moderately cold temperatures, 7.0% (95% CI: 6.2-7.8%), against extremely cold temperatures, 1.4% (95% CI: 0.9-1.8%). When stratified by age, people aged 85+ years were more burdened by cold temperatures (13.8%, 95% CI: 11.5-16.0%). However, for all ages, 5.6% of deaths (95% CI: 2.7-8.4%) can be attributed to hot temperatures. It was observed that the proportion of deaths attributed to exposure to extreme heat is higher than moderate heat. As with cold temperatures, people aged 85+ years are the most vulnerable age group to heat, 8.4% (95% CI: 3.9%, 2.7%), and mostly due to extreme heat, 1.3% (95% CI: 0.8-1.8%). These results provide new evidence on the health burdens associated with alert thresholds, and they can be used in early warning systems and adaptation plans.",
-   "contentSize": 14369,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Modelling of Temperature-Attributable Mortality among the Elderly in Lisbon Metropolitan Area, Portugal: A Contribution to Local Strategy for Effective Prevention Plans.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d.",
+   "contentSize": 14369,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -174,6 +169,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -202,14 +202,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/alfredo-rocha-28ocmr1aukqnx"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:05:09.278270+00:00",
    "dateCreated": "2026-11-03T12:05:09.278270+00:00",
-   "dateModified": "2026-11-03T12:05:09.278270+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/26292a06-5a9a-4140-a3ce-90bcd113a376/download/",
+   "dateModified": "2026-11-03T12:05:15.761642+00:00",
+   "contentUrl": "https://doi.org/10.1007/s11524-021-00536-z",
    "description": "Epidemiological studies on the impact of determining environmental factors on human health have proved that temperature extremes and variability constitute mortality risk factors. However, few studies focus specifically on susceptible individuals living in Portuguese urban areas. This study aimed to estimate and assess the health burden of temperature-attributable mortality among age groups (0-64 years; 65-74 years; 75-84 years; and 85+ years) in Lisbon Metropolitan Area, from 1986-2015. Non-linear and delayed exposure-lag-response relationships between temperature and mortality were fitted with a distributed lag non-linear model (DLNM). In general, the adverse effects of cold and hot temperatures on mortality were greater in the older age groups, presenting a higher risk during the winter season. We found that, for all ages, 10.7% (95% CI: 9.3-12.1%) deaths were attributed to cold temperatures in the winter, and mostly due to moderately cold temperatures, 7.0% (95% CI: 6.2-7.8%), against extremely cold temperatures, 1.4% (95% CI: 0.9-1.8%). When stratified by age, people aged 85+ years were more burdened by cold temperatures (13.8%, 95% CI: 11.5-16.0%). However, for all ages, 5.6% of deaths (95% CI: 2.7-8.4%) can be attributed to hot temperatures. It was observed that the proportion of deaths attributed to exposure to extreme heat is higher than moderate heat. As with cold temperatures, people aged 85+ years are the most vulnerable age group to heat, 8.4% (95% CI: 3.9%, 2.7%), and mostly due to extreme heat, 1.3% (95% CI: 0.8-1.8%). These results provide new evidence on the health burdens associated with alert thresholds, and they can be used in early warning systems and adaptation plans."
   },
   {
@@ -271,8 +271,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:05:11.618024+00:00",
    "dateCreated": "2026-11-03T12:05:11.618024+00:00",
-   "dateModified": "2026-11-03T12:05:11.618024+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/cc547f7a-1b93-4cf2-ac3d-e855421fc0f2/download/"
+   "dateModified": "2026-11-03T12:05:12.126118+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAP8igSxp118NrcXU1_flN8scDVonoXhmHYwTx51B-Q8A"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAWTe9WkDfah5Sh2mdY0L2w9TrZKs5RdF0mTvCIMXBULU",
@@ -295,8 +295,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:05:12.560375+00:00",
    "dateCreated": "2026-11-03T12:05:12.560375+00:00",
-   "dateModified": "2026-11-03T12:05:12.560375+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/fb45dbd6-f8b9-4cb2-a4a2-749f4e590a6a/download/"
+   "dateModified": "2026-11-03T12:05:12.964515+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAWTe9WkDfah5Sh2mdY0L2w9TrZKs5RdF0mTvCIMXBULU"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAez3Un9NV0zzGG4hbhiy17COH5Fz8ogmn_IIemF2-KhQ",
@@ -319,8 +319,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:05:13.424275+00:00",
    "dateCreated": "2026-11-03T12:05:13.424275+00:00",
-   "dateModified": "2026-11-03T12:05:13.424275+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/f8a29918-680d-4060-b933-fdf8c25d8d7c/download/"
+   "dateModified": "2026-11-03T12:05:13.791506+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAez3Un9NV0zzGG4hbhiy17COH5Fz8ogmn_IIemF2-KhQ"
   },
   {
    "@id": "https://w3id.org/sciencelive/np/RAkJYlZaUlclGIbJdDQbujfIgfoDrm30ZVnzynH1lYuUo",
@@ -343,8 +343,8 @@
    "contributor": [],
    "sdDatePublished": "2026-11-03T12:05:14.192864+00:00",
    "dateCreated": "2026-11-03T12:05:14.192864+00:00",
-   "dateModified": "2026-11-03T12:05:14.192864+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/82352b4c-1609-4158-b1ba-608955b56957/download/"
+   "dateModified": "2026-11-03T12:05:14.584108+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAkJYlZaUlclGIbJdDQbujfIgfoDrm30ZVnzynH1lYuUo"
   },
   {
    "@id": "https://w3id.org/ro-id/71ac3ef6-f1ac-4646-b64e-f91b038c7b6d/product/1",

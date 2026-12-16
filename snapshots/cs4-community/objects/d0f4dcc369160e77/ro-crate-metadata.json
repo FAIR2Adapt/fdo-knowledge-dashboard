@@ -76,12 +76,10 @@
    "identifier": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8",
    "hasPart": [
     {
-     "@id": "https://doi.org/10.3390/su11092480",
-     "@type": "File"
+     "@id": "https://doi.org/10.3390/su11092480"
     },
     {
-     "@id": "https://w3id.org/sciencelive/np/RAD_buUDt_YXDo8Oc0FJHTqdmn2G9LsaXNXjOolerIg4Q",
-     "@type": "File"
+     "@id": "https://w3id.org/sciencelive/np/RAD_buUDt_YXDo8Oc0FJHTqdmn2G9LsaXNXjOolerIg4Q"
     }
    ],
    "@type": [
@@ -102,14 +100,14 @@
    ],
    "datePublished": "2026-10-28T14:56:26.000258+00:00",
    "dateCreated": "2026-10-28T14:56:26.000258+00:00",
-   "dateModified": "2026-12-11 09:00:34.590000+00:00",
+   "dateModified": "2026-12-11T09:00:34.590000+00:00",
    "contributor": [],
    "name": "Evaluating the Cooling Potential of Urban Green Spaces to Tackle Urban Climate Change in Lisbon",
    "description": "The increase and optimization of urban vegetation has been considered an effective mitigation measure of an urban heat island (UHI), with positive effects on human thermal comfort. In this study, the cooling potential of all green spaces in Lisbon was estimated. For that, several mobile measurements of air temperature data were made in a single park (Gulbenkian’s Garden). These measurements were used for the interpolation of air temperature. Furthermore, urban biomass was estimated using remote sensing products, namely Landsat satellite images. Ultimately, a linear regression model was built from the relation between vegetation density and air temperature. Results regarding the estimation of biomass (AGB) in the city of Lisbon were higher in winter than in summer. The urban green spaces cooling potential model showed that for every decrease of 1 °C in air temperature between a measuring point and a reference station we need to increase the area covered by vegetation by 50 m2 (planar measure). This methodology can be applied in other urban areas for the quantification of the cooling effect provided by vegetation in order to improve urban climate thermal conditions and human well-being and, consequently, to mitigate some consequences of future climate change.",
-   "contentSize": 12565,
-   "encodingFormat": "application/ld+json",
-   "contentUrl": "https://api.rohub.org/api/ros/a2181b38-54e0-4393-8839-591145a10cc8/crate/download/",
    "citeAs": "Gonzalez, Esteban. \"Evaluating the Cooling Potential of Urban Green Spaces to Tackle Urban Climate Change in Lisbon.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8.",
+   "contentSize": 12565,
+   "encodingFormat": "application/zip",
+   "contentUrl": "https://api.rohub.org/api/ros/a2181b38-54e0-4393-8839-591145a10cc8/crate/download/",
    "license": {
     "@id": "https://choosealicense.com/no-permission/"
    },
@@ -162,6 +160,11 @@
    ]
   },
   {
+   "@id": "https://choosealicense.com/no-permission/",
+   "@type": "CreativeWork",
+   "name": "https://choosealicense.com/no-permission/"
+  },
+  {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
    "name": "Environmental research",
@@ -190,14 +193,14 @@
    ],
    "author": [
     {
-     "@id": "mailto:eg.guardia@gmail.com"
+     "@id": "https://id.crossref.org/contributor/antonio-lopes-3qlmtxlf0l0cj"
     }
    ],
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:56:35.122656+00:00",
    "dateCreated": "2026-10-28T14:56:35.122656+00:00",
-   "dateModified": "2026-10-28T14:56:35.122656+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/522f7b57-3763-4aa7-bcfb-de9e6790d5fe/download/",
+   "dateModified": "2026-10-28T14:56:43.103196+00:00",
+   "contentUrl": "https://doi.org/10.3390/su11092480",
    "description": "The increase and optimization of urban vegetation has been considered an effective mitigation measure of an urban heat island (UHI), with positive effects on human thermal comfort. In this study, the cooling potential of all green spaces in Lisbon was estimated. For that, several mobile measurements of air temperature data were made in a single park (Gulbenkian’s Garden). These measurements were used for the interpolation of air temperature. Furthermore, urban biomass was estimated using remote sensing products, namely Landsat satellite images. Ultimately, a linear regression model was built from the relation between vegetation density and air temperature. Results regarding the estimation of biomass (AGB) in the city of Lisbon were higher in winter than in summer. The urban green spaces cooling potential model showed that for every decrease of 1 °C in air temperature between a measuring point and a reference station we need to increase the area covered by vegetation by 50 m2 (planar measure). This methodology can be applied in other urban areas for the quantification of the cooling effect provided by vegetation in order to improve urban climate thermal conditions and human well-being and, consequently, to mitigate some consequences of future climate change."
   },
   {
@@ -249,8 +252,8 @@
    "contributor": [],
    "sdDatePublished": "2026-10-28T14:56:39.994524+00:00",
    "dateCreated": "2026-10-28T14:56:39.994524+00:00",
-   "dateModified": "2026-10-28T14:56:39.994524+00:00",
-   "contentUrl": "https://api.rohub.org/api/resources/6579608f-1eb9-4179-8203-0dc06d0f2881/download/"
+   "dateModified": "2026-10-28T14:56:41.480821+00:00",
+   "contentUrl": "https://w3id.org/sciencelive/np/RAD_buUDt_YXDo8Oc0FJHTqdmn2G9LsaXNXjOolerIg4Q"
   },
   {
    "@id": "https://w3id.org/ro-id/a2181b38-54e0-4393-8839-591145a10cc8/spatial/1",

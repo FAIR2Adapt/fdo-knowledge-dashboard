@@ -141,10 +141,10 @@
    ],
    "http://w3id.org/ro-id/rohub/model#community": [
     {
-     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     },
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",

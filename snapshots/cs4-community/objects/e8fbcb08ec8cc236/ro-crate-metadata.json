@@ -107,10 +107,9 @@
    "datePublished": "2026-11-02T14:25:00.854459+00:00",
    "dateCreated": "2026-11-02T14:25:00.854459+00:00",
    "dateModified": "2026-12-11T09:00:54.938576+00:00",
-   "contributor": [],
    "name": "Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal",
    "description": "Lisbon is a European Mediterranean city, greatly exposed to heatwaves (HW), according to recent trends and climate change prospects. Considering the Atlantic influence, air temperature observations from Lisbon’s mesoscale network are used to investigate the interactions between background weather and the urban thermal signal (UTS) in summer. Days are classified according to the prevailing regional wind direction, and hourly UTS is compared between HW and non-HW conditions. Northern-wind days predominate, revealing greater maximum air temperatures (up to 40 °C) and greater thermal amplitudes (approximately 10 °C), and account for 37 out of 49 HW days; southern-wind days have milder temperatures, and no HWs occur. Results show that the wind direction groups are significantly different. While southern-wind days have minor UTS variations, northern-wind days have a consistent UTS daily cycle: a diurnal urban cooling island (UCI) (often lower than –1.0 °C), a late afternoon peak urban heat island (UHI) (occasionally surpassing 4.0 °C), and a stable nocturnal UHI (1.5 °C median intensity). UHI/UCI intensities are not significantly different between HW and non-HW conditions, although the synoptic influence is noted. Results indicate that, in Lisbon, the UHI intensity does not increase during HW events, although it is significantly affected by wind. As such, local climate change adaptation strategies must be based on scenarios that account for the synergies between potential changes in regional air temperature and wind.",
-   "citeAs": "Gonzalez, Esteban. \"Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac.",
+   "citeAs": "Gonzalez, Esteban. \"Heatwaves and Summer Urban Heat Islands: A Daily Cycle Approach to Unveil the Urban Thermal Signal Changes in Lisbon, Portugal.\" ROHub. November 2, 2026. https://w3id.org/ro-id/94f71ad0-eef9-4568-bc36-9383e08b3cac.",
    "contentSize": 14654,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/94f71ad0-eef9-4568-bc36-9383e08b3cac/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/amilcar-soares-26jsy3oh9zczh"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:05.314395+00:00",
    "dateCreated": "2026-11-02T14:25:05.314395+00:00",
    "dateModified": "2026-11-02T14:25:10.382299+00:00",
@@ -285,7 +282,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:07.538958+00:00",
    "dateCreated": "2026-11-02T14:25:07.538958+00:00",
    "dateModified": "2026-11-02T14:25:07.954952+00:00",
@@ -309,7 +305,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:08.352387+00:00",
    "dateCreated": "2026-11-02T14:25:08.352387+00:00",
    "dateModified": "2026-11-02T14:25:08.742026+00:00",
@@ -333,7 +328,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T14:25:09.152384+00:00",
    "dateCreated": "2026-11-02T14:25:09.152384+00:00",
    "dateModified": "2026-11-02T14:25:09.540277+00:00",

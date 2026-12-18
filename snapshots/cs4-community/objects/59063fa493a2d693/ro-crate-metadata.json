@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T14:19:58.578427+00:00",
    "dateCreated": "2026-11-03T14:19:58.578427+00:00",
    "dateModified": "2026-12-11T08:47:56.966461+00:00",
-   "contributor": [],
    "name": "Weather and climate versus mortality in Lisbon (Portugal) since the 19th century",
    "description": "A renewed interest on the impacts of climate change has spurred several studies on climate/health relationships. This study aims to detect and explain any changes in the relationships between climate and mortality in Lisbon from 1835 until 2012. The evaluation of mortality seasonal rhythms over time is based on the 100-Index per decades, annual Winter-Summer ratio, as well as other descriptive statistics. A change in the seasonal rhythm of mortality over the last 177 years was found. In the mid-19th century mortality peaked in summer, whereas in the 1890s and the 1900s there was slight monthly variability. On the contrary, a winter maximum has occurred since the 1940s, although a secondary summer peak of mortality may emerge during the most severe heat-waves. Although long term positive temperature trends were confirmed, no systematic positive mortality trends were found in the last three decades. The results suggest that mortality rhythm changes during the 19th and 20th century are not directly related to climatic reasons alone (except in the case of extreme weather events), but rather to improvements in hygienic, sanitary and nutrition conditions and advances in medicine. However, given the possible increase of summer heat waves in the future, and individuals increasing vulnerability, particularly in urban areas, such secondary peaks of mortality will tend to happen more frequently, unless adaptation of populations to hotter conditions takes place and/or measures are taken to protect people from high temperatures.",
-   "citeAs": "Gonzalez, Esteban. \"Weather and climate versus mortality in Lisbon (Portugal) since the 19th century.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a.",
+   "citeAs": "Gonzalez, Esteban. \"Weather and climate versus mortality in Lisbon (Portugal) since the 19th century.\" ROHub. November 3, 2026. https://w3id.org/ro-id/8d740e1d-3785-40dd-a548-a7f5a49f784a.",
    "contentSize": 15281,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/8d740e1d-3785-40dd-a548-a7f5a49f784a/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/ana-cravosa-2683qhif6l5eu"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:03.466508+00:00",
    "dateCreated": "2026-11-03T14:20:03.466508+00:00",
    "dateModified": "2026-11-03T14:20:09.693074+00:00",
@@ -293,7 +290,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:05.836279+00:00",
    "dateCreated": "2026-11-03T14:20:05.836279+00:00",
    "dateModified": "2026-11-03T14:20:06.144905+00:00",
@@ -317,7 +313,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:06.709352+00:00",
    "dateCreated": "2026-11-03T14:20:06.709352+00:00",
    "dateModified": "2026-11-03T14:20:07.095967+00:00",
@@ -341,7 +336,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:20:07.504839+00:00",
    "dateCreated": "2026-11-03T14:20:07.504839+00:00",
    "dateModified": "2026-11-03T14:20:08.084212+00:00",

@@ -101,10 +101,9 @@
    "datePublished": "2026-06-17T19:20:46.069415+00:00",
    "dateCreated": "2026-06-17T19:20:46.069415+00:00",
    "dateModified": "2026-12-11T09:01:22.704292+00:00",
-   "contributor": [],
    "name": "Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort",
    "description": "The evolution of the construction sector over the years has been marked by the replacement of high thermal inertia mass constructions by increasingly lighter solutions that are subject to greater thermal fluctuations and, consequently, thermal discomfort. To minimize these effects, energy demanding space conditioning technologies are implemented, contributing significantly to the sector’s share of global energy consumption. Enhanced constructive solutions involving phase-change materials have been developed to respond to the constructive thermal inertia loss, influencing buildings’ thermal and energy performance. This work aims to model the evolution of the construction over the last decades to understand to what extent constructive characteristics influence the occupants’ thermal comfort. For this purpose, typical and enhanced solutions representing distinct constructive periods were simulated using the EnergyPlus® software through its graphical interface DesignBuilder® and the thermal comfort of the different solutions was evaluated using the adaptive model for thermal comfort EN16798-1. The main results reveal that more restraining regulatory requirements are indeed mitigating thermal discomfort situations. However, overheating phenomena can rise, creating worrying consequences in the short-medium term. Thus, countries with mild climates such as Portugal, must pay special attention to these effects, which may be aggravated by climate change.",
-   "citeAs": "Gonzalez, Esteban. \"Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086.",
+   "citeAs": "Gonzalez, Esteban. \"Modeling the Evolution of Construction Solutions in Residential Buildings’ Thermal Comfort.\" ROHub. June 17, 2026. https://w3id.org/ro-id/6405c83b-7866-4d9e-b5bf-80bd94d20086.",
    "contentSize": 12076,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/6405c83b-7866-4d9e-b5bf-80bd94d20086/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -207,7 +205,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-06-17T19:20:49.870441+00:00",
    "dateCreated": "2026-06-17T19:20:49.870441+00:00",
    "dateModified": "2026-06-17T19:20:53.668524+00:00",

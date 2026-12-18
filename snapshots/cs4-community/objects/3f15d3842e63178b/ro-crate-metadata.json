@@ -110,10 +110,9 @@
    "datePublished": "2026-10-28T14:52:39.573084+00:00",
    "dateCreated": "2026-10-28T14:52:39.573084+00:00",
    "dateModified": "2026-12-11T09:00:29.195449+00:00",
-   "contributor": [],
    "name": "Eco-solutions for urban environments regeneration: The economic value of green roofs",
    "description": "The installation of green roof systems is being used as a specific action towards a broader objective of increasing the sustainability of the built environment. Yet, their development is still limited by the absence of a full understanding of their economic value. There is an underlying assumption that these solutions can enhance the value of cities, however contrasting results of past studies do not allow to draw specific conclusions about their real economic contribution. This paper intends to improve the decision-making process by providing an adequate methodology to perform cost-benefit analyses of installing green roofs. The proposed economic evaluation balances costs and benefits at three levels of analysis: financial, economic and socio-environmental. The first level compares construction, maintenance and replacement costs of green roofs with private benefits as discount on fire insurance, energy consumption, improvement of photovoltaic performance and urban rooftop farming. The second level also includes the economic gains from increase of property value, aesthetics, recreation and sound insulation. The third level adds social benefits related to storm water management, noise reduction, air pollution removal, mitigation of the urban heat island effect, public health and ecological preservation. The all-inclusive methodology is successfully applied to Lisbon, Portugal. The study confirmed the economic feasibility of green roofs in the long term at a social level but not at a financial level. The estimated net present value of green roofs implementation in Lisbon is about 320 million euros. A sensitivity analysis is also performed to the costs/benefits included. The results show that aesthetics, recreational value and sound insulation have the highest influence on the economic value.",
-   "citeAs": "Gonzalez, Esteban. \"Eco-solutions for urban environments regeneration: The economic value of green roofs.\" ROHub. Oct 28 ,2026. https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb.",
+   "citeAs": "Gonzalez, Esteban. \"Eco-solutions for urban environments regeneration: The economic value of green roofs.\" ROHub. October 28, 2026. https://w3id.org/ro-id/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb.",
    "contentSize": 14074,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/46142e7c-7f94-42bb-9eb1-96ed04d4c8fb/crate/download/",
@@ -176,8 +175,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -205,7 +203,6 @@
      "@id": "https://id.crossref.org/contributor/carlos-oliveira-cruz-je2jnmpide1s"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-10-28T14:52:54.634364+00:00",
    "dateCreated": "2026-10-28T14:52:54.634364+00:00",
    "dateModified": "2026-10-28T14:53:11.566578+00:00",
@@ -259,7 +256,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:02.160940+00:00",
    "dateCreated": "2026-10-28T14:53:02.160940+00:00",
    "dateModified": "2026-10-28T14:53:03.731199+00:00",
@@ -283,7 +279,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:04.288087+00:00",
    "dateCreated": "2026-10-28T14:53:04.288087+00:00",
    "dateModified": "2026-10-28T14:53:05.966953+00:00",
@@ -307,7 +302,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:06.451994+00:00",
    "dateCreated": "2026-10-28T14:53:06.451994+00:00",
    "dateModified": "2026-10-28T14:53:08.104132+00:00",
@@ -331,7 +325,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-10-28T14:53:08.623546+00:00",
    "dateCreated": "2026-10-28T14:53:08.623546+00:00",
    "dateModified": "2026-10-28T14:53:09.680044+00:00",

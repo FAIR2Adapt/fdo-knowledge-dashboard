@@ -106,10 +106,9 @@
    "datePublished": "2025-10-13T11:12:49.327063+00:00",
    "dateCreated": "2025-10-13T11:12:49.327063+00:00",
    "dateModified": "2026-10-12T15:16:07.005123+00:00",
-   "contributor": [],
    "name": "Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal",
    "description": "Presentation at the CE3C Annual Meeting, Azores - Portugal\n\n*10-12 October 2025*\n\nThe first Portuguese National Strategy for Adaptation to Climate Change was adopted in 2010, aiming to adjust climate and other sectoral policies, and to increase the countries’ resilience to observed and projected climate change impacts. Since then, many resources (e.g. policy documents, scientific articles, data sets) relevant for national adaptation have been published, yet often remain unknown to, or inaccessible, for the multiple stakeholders that comprise the climate adaptation community (CCA) in Portugal. The application of FAIR (findability, accessibility, interoperability and reusability) principles to these resources has the potential to improve their discoverability, accessibility, and usability and ultimately promote a more effective climate adaptation planning in Portugal. \n\nThis study explores the state of the art of scientific research on climate change adaptation in Portugal since 2010, to assess strengths and limitations of knowledge, identifying key priority areas for future research and the “FAIRification” of these resources. As the frequency and intensity of extreme heat events in Portugal increases, this study focused on heat-related hazards, and associated impacts. A systematic search was performed across Scopus and ISI Web of Science to identify relevant peer-reviewed articles between January 2010 and May 2025. The resulting publications were analysed by geographical scope, adaptation sectorial focus, knowledge sector, climate hazard and CCA needs. Alignment of the current scientific outputs with FAIR principles was also analysed. \n\nA total of 217 articles were reviewed. Research was mostly performed at the city or national level (37% each) and the majority of adaptation actions were done under the agricultural or urban sectors (19% and 26%, respectively). Research was multidisciplinary, covering different knowledge sectors, from health impacts to biodiversity, buildings and construction, and often included several knowledge sectors in the same article. All articles presented accessible metadata but only one made its scripts and data available for further replication.  \n\nResults show that scientific research on heat-related climate change adaptation in Portugal is diverse and covers many knowledge areas, but the availability of its data needs improvement. Further work will include policy FAIR assessment of policy documents and datasets. This work was developed under the Horizon Europe project FAIR2ADAPT.",
-   "citeAs": "Gomes Marques, Ines, Francisca Simões, and Tiago Capela Lourenço. \"Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal.\" ROHub. Oct 13 ,2025. https://w3id.org/ro-id/416a0645-07b8-4c30-99be-a80481dab614.",
+   "citeAs": "Gomes Marques, Ines, Francisca Simões, and Tiago Capela Lourenço. \"Facing heat extremes: lessons learned from 15 years of climate change adaptation in Portugal.\" ROHub. October 13, 2025. https://w3id.org/ro-id/416a0645-07b8-4c30-99be-a80481dab614.",
    "contentSize": 1355908,
    "encodingFormat": [
     "application/zip",
@@ -482,8 +481,7 @@
     "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
-   "name": "Applied sciences",
-   "description": ""
+   "name": "Applied sciences"
   },
   {
    "@id": "http://eurovoc.europa.eu/4921",
@@ -491,8 +489,7 @@
     "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
-   "name": "Biology",
-   "description": ""
+   "name": "Biology"
   },
   {
    "@id": "http://eurovoc.europa.eu/6384",
@@ -500,8 +497,7 @@
     "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
-   "name": "Climatology",
-   "description": ""
+   "name": "Climatology"
   },
   {
    "@id": "http://eurovoc.europa.eu/c_a935cf3f",
@@ -509,8 +505,7 @@
     "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
-   "name": "Earth observation",
-   "description": ""
+   "name": "Earth observation"
   },
   {
    "@id": "http://eurovoc.europa.eu/7218",
@@ -518,8 +513,7 @@
     "http://schema.org/DefinedTerm",
     "http://schema.org/DefinedTerm"
    ],
-   "name": "Geographical information system",
-   "description": ""
+   "name": "Geographical information system"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -556,7 +550,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-10-13T11:48:29.771773+00:00",
    "dateCreated": "2025-10-13T11:48:29.771773+00:00",
    "dateModified": "2025-11-13T12:51:59.085534+00:00",
@@ -587,7 +580,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-10-13T11:18:02.624724+00:00",
    "dateCreated": "2025-10-13T11:18:02.624724+00:00",
    "dateModified": "2025-11-13T12:51:58.864576+00:00",

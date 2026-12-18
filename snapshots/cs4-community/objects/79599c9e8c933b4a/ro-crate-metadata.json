@@ -104,10 +104,9 @@
    "datePublished": "2026-11-02T15:06:22.841879+00:00",
    "dateCreated": "2026-11-02T15:06:22.841879+00:00",
    "dateModified": "2026-12-11T09:00:48.056248+00:00",
-   "contributor": [],
    "name": "Green roofs energy performance in Mediterranean climate",
    "description": "This paper quantifies green roofs energy savings which is a challenging topic, namely in Mediterranean climate with distinct heating and cooling seasons. The thermal behavior of a green roof case study in Lisbon, Portugal, was assessed through an experimental campaign during heating and cooling periods of the year of 2013. These experimental results were then used to calibrate a building energy simulation in EnergyPlus. After validation, the numerical model was used to compare the energy performance of intensive, semi-intensive and extensive green roofs. The three green roof types lead to similar heating energy needs but extensive green roof solution shows higher cooling energy needs than semi-intensive and intensive ones, of 2.8 and 5.9 times more, respectively. Furthermore, the performance of each type of green roof and different insulation properties was compared to traditional roof solutions. With no thermal insulation, extensive green roofs require 20% less energy use than black roofs and show a similar annual behavior than white roofs. Semi-intensive and intensive green roofs energy use is 60–70% and 45–60% lower than black and white roofs, respectively. Well insulated roofs do not take full advantage of evapotranspiration cooling effects, which is particularly noticeable when comparing with high reflective white roofs.",
-   "citeAs": "Gonzalez, Esteban. \"Green roofs energy performance in Mediterranean climate.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b.",
+   "citeAs": "Gonzalez, Esteban. \"Green roofs energy performance in Mediterranean climate.\" ROHub. November 2, 2026. https://w3id.org/ro-id/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b.",
    "contentSize": 12437,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/e79c2dc8-6d68-4545-95ec-e3a0b90ebc8b/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -199,7 +197,6 @@
      "@id": "https://id.crossref.org/contributor/cristina-m-silva-3atarmed2thay"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T15:06:27.308263+00:00",
    "dateCreated": "2026-11-02T15:06:27.308263+00:00",
    "dateModified": "2026-11-02T15:06:31.703174+00:00",
@@ -253,7 +250,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T15:06:29.580835+00:00",
    "dateCreated": "2026-11-02T15:06:29.580835+00:00",
    "dateModified": "2026-11-02T15:06:29.947068+00:00",
@@ -277,7 +273,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T15:06:30.355309+00:00",
    "dateCreated": "2026-11-02T15:06:30.355309+00:00",
    "dateModified": "2026-11-02T15:06:30.769364+00:00",

@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T12:53:45.829428+00:00",
    "dateCreated": "2026-11-03T12:53:45.829428+00:00",
    "dateModified": "2026-12-11T02:50:11.837462+00:00",
-   "contributor": [],
    "name": "The cooling effect of green spaces as a contribution to the mitigation of urban heat: A case study in Lisbon",
    "description": "Green areas in the urban environment can contribute to the mitigation of the Urban Heat Island. In a context of climate change, with the expected increase in temperature, dryness and intensity of heat waves, green areas assume even higher importance as they can create a cooling effect that extends to the surrounding areas. This study analyses the thermal performance of a small green space (0.24 ha) and its influence in the surrounding atmospheric environment of a densely urbanised area in Lisbon. Measurements of weather parameters (temperature, relative humidity, wind speed, solar and infrared radiation) were carried out along a selected path, starting from inside the green area to surrounding streets with different orientations and solar exposure. It was found that the garden was cooler than the surrounding areas, either in the sun or in the shade. These differences were higher in hotter days and particularly related to the mean radiant temperature (Tmrt). The highest difference found was of 6.9 °C in relation to air temperature and 39.2 °C in relation to Tmrt; in both cases this difference occurred between the shaded site inside the garden and the sunny site in an E–W oriented street in the southern part of the studied area. Besides the local weather conditions, particularly the low wind speed, the sun exposure and the urban geometry are the potential factors that explain these differences. The cooling effect of green areas on the surrounding environment can be enhanced by additional measures related to the urban features of each city.",
-   "citeAs": "Gonzalez, Esteban. \"The cooling effect of green spaces as a contribution to the mitigation of urban heat: A case study in Lisbon.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95.",
+   "citeAs": "Gonzalez, Esteban. \"The cooling effect of green spaces as a contribution to the mitigation of urban heat: A case study in Lisbon.\" ROHub. November 3, 2026. https://w3id.org/ro-id/013bcf0c-4e5c-4938-9715-4aeeb72d3f95.",
    "contentSize": 14212,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/013bcf0c-4e5c-4938-9715-4aeeb72d3f95/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/henrique-andrade-24w0vg9qnqe4g"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:53:51.087058+00:00",
    "dateCreated": "2026-11-03T12:53:51.087058+00:00",
    "dateModified": "2026-11-03T12:53:57.070092+00:00",
@@ -256,7 +253,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:53:54.050903+00:00",
    "dateCreated": "2026-11-03T12:53:54.050903+00:00",
    "dateModified": "2026-11-03T12:53:54.437901+00:00",
@@ -280,7 +276,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:53:54.995769+00:00",
    "dateCreated": "2026-11-03T12:53:54.995769+00:00",
    "dateModified": "2026-11-03T12:53:55.362634+00:00",
@@ -304,7 +299,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:53:55.820712+00:00",
    "dateCreated": "2026-11-03T12:53:55.820712+00:00",
    "dateModified": "2026-11-03T12:53:56.214024+00:00",

@@ -125,7 +125,7 @@
    ],
    "name": "Designing a FAIR National Adaptation Hub",
    "description": "# Developing and testing a FAIR-by-design national adaptation hub\n\n## Vision & Ambitions\nIn this case study, we:\n\n1) Develop data and knowledge management FAIR and open data resources to serve as basis for the design of national adaptation hubs; \n\n2) Test, in practice, the FAIR2Adapt approach to the design of Portugal’s first National Adaptation Hub.\n\n## Description\n\n### Design of national adaptation platforms (Portugal)\n\nCountries and regions are under growing pressure to build additional resilience in response to observed and projected climate change. Additionally, Member States and regional governments are expected to adjust their climate policies in response to the EU’s call for a smarter, faster and more systemic adaptation, as set forward in the 2021 EU Strategy on Adaptation to Climate Change. A profusion of national and regional adaptation portals, platforms and other initiatives aiming to support policymakers and practitioners in their adaptation planning has led to confusion amongst users about good practice and what is relevant, salient and credible information.\n\nFind, extract, curate and make available climate and non-climate knowledge and information (e.g., climate projections, socio-economic, environmental and demographic data, case studies, adaptation measures, cost-benefit analysis, among others) from relevant CCA-related portals, platforms and publications, necessary to support the adaptation decision-making planning cycle.\n\n## FAIR2Adapt Contribution\nCreate FDOs from selected sources of relevance to adaptation in the Portuguese context, using the FAIRification Framework and other FAIR supporting resources to leverage RoHub services, allowing the establishment of connections between Data and Executable FDOs with Knowledge-related FDOs, that are useful to stakeholders when developing CCA strategies tailored to their local needs.\n\n## Lead Partner\nFC.ID\n\n## External Stakeholders involved in CCA\nNational, regional and local governmental agencies (Environmental Agency, Regional and Inter-municipal Administrations , Municipalities), knowledge producers (research centres, state laboratories, insurers) and knowledge brokers (academia, consultancies, climate service providers) in Portugal.",
-   "citeAs": "Gomes Marques, Ines, Francisca Simões, Tiago Capela Lourenço, Bishwajit Roy, and Anne Fouilloux. \"Designing a FAIR National Adaptation Hub.\" ROHub. Mar 08 ,2025. https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941.",
+   "citeAs": "Gomes Marques, Ines, Francisca Simões, Tiago Capela Lourenço, Bishwajit Roy, and Anne Fouilloux. \"Designing a FAIR National Adaptation Hub.\" ROHub. March 8, 2025. https://w3id.org/ro-id/2cace03a-fa6d-450a-9192-dd17fe85a941.",
    "contentSize": 393315,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/2cace03a-fa6d-450a-9192-dd17fe85a941/crate/download/",
@@ -150,10 +150,10 @@
    ],
    "funding": [
     {
-     "@id": "http://w3id.org/ro-id/rohub/model#funding/e0739244-137e-4b2d-b03d-ca35eb27ce92"
+     "@id": "#grant-funding%2Fe0739244-137e-4b2d-b03d-ca35eb27ce92"
     },
     {
-     "@id": "http://w3id.org/ro-id/rohub/model#funding/d32bfd81-8d86-4185-b410-3521fbf349b6"
+     "@id": "#grant-funding%2Fd32bfd81-8d86-4185-b410-3521fbf349b6"
     }
    ],
    "about": [
@@ -223,10 +223,10 @@
    ],
    "http://w3id.org/ro-id/rohub/model#community": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
     },
     {
-     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
@@ -399,156 +399,129 @@
    "name": "POLYGON ((-10.054689645767214 36.4707705559928, -10.054689645767214 42.33255948671685, -6.468750536441804 42.33255948671685, -6.468750536441804 36.4707705559928, -10.054689645767214 36.4707705559928))"
   },
   {
-   "@id": "http://w3id.org/ro-id/rohub/model#funding/e0739244-137e-4b2d-b03d-ca35eb27ce92",
+   "@id": "#grant-funding%2Fe0739244-137e-4b2d-b03d-ca35eb27ce92",
    "http://schema.org/funder": {
-    "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
-   },
-   "http://w3id.org/ro-id/rohub/model#Funder": {
-    "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99"
+    "@id": "https://ror.org/00k4n6c32"
    },
    "@type": "http://schema.org/Grant",
+   "identifier": "funding/e0739244-137e-4b2d-b03d-ca35eb27ce92",
    "title": "FAIR to Adapt to Climate Change",
-   "identifier": "00k4n6c32::101188256",
    "name": "FAIR to Adapt to Climate Change"
   },
   {
-   "@id": "http://w3id.org/ro-id/rohub/model#funding/d32bfd81-8d86-4185-b410-3521fbf349b6",
+   "@id": "#grant-funding%2Fd32bfd81-8d86-4185-b410-3521fbf349b6",
    "http://schema.org/funder": {
-    "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
+    "@id": "https://ror.org/00k4n6c32"
    },
-   "identifier": "00k4n6c32::101188256",
+   "identifier": "funding/d32bfd81-8d86-4185-b410-3521fbf349b6",
    "@type": "http://schema.org/Grant",
    "name": "FAIR to Adapt to Climate Change",
-   "title": "FAIR to Adapt to Climate Change",
-   "http://w3id.org/ro-id/rohub/model#Funder": {
-    "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03"
-   }
+   "title": "FAIR to Adapt to Climate Change"
   },
   {
    "@id": "http://eurovoc.europa.eu/685",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Agronomy",
-   "description": ""
+   "name": "Agronomy"
   },
   {
    "@id": "http://eurovoc.europa.eu/3949",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Applied sciences",
-   "description": ""
+   "name": "Applied sciences"
   },
   {
    "@id": "http://eurovoc.europa.eu/4921",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Biology",
-   "description": ""
+   "name": "Biology"
   },
   {
    "@id": "http://eurovoc.europa.eu/6384",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Climatology",
-   "description": ""
+   "name": "Climatology"
   },
   {
    "@id": "http://eurovoc.europa.eu/c_a935cf3f",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Earth observation",
-   "description": ""
+   "name": "Earth observation"
   },
   {
    "@id": "http://eurovoc.europa.eu/632",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Ecology",
-   "description": ""
+   "name": "Ecology"
   },
   {
    "@id": "http://eurovoc.europa.eu/1149",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Economic geography",
-   "description": ""
+   "name": "Economic geography"
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "http://eurovoc.europa.eu/7218",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Geographical information system",
-   "description": ""
+   "name": "Geographical information system"
   },
   {
    "@id": "http://eurovoc.europa.eu/1148",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Geography",
-   "description": ""
+   "name": "Geography"
   },
   {
    "@id": "http://eurovoc.europa.eu/6390",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Geomorphology",
-   "description": ""
+   "name": "Geomorphology"
   },
   {
    "@id": "http://eurovoc.europa.eu/1152",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Geophysics",
-   "description": ""
+   "name": "Geophysics"
   },
   {
    "@id": "http://eurovoc.europa.eu/6715",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Hazard science",
-   "description": ""
+   "name": "Hazard science"
   },
   {
    "@id": "http://eurovoc.europa.eu/6388",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Human geography",
-   "description": ""
+   "name": "Human geography"
   },
   {
    "@id": "http://eurovoc.europa.eu/1276",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Hydrogeology",
-   "description": ""
+   "name": "Hydrogeology"
   },
   {
    "@id": "http://eurovoc.europa.eu/1278",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Hydrology",
-   "description": ""
+   "name": "Hydrology"
   },
   {
    "@id": "http://eurovoc.europa.eu/1892",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Meteorology",
-   "description": ""
+   "name": "Meteorology"
   },
   {
    "@id": "http://eurovoc.europa.eu/2114",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Oceanography",
-   "description": ""
+   "name": "Oceanography"
   },
   {
    "@id": "http://eurovoc.europa.eu/1150",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Political geography",
-   "description": ""
+   "name": "Political geography"
   },
   {
    "@id": "http://eurovoc.europa.eu/6389",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Regional geography",
-   "description": ""
+   "name": "Regional geography"
   },
   {
    "@id": "http://eurovoc.europa.eu/3956",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Social sciences",
-   "description": ""
+   "name": "Social sciences"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -584,7 +557,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-26T14:25:46.333169+00:00",
    "dateCreated": "2025-06-26T14:25:46.333169+00:00",
    "dateModified": "2025-06-26T14:26:50.698192+00:00",
@@ -610,7 +582,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-26T14:31:06.911903+00:00",
    "dateCreated": "2025-06-26T14:31:06.911903+00:00",
    "dateModified": "2025-06-26T14:31:11.741757+00:00",
@@ -636,7 +607,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-26T14:33:33.105255+00:00",
    "dateCreated": "2025-06-26T14:33:33.105255+00:00",
    "dateModified": "2025-06-26T14:33:34.172810+00:00",
@@ -662,7 +632,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-27T10:48:52.890175+00:00",
    "dateCreated": "2025-06-27T10:48:52.890175+00:00",
    "dateModified": "2025-10-14T08:32:56.649167+00:00",
@@ -690,7 +659,6 @@
      "@id": "https://orcid.org/0000-0002-1784-2920"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-30T20:03:25.309293+00:00",
    "dateCreated": "2025-06-30T20:03:25.309293+00:00",
    "dateModified": "2025-10-14T08:32:56.912657+00:00",
@@ -781,16 +749,10 @@
    "name": "Tiago Capela Lourenço"
   },
   {
-   "@id": "http://schema.org/funder/036c4e2a-719b-4456-aa6f-6376c201fd03",
+   "@id": "https://ror.org/00k4n6c32",
    "@type": "http://schema.org/Organization",
    "name": "European Commission",
-   "bibo:doi": "00k4n6c32"
-  },
-  {
-   "@id": "http://w3id.org/ro-id/rohub/model#funder/2f507d9c-e620-49b0-b537-6d0a3f552a99",
-   "@type": "http://schema.org/Organization",
-   "bibo:doi": "00k4n6c32",
-   "name": "European Commission"
+   "identifier": "https://ror.org/00k4n6c32"
   },
   {
    "@id": "https://w3id.org/ro-id/enrichment/f8b0ef85-1297-4843-b9fb-a59c74f4b748",

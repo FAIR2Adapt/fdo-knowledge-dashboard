@@ -104,10 +104,9 @@
    "datePublished": "2026-11-03T12:59:20.917943+00:00",
    "dateCreated": "2026-11-03T12:59:20.917943+00:00",
    "dateModified": "2026-12-11T08:46:45.909943+00:00",
-   "contributor": [],
    "name": "The contribution of assets to adaptation to extreme temperatures among older adults",
    "description": "Background: Climate change and extreme temperatures pose increasing challenges to individuals and their health with older adults being one of the most vulnerable groups. The aim of this paper is to better understand the roles that tangible assets (e.g., physical or financial) and intangible assets (e.g., human or social) play in the way older adults adapt to extreme temperatures, the types of adaptive responses they implement, limits and constraints, as well opportunities for better adaptation. Rather than focusing exclusively on extremes of heat, or considering each type of asset in isolation, the important and novel contribution of this paper is to take an integrated and multi-seasonal qualitative and quantitative approach, that conjointly investigates all categories of assets in relation to the adaptations that independently-living older adults make to both extreme heat and extreme cold. Methods and findings: The paper examines the contribution of assets to adaptation to extreme temperatures among older adults living independently in their homes. An innovative mixed methods study with an inter-seasonal approach was implemented in Lisbon, Portugal with interviews and surveys during summer for extreme heat and winter for extreme cold. The ability of participants to adapt to extreme temperatures was found to be dependent on asset context and diversity, and the dynamics through which extreme temperatures enhanced or reduced the stock of assets available. As a result, participants engaged in activities of assets replacement, exchange or substitutions. Despite this, many participants recognised many constraints and limits to their ability to adapt and protect their health and well-being ranging from reduced income, high energy costs and lack of social networks. Opportunities for improving older adults’ adaptation were found to exist and strategies, action and investment have been identified by older adults which included life-long education, incentives to improve insulation and local activities. Conclusions: The paper suggests that the implementation of the proposed asset-based approach linking assets and adaptation to extreme temperatures, illustrates the key pathway that individuals, their families and carers, governments, policymakers, researchers and practitioners can follow to ensure effective adaptation and promote health and well-being. Supporting older adults’ adaptation to extreme temperatures is possible and can be complemented with efforts to reduce older adults’ vulnerability and building resilience to extreme temperatures. These findings pose concrete implications for policy and practice, including for example the need for implementation of measures and actions to reduce poverty, reduce energy costs, improve the quality of the housing stock and improve older adults’ social networks",
-   "citeAs": "Gonzalez, Esteban. \"The contribution of assets to adaptation to extreme temperatures among older adults.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e.",
+   "citeAs": "Gonzalez, Esteban. \"The contribution of assets to adaptation to extreme temperatures among older adults.\" ROHub. November 3, 2026. https://w3id.org/ro-id/80c55b6d-8950-47ac-b384-426f94123f2e.",
    "contentSize": 14321,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/80c55b6d-8950-47ac-b384-426f94123f2e/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -199,7 +197,6 @@
      "@id": "https://id.crossref.org/contributor/ana-raquel-nunes-yow2pjs2nzzc"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:59:28.537713+00:00",
    "dateCreated": "2026-11-03T12:59:28.537713+00:00",
    "dateModified": "2026-11-03T12:59:34.309164+00:00",
@@ -249,7 +246,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:59:31.340526+00:00",
    "dateCreated": "2026-11-03T12:59:31.340526+00:00",
    "dateModified": "2026-11-03T12:59:31.780847+00:00",
@@ -273,7 +269,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:59:32.219556+00:00",
    "dateCreated": "2026-11-03T12:59:32.219556+00:00",
    "dateModified": "2026-11-03T12:59:32.841534+00:00",

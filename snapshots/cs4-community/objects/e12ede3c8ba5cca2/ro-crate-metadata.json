@@ -101,10 +101,9 @@
    "datePublished": "2026-11-03T12:10:04.602991+00:00",
    "dateCreated": "2026-11-03T12:10:04.602991+00:00",
    "dateModified": "2026-12-11T09:01:34.477529+00:00",
-   "contributor": [],
    "name": "Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect",
    "description": "Urban land covers affect the thermal characteristics of the city, such as the urban heat island (UHI) effect, potentially increasing energy demand to maintain comfortable indoor and outdoor temperatures. As the land patterns change, the capacity of the landscape to regulate the UHI can change. The aim of this paper is to explore how simulating land cover changes (LCC) may affect UHI using an ecosystem service matrix approach. A LCC model, illustrated in the case study of Lisbon, Portugal, was implemented to estimate the UHI effects over time starting from the modelling of land cover changes associated with the supply of local climate regulation service. Our results show that the capacity of urban landscape to mitigate the UHI effect has decreased since 1990, and will continue to decrease slightly until 2022 although more smoothly than between 1990 and 2000. This is because no substantial land cover changes have occurred after 2000 that required the transition between highest to lowest ecosystem service supplier landscapes. The proposed modelling approach may be refined and used to aiding the decision making process for urban planners in the placement of built structures and green spaces that have the capacity to regulate local climate.",
-   "citeAs": "Gonzalez, Esteban. \"Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25.",
+   "citeAs": "Gonzalez, Esteban. \"Modelling the relationships between urban land cover change and local climate regulation to estimate urban heat island effect.\" ROHub. November 3, 2026. https://w3id.org/ro-id/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25.",
    "contentSize": 12829,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/5aa00dc4-a7db-4fb7-abe2-5bc11b820d25/crate/download/",
@@ -167,8 +166,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -196,7 +194,6 @@
      "@id": "https://id.crossref.org/contributor/benedetto-rugani-2xxvqc98m4ec5"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:10:09.104674+00:00",
    "dateCreated": "2026-11-03T12:10:09.104674+00:00",
    "dateModified": "2026-11-03T12:10:12.444971+00:00",
@@ -250,7 +247,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:10:11.167321+00:00",
    "dateCreated": "2026-11-03T12:10:11.167321+00:00",
    "dateModified": "2026-11-03T12:10:11.541646+00:00",

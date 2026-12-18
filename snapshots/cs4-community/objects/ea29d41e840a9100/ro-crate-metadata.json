@@ -110,10 +110,9 @@
    "datePublished": "2026-11-02T16:18:46.028977+00:00",
    "dateCreated": "2026-11-02T16:18:46.028977+00:00",
    "dateModified": "2026-12-10T22:39:46.653439+00:00",
-   "contributor": [],
    "name": "Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal",
    "description": "In this paper, the hydrological performance of eight pilot green roofs (GR) installed in Lisbon, Portugal, under a Mediterranean climate is analyzed. The pilot units were installed at Instituto Superior Técnico campus of Lisbon University. The pilots present different plant species and different substrate types, with some of the units incorporating recycled construction and demolition waste (RCW). The green roofs pilots’ hydrologic performance was evaluated through the simulation of artificial precipitation events between March 2021 and July 2021. Considering the results obtained, it can be concluded that the inclusion of RCW in the substrate composition did not hinder the development of vegetation or the hydrological performance of GR. The results showed a rainfall water retention per event ranging from 37% to 100%, with an average rainfall retention of about 81%. The runoff delay ranged from 2 to 18 min, and the peak attenuation ranged from 30 to 100%. The results indicated that previous substrate moisture strongly influences the hydrological performance of GR. As the inclusion of RCW in the substrate composition promotes a more effective drainage of the substrate during dry conditions, it is considered that RCW may have positive impacts on GR’s hydrological performance.",
-   "citeAs": "Gonzalez, Esteban. \"Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7.",
+   "citeAs": "Gonzalez, Esteban. \"Hydrological Analysis of Green Roofs Performance under a Mediterranean Climate: A Case Study in Lisbon, Portugal.\" ROHub. November 2, 2026. https://w3id.org/ro-id/0d8c3d45-ab5c-4df3-93a4-e992807f6de7.",
    "contentSize": 14042,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/0d8c3d45-ab5c-4df3-93a4-e992807f6de7/crate/download/",
@@ -176,8 +175,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -205,7 +203,6 @@
      "@id": "https://id.crossref.org/contributor/cristina-matos-silva-1ggaqo109i3q2"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:50.524828+00:00",
    "dateCreated": "2026-11-02T16:18:50.524828+00:00",
    "dateModified": "2026-11-02T16:18:56.461901+00:00",
@@ -275,7 +272,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:52.883009+00:00",
    "dateCreated": "2026-11-02T16:18:52.883009+00:00",
    "dateModified": "2026-11-02T16:18:53.186176+00:00",
@@ -299,7 +295,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:53.549732+00:00",
    "dateCreated": "2026-11-02T16:18:53.549732+00:00",
    "dateModified": "2026-11-02T16:18:53.951783+00:00",
@@ -323,7 +318,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:54.345368+00:00",
    "dateCreated": "2026-11-02T16:18:54.345368+00:00",
    "dateModified": "2026-11-02T16:18:54.740553+00:00",
@@ -347,7 +341,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:18:55.137833+00:00",
    "dateCreated": "2026-11-02T16:18:55.137833+00:00",
    "dateModified": "2026-11-02T16:18:55.526917+00:00",

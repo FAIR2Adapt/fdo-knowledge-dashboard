@@ -101,10 +101,9 @@
    "datePublished": "2026-06-17T19:36:38.999726+00:00",
    "dateCreated": "2026-06-17T19:36:38.999726+00:00",
    "dateModified": "2026-12-11T00:57:42.016953+00:00",
-   "contributor": [],
    "name": "Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change",
    "description": "Climate change is affecting cities worldwide. Accordingly, cities are required to find sustainable solutions to tackle climate change’s effects, designing bottom-up policies to enhance their success. The involvement of stakeholders plays a central role in the definition of appropriate policies to tackle the challenges posed to cities by climate change. Nature-based solutions (NBS) are increasingly proposed to adapt to and mitigate the adverse effects of climate change. This study aims to assess the coherence of the policies emerging from stakeholders’ perceptions of urban climate challenges and their preferred NBS to tackle them. Indeed, it considers whether departing from different urban climate challenges, stakeholders’ choices present a coherent articulation between priority interventions, proposed solutions and expected benefits. Using a survey applied to two Portuguese cities and the chi-squared automatic interaction detector (CHAID) algorithm, we analyse the answers provided by stakeholders. The stakeholders’ perceptions and preferences were not significantly influenced by their hierarchical position in their institutions, their city’s location and socioeconomic setting. Heatwaves and temperature rise together with drought and water scarcity are identified as future urban challenges in Portugal. Priority interventions, as well as preferred NBS and their expected benefits, are addressed. The results show that stakeholders may make decisions that form a coherent policy, in which acknowledgment of climate change’s effects interconnects with related priority interventions, suitable NBS and their benefits.",
-   "citeAs": "Gonzalez, Esteban. \"Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd.",
+   "citeAs": "Gonzalez, Esteban. \"Understanding attitudes towards the adoption of nature-based solutions and policy priorities shaped by stakeholders’ awareness of climate change.\" ROHub. June 17, 2026. https://w3id.org/ro-id/daae7d63-de33-42b5-a02f-938f768324bd.",
    "contentSize": 13277,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/daae7d63-de33-42b5-a02f-938f768324bd/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -207,7 +205,6 @@
      "@id": "https://id.crossref.org/contributor/ana-paula-barreira-2jpqp5tbuefbe"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-06-17T19:36:41.715660+00:00",
    "dateCreated": "2026-06-17T19:36:41.715660+00:00",
    "dateModified": "2026-06-17T19:36:45.479052+00:00",

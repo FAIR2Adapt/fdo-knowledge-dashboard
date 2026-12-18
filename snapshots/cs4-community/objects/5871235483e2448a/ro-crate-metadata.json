@@ -125,7 +125,7 @@
    ],
    "name": "FAIR data and Open Science in support of climate change adaptation",
    "description": "**Session at the European Climate Change Adaptation Conference, Rimini - Italy**\n\n*16-18 July 2025*\n\nThis session was part of the HEurope FAIR2Adapt and CLIMATE-ADAPT4EOSC projects that intend to improve the efficiency of the data-to-knowledge supply chain in the field of climate change adaptation (CCA). In line with ECCA’s theme ‘Managing cities to be fit for the future’, the main goal of this session is to demonstrate how an ecosystem of FAIR (Findable, Accessible, Interoperable, and Reusable) technologies and services can support CCA stakeholders (e.g., researchers and practitioners) in their decision-making processes. The panel presentations will feature concrete examples of how FAIR tools and approaches can help CCA researchers and practitioners overcome barriers to accessing, using, and reproducing data and generating interoperable services. In addition, this session aims to gather information on the breadth of knowledge CCA stakeholders work with and how this knowledge is produced, providing key insights for FAIR experts who need a clear understanding of user requirements to design effective FAIR tooling.",
-   "citeAs": "Gomes Marques, Ines, Tiago Capela Lourenço, Francisca Simões, and Bishwajit Roy. \"FAIR data and Open Science in support of climate change adaptation.\" ROHub. Jun 26 ,2025. https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a.",
+   "citeAs": "Gomes Marques, Ines, Tiago Capela Lourenço, Francisca Simões, and Bishwajit Roy. \"FAIR data and Open Science in support of climate change adaptation.\" ROHub. June 26, 2025. https://w3id.org/ro-id/2f432569-3648-4885-bb84-bc9507c5187a.",
    "contentSize": 6889463,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/2f432569-3648-4885-bb84-bc9507c5187a/crate/download/",
@@ -150,10 +150,10 @@
    ],
    "http://w3id.org/ro-id/rohub/model#community": [
     {
-     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
+     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
     },
     {
-     "@id": "https://w3id.org/ro-id/communities/3305e51c-33ff-4259-9a33-35e2bf4a385e"
+     "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec"
     }
    ],
    "http://w3id.org/ro-id/rohub/model#creation_mode": "MANUAL",
@@ -220,14 +220,12 @@
   {
    "@id": "http://eurovoc.europa.eu/3949",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Applied sciences",
-   "description": ""
+   "name": "Applied sciences"
   },
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -263,7 +261,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-27T07:17:05.338354+00:00",
    "dateCreated": "2025-06-27T07:17:05.338354+00:00",
    "dateModified": "2025-06-27T07:17:06.067196+00:00",
@@ -289,7 +286,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-27T10:52:58.253656+00:00",
    "dateCreated": "2025-06-27T10:52:58.253656+00:00",
    "dateModified": "2025-06-27T10:52:59.109741+00:00",
@@ -315,7 +311,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-06-27T10:56:43.364977+00:00",
    "dateCreated": "2025-06-27T10:56:43.364977+00:00",
    "dateModified": "2025-10-14T08:33:18.817709+00:00",
@@ -343,7 +338,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-07-03T12:04:42.527283+00:00",
    "dateCreated": "2025-07-03T12:04:42.527283+00:00",
    "dateModified": "2025-10-14T08:33:19.291465+00:00",
@@ -374,7 +368,6 @@
      "@id": "https://orcid.org/0000-0002-2104-3187"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2025-10-31T11:37:39.814835+00:00",
    "dateCreated": "2025-10-31T11:37:39.814835+00:00",
    "dateModified": "2025-10-31T11:37:41.656394+00:00",
@@ -400,7 +393,6 @@
      "@id": "mailto:rpalma@man.poznan.pl"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-11T11:41:38.591633+00:00",
    "dateCreated": "2026-11-11T11:41:38.591633+00:00",
    "dateModified": "2026-11-11T11:41:42.069320+00:00",

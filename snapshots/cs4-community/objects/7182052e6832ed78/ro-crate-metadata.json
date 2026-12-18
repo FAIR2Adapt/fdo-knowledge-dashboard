@@ -101,10 +101,9 @@
    "datePublished": "2026-11-03T12:18:08.391298+00:00",
    "dateCreated": "2026-11-03T12:18:08.391298+00:00",
    "dateModified": "2026-12-11T02:41:47.615652+00:00",
-   "contributor": [],
    "name": "Modification of Heat-Related Mortality in an Elderly Urban Population by Vegetation (Urban Green) and Proximity to Water (Urban Blue): Evidence from Lisbon, Portugal",
    "description": "Abstract\n                  \n                    Background:\n                    Urban populations are highly vulnerable to the adverse effects of heat, with heat-related mortality showing intra-urban variations that are likely due to differences in urban characteristics and socioeconomic status.\n                  \n                  \n                    Objectives:\n                    We investigated the influence of urban green and urban blue, that is, urban vegetation and water bodies, on heat-related excess mortality in the elderly &amp;gt; 65 years old in Lisbon, Portugal, between 1998 and 2008.\n                  \n                  \n                    Methods:\n                    We used remotely sensed data and geographic information to determine the amount of urban vegetation and the distance to bodies of water (the Atlantic Ocean and the Tagus Estuary). Poisson generalized additive models were fitted, allowing for the interaction between equivalent temperature [universal thermal climate index (UTCI)] and quartiles of urban greenness [classified using the Normalized Difference Vegetation Index (NDVI)] and proximity to water (≤ 4 km vs. &amp;gt; 4 km), while adjusting for potential confounders.\n                  \n                  \n                    Results:\n                    The association between mortality and a 1°C increase in UTCI above the 99th percentile (24.8°C) was stronger for areas in the lowest NDVI quartile (14.7% higher; 95% CI: 1.9, 17.5%) than for areas in the highest quartile (3.0%; 95% CI: 2.0, 4.0%). In areas &amp;gt; 4 km from water, a 1°C increase in UTCI above the 99th percentile was associated with a 7.1% increase in mortality (95% CI: 6.2, 8.1%), whereas in areas ≤ 4 km from water, the estimated increase in mortality was only 2.1% (95% CI: 1.2, 3.0%).\n                  \n                  \n                    Conclusions:\n                    Urban green and blue appeared to have a mitigating effect on heat-related mortality in the elderly population in Lisbon. Increasing the amount of vegetation may be a good strategy to counteract the adverse effects of heat in urban areas. Our findings also suggest potential benefits of urban blue that may be present several kilometers from a body of water.\n                  \n                  \n                    Citation:\n                    Burkart K, Meier F, Schneider A, Breitner S, Canário P, Alcoforado MJ, Scherer D, Endlicher W. 2016. Modification of heat-related mortality in an elderly urban population by vegetation (urban green) and proximity to water (urban blue): evidence from Lisbon, Portugal. Environ Health Perspect 124:927–934; http://dx.doi.org/10.1289/ehp.1409529",
-   "citeAs": "Gonzalez, Esteban. \"Modification of Heat-Related Mortality in an Elderly Urban Population by Vegetation (Urban Green) and Proximity to Water (Urban Blue): Evidence from Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f.",
+   "citeAs": "Gonzalez, Esteban. \"Modification of Heat-Related Mortality in an Elderly Urban Population by Vegetation (Urban Green) and Proximity to Water (Urban Blue): Evidence from Lisbon, Portugal.\" ROHub. November 3, 2026. https://w3id.org/ro-id/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f.",
    "contentSize": 15086,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/a8a95c76-9a0c-472b-83a0-dd45cd5bbc6f/crate/download/",
@@ -167,8 +166,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -196,7 +194,6 @@
      "@id": "https://id.crossref.org/contributor/alexandra-schneider-3gaj052vyh1o0"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:18:12.278374+00:00",
    "dateCreated": "2026-11-03T12:18:12.278374+00:00",
    "dateModified": "2026-11-03T12:18:17.620994+00:00",
@@ -294,7 +291,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:18:15.570404+00:00",
    "dateCreated": "2026-11-03T12:18:15.570404+00:00",
    "dateModified": "2026-11-03T12:18:15.941673+00:00",

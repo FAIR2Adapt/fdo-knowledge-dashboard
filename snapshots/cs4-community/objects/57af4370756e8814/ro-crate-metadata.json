@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T10:18:50.986484+00:00",
    "dateCreated": "2026-11-03T10:18:50.986484+00:00",
    "dateModified": "2026-12-11T09:01:12.472890+00:00",
-   "contributor": [],
    "name": "Interactive short-term effects of equivalent temperature and air pollution on human mortality in Berlin and Lisbon",
    "description": "There is substantial evidence that both temperature and air pollution are predictors of mortality. Thus far, few studies have focused on the potential interactive effects between the thermal environment and different measures of air pollution. Such interactions, however, are biologically plausible, as (extreme) temperature or increased air pollution might make individuals more susceptible to the effects of each respective predictor. This study investigated the interactive effects between equivalent temperature and air pollution (ozone and particulate matter) in Berlin (Germany) and Lisbon (Portugal) using different types of Poisson regression models. The findings suggest that interactive effects exist between air pollutants and equivalent temperature. Bivariate response surface models and generalised additive models (GAMs) including interaction terms showed an increased risk of mortality during periods of elevated equivalent temperatures and air pollution. Cold effects were mostly unaffected by air pollution. The study underscores the importance of air pollution control in mitigating heat effects.",
-   "citeAs": "Gonzalez, Esteban. \"Interactive short-term effects of equivalent temperature and air pollution on human mortality in Berlin and Lisbon.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c.",
+   "citeAs": "Gonzalez, Esteban. \"Interactive short-term effects of equivalent temperature and air pollution on human mortality in Berlin and Lisbon.\" ROHub. November 3, 2026. https://w3id.org/ro-id/764f9ce9-e655-48dc-91f3-53e1f9811a9c.",
    "contentSize": 14225,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/764f9ce9-e655-48dc-91f3-53e1f9811a9c/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/alexandra-schneider-3v49p4jond78m"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T10:18:55.416029+00:00",
    "dateCreated": "2026-11-03T10:18:55.416029+00:00",
    "dateModified": "2026-11-03T10:19:24.835849+00:00",
@@ -291,7 +288,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T10:18:58.422185+00:00",
    "dateCreated": "2026-11-03T10:18:58.422185+00:00",
    "dateModified": "2026-11-03T10:18:58.797481+00:00",
@@ -315,7 +311,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T10:19:19.355519+00:00",
    "dateCreated": "2026-11-03T10:19:19.355519+00:00",
    "dateModified": "2026-11-03T10:19:19.747238+00:00",
@@ -339,7 +334,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T10:19:21.928664+00:00",
    "dateCreated": "2026-11-03T10:19:21.928664+00:00",
    "dateModified": "2026-11-03T10:19:22.330707+00:00",

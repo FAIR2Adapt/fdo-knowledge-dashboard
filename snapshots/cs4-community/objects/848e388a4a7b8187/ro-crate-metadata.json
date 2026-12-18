@@ -101,10 +101,9 @@
    "datePublished": "2026-11-03T13:45:56.629581+00:00",
    "dateCreated": "2026-11-03T13:45:56.629581+00:00",
    "dateModified": "2026-12-11T08:47:03.542740+00:00",
-   "contributor": [],
    "name": "The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal",
    "description": "Based upon the case of Lisbon, this article examined the in-situ effects of vegetation upon pedestrian thermal comfort levels. Focussing specifically upon the historic quarter that often witnesses the highest Tamb values and Urban Heat Island (UHI) intensities during the summer, the most common urban canyon cases (UCCs) were modelled, along with one of the most commonly used vegetative semi-deciduous species found in the city, Tipuana tipu. Based upon a reference point (RP) system, the assessments were undertaken through the use of a new version of the SkyHelios model, local obtained Grad values, and the modified physiologically equivalent temperature (mPET) index calculated through the human-biometeorological model RayMan. The study identified the in-situ thermo-physiological influences of Tipuana tipu during different periods of the year: (1) during the summer, which revealed considerable reductions of PET/mPET of up to 15.6 °C/11.6 °C during a very hot day (where daily maximum Tamb surpassed 35 °C); and (2) during the winter, which revealed the risks of oversharing as a result of the species keeping its foliage during the winter with reductions of PET/mPET of up to 2.7 °C/2.6 °C. Furthermore, the study utilised the climate tourism/transfer information scheme (CTIS) to categorise and facilitate the interpretation of the results.",
-   "citeAs": "Gonzalez, Esteban. \"The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751.",
+   "citeAs": "Gonzalez, Esteban. \"The Impact of Tipuana tipu Species on Local Human Thermal Comfort Thresholds in Different Urban Canyon Cases in Mediterranean Climates: Lisbon, Portugal.\" ROHub. November 3, 2026. https://w3id.org/ro-id/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751.",
    "contentSize": 13625,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/e128c033-b9b4-4d3d-ab5d-98d9b7aa8751/crate/download/",
@@ -167,8 +166,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -196,7 +194,6 @@
      "@id": "https://id.crossref.org/contributor/andreas-matzarakis-256eatx9tud41"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T13:46:01.296866+00:00",
    "dateCreated": "2026-11-03T13:46:01.296866+00:00",
    "dateModified": "2026-11-03T13:46:04.855219+00:00",
@@ -269,7 +266,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T13:46:03.599141+00:00",
    "dateCreated": "2026-11-03T13:46:03.599141+00:00",
    "dateModified": "2026-11-03T13:46:03.972123+00:00",

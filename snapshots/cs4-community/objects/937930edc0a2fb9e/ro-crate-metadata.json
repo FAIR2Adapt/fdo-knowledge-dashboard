@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T14:08:31.752043+00:00",
    "dateCreated": "2026-11-03T14:08:31.752043+00:00",
    "dateModified": "2026-12-11T08:47:16.762967+00:00",
-   "contributor": [],
    "name": "TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES",
    "description": "Although climate is perceived as an essential part of tourism, influencing touristic regional and seasonal distribution patterns, ideal climate conditions for tourism are often assumed, rather than demonstrated. After reviewing the distinct tools that have been applied in order to evaluate climate potential for tourism, as well as tourists’ preferences, Besancenots’ weather-types method was chosen. This model was adapted and applied to Lisbon, evaluating the suitability of the summer season for tourism activities. The resulting weather type pattern was then crossed with the seasonal tourist demands (visitation sta\u0002tistics), allowing to conclude that even when the weather is categorized as extremely hot (type 7) or unfavourable for tourism (type 8) it does not reflect in the room occupation rates of the city of Lisbon, reinforcing recent advances in tourism climatology, that defy expert based thresholds of thermal preferences and comfort. A reformulation of the weather type model with our findings can be a useful tool for future assessments of tourist potential under projected climate changes",
-   "citeAs": "Gonzalez, Esteban. \"TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360.",
+   "citeAs": "Gonzalez, Esteban. \"TOURISM AND CLIMATE IN LISBON. An ASSESSMENT BASED on WEATHER TYPES.\" ROHub. November 3, 2026. https://w3id.org/ro-id/37d74c43-c75a-4aab-a134-64bf4fe9a360.",
    "contentSize": 14335,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/37d74c43-c75a-4aab-a134-64bf4fe9a360/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -212,7 +210,6 @@
      "@id": "http://w3id.org/ro-id/rohub/model#Na66b318a2c334b7595e9efe00f885e7a"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:36.697228+00:00",
    "dateCreated": "2026-11-03T14:08:36.697228+00:00",
    "dateModified": "2026-11-23T13:14:10.849572+00:00",
@@ -305,7 +302,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:40.142319+00:00",
    "dateCreated": "2026-11-03T14:08:40.142319+00:00",
    "dateModified": "2026-11-03T14:08:40.521688+00:00",
@@ -329,7 +325,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:43.118126+00:00",
    "dateCreated": "2026-11-03T14:08:43.118126+00:00",
    "dateModified": "2026-11-03T14:08:43.495676+00:00",
@@ -353,7 +348,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T14:08:47.317444+00:00",
    "dateCreated": "2026-11-03T14:08:47.317444+00:00",
    "dateModified": "2026-11-03T14:08:47.917077+00:00",

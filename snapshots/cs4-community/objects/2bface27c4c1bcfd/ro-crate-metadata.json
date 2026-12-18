@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T12:24:58.668983+00:00",
    "dateCreated": "2026-11-03T12:24:58.668983+00:00",
    "dateModified": "2026-12-10T16:48:13.520148+00:00",
-   "contributor": [],
    "name": "Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework",
    "description": "Climate change and related events, such as rising temperatures and extreme weather, threaten population health and well-being. This study quantified the impact of climate change on temperature-related, cause-specific mortality while considering adaptations and future demographic changes in Lisbon Metropolitan Area, Portugal. A distributed lag non-linear model (DLNM) was applied to quantify the burden of temperature-related mortality during the present (or reference, 1986–2005) scenario and a future scenario (2046–2065). There was an increase of 0.33% in temperature-related excess mortality (95% CI: 0.02 to 0.59) and significantly lower all-cause deaths in the future. These measurements were attributable to extreme cold and considered an adaptation threshold of 1 °C with no population changes, resulting in an estimated net difference of −0.15% (95% CI: −0.26 to −0.02), a threshold of 1 °C with a high population scenario of −0.15% (95% CI: −0.26 to −0.01), and a threshold of 1 °C with a low population scenario of −0.15% (95% CI: −0.26 to −0.01). Moderate cold exposure under a threshold of 1 °C and a high population scenario reduced future temperature-related deaths and diabetes mellitus (−1.32, 95% CI: −2.65 to 0.23). Similarly, moderate heat exposure under a threshold of 4 °C and a high population scenario had the highest increase in net changes (6.75, 95% CI: −5.06 to 15.32). The net difference in AF% was due to ischemic heart disease, which was the highest for moderate heat exposure with an adaptation threshold of 4 °C only. It decreased slightly with increasing adaptation levels. The most significant increase in net differences for temperature-related excess deaths occurred in respiratory diseases and was associated with heat. A significant decline in net differences was also observed in excess cold-related deaths due to respiratory disease. These findings contribute to the discussion of how climate change impacts human health. Furthermore, they can help guide and monitor adaptation policies in response to climate change.",
-   "citeAs": "Gonzalez, Esteban. \"Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f.",
+   "citeAs": "Gonzalez, Esteban. \"Projections of Cause-Specific Mortality and Demographic Changes under Climate Change in the Lisbon Metropolitan Area: A Modelling Framework.\" ROHub. November 3, 2026. https://w3id.org/ro-id/b53518d0-4f23-4ec5-acc3-786eab53b32f.",
    "contentSize": 13638,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/b53518d0-4f23-4ec5-acc3-786eab53b32f/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/monica-rodrigues-l2w3npyus99a"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:04.383060+00:00",
    "dateCreated": "2026-11-03T12:25:04.383060+00:00",
    "dateModified": "2026-11-03T12:25:09.402305+00:00",
@@ -242,7 +239,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:06.407181+00:00",
    "dateCreated": "2026-11-03T12:25:06.407181+00:00",
    "dateModified": "2026-11-03T12:25:06.793226+00:00",
@@ -266,7 +262,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:07.202548+00:00",
    "dateCreated": "2026-11-03T12:25:07.202548+00:00",
    "dateModified": "2026-11-03T12:25:07.581340+00:00",
@@ -290,7 +285,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T12:25:08.035709+00:00",
    "dateCreated": "2026-11-03T12:25:08.035709+00:00",
    "dateModified": "2026-11-03T12:25:08.434315+00:00",

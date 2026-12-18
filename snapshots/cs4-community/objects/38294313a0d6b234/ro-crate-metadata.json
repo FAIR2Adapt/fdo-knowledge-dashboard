@@ -107,10 +107,9 @@
    "datePublished": "2026-11-03T11:53:49.986269+00:00",
    "dateCreated": "2026-11-03T11:53:49.986269+00:00",
    "dateModified": "2026-12-11T09:01:18.030571+00:00",
-   "contributor": [],
    "name": "Lisbon Urban Climate: Statistical Analysis/Approach for Urban Heat Island Effect Based on a Pioneering Urban Meteorological Network",
    "description": "The urban heat island (UHI) effect is a widely recognized phenomenon consisting of heat accumulation by dense urban construction and human activities, resulting in higher temperatures across urban areas compared to their surroundings. This article aims to quantify the UHI effect on several areas throughout the city of Lisbon, Portugal, with the main goal of validating, evaluating, and reinforcing urban climate adaptation and resilience strategies proposed in the recent scientific literature. A set of nine quality-controlled weather stations from the “Lisboa Aberta” network that are compliant with the World Meteorological Organization (WMO) standards and installation requirements were used to characterize Lisbon’s UHI, in comparison to a reference weather station from the Instituto Português do Mar e da Atmosfera (IPMA), located at Lisbon Airport. By applying a principal component analysis (PCA) in an innovative way to 10 urban indexes, it is shown that the thermal inertia in Lisbon’s urban areas is positively correlated with the UHI intensity and urban density, regardless of the daily heating/cooling cycle. Furthermore, the results show that land use also has an impact on the UHI effect, with continuous, vertical building areas showing the greatest deviations in comparison to the reference, averaging +1.8 °C. Contrastingly, horizontal building areas reveal an average deviation of +1.3 °C, with sparse, discontinuously built areas representing an average UHI effect of +0.2 °C. Finally, through a climatope analysis, it is determined that, across Lisbon, high-density urban areas and ventilation corridors are responsible for inducing average UHI effects of +1.7 °C and +0.2 °C, respectively.",
-   "citeAs": "Gonzalez, Esteban. \"Lisbon Urban Climate: Statistical Analysis/Approach for Urban Heat Island Effect Based on a Pioneering Urban Meteorological Network.\" ROHub. Nov 03 ,2026. https://w3id.org/ro-id/ef58599e-146e-47a2-9706-e23c2f141225.",
+   "citeAs": "Gonzalez, Esteban. \"Lisbon Urban Climate: Statistical Analysis/Approach for Urban Heat Island Effect Based on a Pioneering Urban Meteorological Network.\" ROHub. November 3, 2026. https://w3id.org/ro-id/ef58599e-146e-47a2-9706-e23c2f141225.",
    "contentSize": 13970,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/ef58599e-146e-47a2-9706-e23c2f141225/crate/download/",
@@ -173,8 +172,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -202,7 +200,6 @@
      "@id": "https://id.crossref.org/contributor/daniel-vilao-70k8mq1an5xm"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T11:53:54.728829+00:00",
    "dateCreated": "2026-11-03T11:53:54.728829+00:00",
    "dateModified": "2026-11-03T11:54:01.637748+00:00",
@@ -252,7 +249,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T11:53:57.007889+00:00",
    "dateCreated": "2026-11-03T11:53:57.007889+00:00",
    "dateModified": "2026-11-03T11:53:57.577506+00:00",
@@ -276,7 +272,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T11:53:58.196812+00:00",
    "dateCreated": "2026-11-03T11:53:58.196812+00:00",
    "dateModified": "2026-11-03T11:53:58.593906+00:00",
@@ -300,7 +295,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-03T11:53:59.854965+00:00",
    "dateCreated": "2026-11-03T11:53:59.854965+00:00",
    "dateModified": "2026-11-03T11:54:00.320088+00:00",

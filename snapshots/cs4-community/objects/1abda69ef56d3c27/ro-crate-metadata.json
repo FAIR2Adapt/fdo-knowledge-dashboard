@@ -101,10 +101,9 @@
    "datePublished": "2026-06-17T19:47:54.625764+00:00",
    "dateCreated": "2026-06-17T19:47:54.625764+00:00",
    "dateModified": "2026-12-10T14:36:22.153230+00:00",
-   "contributor": [],
    "name": "Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes",
    "description": "The nature of species distribution boundaries is a key subject in ecology and evolution. Edge populations are potentially more exposed to climate-related environmental pressures. Despite research efforts, little is known about variability in fitness-related traits in leading (i.e., colder, high latitude) versus trailing (i.e., warmer, low latitude) edge populations. We tested whether the resilience, i.e. the resistance and recovery, of key traits differs between a distributional cold (Greenland) and warm (Portugal) range edge population of two foundation marine macrophytes, the intertidal macroalga Fucus vesiculosus and the subtidal seagrass Zostera marina. The resistance and recovery of edge populations to elevated seawater temperatures was compared under common experimental conditions using photosynthetic efficiency and expression of heat shock proteins (HSP). Cold and warm edge populations differed in their response, but this was species specific. The warm edge population of F. vesiculosus showed higher thermal resistance and recovery whereas the cold leading edge was less tolerant. The opposite was observed in Z. marina, with reduced recovery at the warm edge, while the cold edge was not markedly affected by warming. Our results confirm that differentiation of thermal stress responses can occur between leading and trailing edges, but such responses depend on local population traits and are thus not predictable just based on thermal pressures.",
-   "citeAs": "Gonzalez, Esteban. \"Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes.\" ROHub. Jun 17 ,2026. https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d.",
+   "citeAs": "Gonzalez, Esteban. \"Differentiation in fitness-related traits in response to elevated temperatures between leading and trailing edge populations of marine macrophytes.\" ROHub. June 17, 2026. https://w3id.org/ro-id/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d.",
    "contentSize": 26935,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/bc1d9d92-6e66-45a8-b3b2-115cb3a91f7d/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -207,7 +205,6 @@
      "@id": "https://id.crossref.org/contributor/aschwin-h-engelen-2zdn7w1pxa40f"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-06-17T19:47:57.304601+00:00",
    "dateCreated": "2026-06-17T19:47:57.304601+00:00",
    "dateModified": "2026-06-17T19:48:01.471277+00:00",

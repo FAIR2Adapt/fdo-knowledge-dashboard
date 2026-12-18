@@ -104,10 +104,9 @@
    "datePublished": "2026-11-02T16:27:52.565050+00:00",
    "dateCreated": "2026-11-02T16:27:52.565050+00:00",
    "dateModified": "2026-12-11T09:01:01.031248+00:00",
-   "contributor": [],
    "name": "Impacts of policy on urban energy metabolism at tackling climate change: The case of Lisbon",
    "description": "Urbanisation and the associated growing climate change burdens pose risks to urban and global climate resilience. Urban greenhouse gas emissions fluctuate over time in response to energy demand, which is influenced by government programmes, economic activity, and demographics. In this research, we investigate the influence of policy on urban energy demand and its consequences on mitigating climate change impacts. Using a case study of Lisbon, Portugal from 2008 to 2016, we illustrate a combined use of an urban energy metabolism assessment coupled with a logarithmic mean Divisia index to isolate the changes in energy-related carbon emissions associated with policy changes. We then link these energy flows to life cycle emissions factors to build a multi-level assessment between local and non-local global warming potential. We find that in 2016 Lisbon’s energy flows generated more than 2 Mt of CO2-equivalent emissions over their life cycles, 48% of which were direct emissions within the city. This corresponds to a decrease of around 37% in greenhouse gas emissions from 2008. Additionally, we estimate the potential of Lisbon’s urban forests to sequester these emissions to understand the potential for climate change mitigation. Results show that Lisbon’s urban forest can meet less than 1% of the emissions throughout the assessment period. We discuss the changes, concluding that urban forests are insufficient in size to meet the sequestration demands of the urban energy metabolism, and therefore the focus must be more attuned to reducing fossil fuel use in the urban trade and transport activities.",
-   "citeAs": "Gonzalez, Esteban. \"Impacts of policy on urban energy metabolism at tackling climate change: The case of Lisbon.\" ROHub. Nov 02 ,2026. https://w3id.org/ro-id/08b4c906-02d4-4fb6-876a-7b18b1205d7b.",
+   "citeAs": "Gonzalez, Esteban. \"Impacts of policy on urban energy metabolism at tackling climate change: The case of Lisbon.\" ROHub. November 2, 2026. https://w3id.org/ro-id/08b4c906-02d4-4fb6-876a-7b18b1205d7b.",
    "contentSize": 14053,
    "encodingFormat": "application/zip",
    "contentUrl": "https://api.rohub.org/api/ros/08b4c906-02d4-4fb6-876a-7b18b1205d7b/crate/download/",
@@ -170,8 +169,7 @@
   {
    "@id": "http://eurovoc.europa.eu/2919",
    "@type": "http://schema.org/DefinedTerm",
-   "name": "Environmental research",
-   "description": ""
+   "name": "Environmental research"
   },
   {
    "@id": "https://w3id.org/ro-id/communities/795981ff-f375-4711-99fa-9024e1d441ec",
@@ -199,7 +197,6 @@
      "@id": "https://id.crossref.org/contributor/benedetto-rugani-1gl3txf8jxw71"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:27:56.999656+00:00",
    "dateCreated": "2026-11-02T16:27:56.999656+00:00",
    "dateModified": "2026-11-02T16:28:01.280163+00:00",
@@ -256,7 +253,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:27:59.162163+00:00",
    "dateCreated": "2026-11-02T16:27:59.162163+00:00",
    "dateModified": "2026-11-02T16:27:59.541983+00:00",
@@ -280,7 +276,6 @@
      "@id": "mailto:eg.guardia@gmail.com"
     }
    ],
-   "contributor": [],
    "sdDatePublished": "2026-11-02T16:27:59.978175+00:00",
    "dateCreated": "2026-11-02T16:27:59.978175+00:00",
    "dateModified": "2026-11-02T16:28:00.371111+00:00",
